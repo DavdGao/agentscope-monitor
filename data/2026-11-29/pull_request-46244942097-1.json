@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-29T08:56:22.472789Z",
+  "title": "test(workspace): read generated Dockerfiles as UTF-8",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4375",
+  "number": 4375,
+  "body": "## Problem\n\n`prepare_build_context()` writes the generated `Dockerfile` as UTF-8 (`src/agentscope/workspace/_docker/_make_dockerfile.py:192`), and the template contains non-ASCII characters (the `—` i…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "2SinceJuly",
+    "head_sha": "539359478b3f9d75638f332e5f602b660a745c32",
+    "base_ref": "main",
+    "additions": 8,
+    "deletions": 4,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
