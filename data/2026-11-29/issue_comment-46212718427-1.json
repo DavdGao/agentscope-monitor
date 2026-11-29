@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ompatil1906",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-29T01:46:44.577404Z",
+  "title": "fix(agent): validate external tool-result batches before committing any result",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4344#issuecomment-7249004260",
+  "number": 4344,
+  "body": "Thanks for the notice. Since #4342 is claimed by @Winoren and already has PR #4343, I will close this to avoid duplication.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ompatil1906",
+    "commenter": "ompatil1906"
+  },
+  "at_mobiles": []
+}
