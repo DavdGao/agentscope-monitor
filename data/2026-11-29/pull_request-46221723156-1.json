@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "FFXFF1",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-29T03:44:44.307974Z",
+  "title": "fix(tool): parse escaped delimiters in sed substitution allowlist",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4381",
+  "number": 4381,
+  "body": "## PR Title Format\n\n`fix(tool): parse escaped delimiters in sed substitution allowlist`\n\n## AgentScope Version\n\nCurrent `main` (`b76f272`)\n\n## Description\n\n### Problem\n\nIn `BashCommandParser.check_sed…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "FFXFF1",
+    "head_sha": "9ed6fc666ad0b39c0570e58ea07d1dae2b960571",
+    "base_ref": "main",
+    "additions": 115,
+    "deletions": 10,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
