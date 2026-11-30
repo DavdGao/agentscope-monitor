@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T11:01:19.753397Z",
+  "title": "fix(console): delete whole CJK characters on backspace in launch_console",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3411",
+  "number": 3411,
+  "body": "## Problem\n\n`launch_console` reads input with the builtin `input`. Without `readline` loaded, it falls back to the kernel tty line editor, which erases one **byte** per backspace — a CJK character is …",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xu-song",
+    "head_sha": "7d193e037d2a261c4088aa9e2b8c3dee26e03e3d",
+    "base_ref": "main",
+    "additions": 77,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
