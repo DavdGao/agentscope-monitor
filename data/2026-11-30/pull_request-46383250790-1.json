@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ApacheWang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T08:37:19.202336Z",
+  "title": "fix(middleware): shield steering acknowledgement under cancel scopes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4400",
+  "number": 4400,
+  "body": "## AgentScope Version\n\n`2.0.13dev`, based on `19dd709`.\n\n## Description\n\nIn `SteeringMiddleware._consume` (`src/agentscope/middleware/_steering.py`), waiting for the detached `acknowledgement` task ca…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ApacheWang",
+    "head_sha": "b949b6910e95459b67f8e244aa7592940a71599c",
+    "base_ref": "main",
+    "additions": 196,
+    "deletions": 8,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
