@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chinaux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T02:41:20.328845Z",
+  "title": "feat(rag): add zvec vector store backend",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4387",
+  "number": 4387,
+  "body": "## AgentScope Version\n\n`2.0.13dev` (rebased onto `main` @ `b76f2726`)\n\n## Description\n\n### Why\n\n`agentscope.rag` ships four vector backends. MongoDB and Elasticsearch need a running server; Qdrant and…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "chinaux",
+    "head_sha": "a55d0bd6ef72daa87e6c4599e07eb5f16b208788",
+    "base_ref": "main",
+    "additions": 3239,
+    "deletions": 7,
+    "changed_files": 6
+  },
+  "at_mobiles": []
+}
