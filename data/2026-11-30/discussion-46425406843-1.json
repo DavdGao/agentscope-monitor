@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T13:08:48.078083Z",
+  "title": "Support indexing .xlsm workbooks in a knowledge base",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4406",
+  "number": 4406,
+  "body": "Teams that upload `.xlsm` reports through the built-in Excel parser can work around the missing support by saving a separate `.xlsx` copy. `ExcelParser` already extracts tabular content from the OOXML…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
