@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:40:15.442140Z",
+  "title": "fix(chat): use the agent name for synthesized failure replies",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4324",
+  "number": 4324,
+  "body": "## Problem\n\nIf a chat run fails before emitting a reply, its synthetic failure message uses the agent ID as the speaker. Normal replies use the agent's display name, so the failure appears under a dif…",
+  "labels": [
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "e0a1d2c9dc0f25051ad414056cd0779887f63b14",
+    "base_ref": "main",
+    "additions": 59,
+    "deletions": 8,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
