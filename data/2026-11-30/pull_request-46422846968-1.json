@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "anishmehta24",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T12:53:01.373826Z",
+  "title": "fix(tool): resolve Windows name aliases in the dangerous-path check",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4404",
+  "number": 4404,
+  "body": "## AgentScope Version\n\n2.0.13dev\n\n## Description\n\nFixes #4403.\n\nOn Windows, a new file written as `.env.`, `.env ` or `.env::$DATA` is created as `.env`, and `.vscode.\\tasks.json` lands in `.vscode`. …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "anishmehta24",
+    "head_sha": "2946a6c243d3c0b70d80593447c552d777ff2c5c",
+    "base_ref": "main",
+    "additions": 91,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
