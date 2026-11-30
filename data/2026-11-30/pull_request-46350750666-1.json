@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T04:02:58.466682Z",
+  "title": "fix(webui): recover failed agent replies",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2115",
+  "number": 2115,
+  "body": "## Agent and AG-UI\n\n#2133 added structured reply errors to the chat service. Direct consumers of `agent.reply_stream()` could still receive a model exception after `REPLY_START` without a matching `RE…",
+  "labels": [
+    "state/stale-pr",
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Jupiter363",
+    "head_sha": "8bc963d19d2c2c2c9de0b88fb124d545c303421e",
+    "base_ref": "main",
+    "additions": 124,
+    "deletions": 8,
+    "changed_files": 8
+  },
+  "at_mobiles": []
+}
