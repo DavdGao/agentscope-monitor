@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "wang1299",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:10:54.127045Z",
+  "title": "feat(app): retry failed knowledge documents explicitly",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4388",
+  "number": 4388,
+  "body": "## Description\n\nRefs #3421. Propose an explicit backend retry endpoint:\n`POST /knowledge_bases/{knowledge_base_id}/documents/{document_id}/retry`.\n\nRequires EDIT on the parent KB; owner-scoped error r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "wang1299",
+    "head_sha": "ab7c67255165d16ca1009b382bd2b65c87bfa517",
+    "base_ref": "main",
+    "additions": 701,
+    "deletions": 0,
+    "changed_files": 8
+  },
+  "at_mobiles": []
+}
