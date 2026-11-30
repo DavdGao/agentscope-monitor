@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:39:35.991753Z",
+  "title": "[Bug]: schema flattening removes nested definitions but leaves their references",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3894",
+  "number": 3894,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and pull requests for this failure.\n- [x] This is a reproducible bug report, not a usage question.\n\n### Background / Description\n\n`_flatten_json_sch…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Carrot-Ve"
+  },
+  "at_mobiles": []
+}
