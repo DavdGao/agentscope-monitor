@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:16:40.617530Z",
+  "title": "fix(web): stop WAV playback at the data chunk boundary",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4325",
+  "number": 4325,
+  "body": "## Problem\n\nBoth live WAV players feed every byte after the `data` header to the PCM decoder. A valid WAV with trailing RIFF chunks, such as `LIST` metadata, therefore plays the metadata as audio and …",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "10ba693bf33d4168cb98f5fa356637a42b03a861",
+    "base_ref": "main",
+    "additions": 14,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
