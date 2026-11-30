@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T06:44:36.759899Z",
+  "title": "fix(agent): shield context compression through repeated cancellation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4339",
+  "number": 4339,
+  "body": "Fixes #4338\n\n## AgentScope Version\n\n2.0.13dev, based on `7167d2a`.\n\n## Description\n\nThe context-compression update was shielded only until the caller's first cancellation. The subsequent direct await …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Winoren",
+    "head_sha": "9c41514d587c3f7929121d7a1b741ee8993a2372",
+    "base_ref": "main",
+    "additions": 89,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
