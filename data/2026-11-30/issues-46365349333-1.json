@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T06:18:23.312487Z",
+  "title": "ExcelParser conflates boolean and numeric cells in the same column",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4134",
+  "number": 4134,
+  "body": "In an `.xlsx` sheet, put `value` in A1 and enter the native values `TRUE`, `1`, `FALSE`, `0` in A2:A5. The Excel parser’s table extraction and JSON rendering path produces `[\"True\"]`, `[\"True\"]`, `[\"F…",
+  "labels": [
+    "triage/cannot-reproduce"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "soyorin33"
+  },
+  "at_mobiles": []
+}
