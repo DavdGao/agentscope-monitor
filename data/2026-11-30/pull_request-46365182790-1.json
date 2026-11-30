@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T06:16:51.231994Z",
+  "title": "fix(tool): follow file symlinks when matching glob leaf segments",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4328",
+  "number": 4328,
+  "body": "## Description\n\nFixes #4327.\n\nPreviously, `Glob`'s standalone helper (`_match_parts` in `src/agentscope/tool/_builtin/_scripts/_glob_helper.py`) checked `entry.is_file(follow_symlinks=False)` for the …",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "shenhui-ui",
+    "head_sha": "f4e65c835fe3d55afafbdcc330d03f80023ca2cd",
+    "base_ref": "main",
+    "additions": 104,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
