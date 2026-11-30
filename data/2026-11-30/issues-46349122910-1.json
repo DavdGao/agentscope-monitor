@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Shy7777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:46:25.968509Z",
+  "title": "[Bug]: A blank memory description swallows the next frontmatter field",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4390",
+  "number": 4390,
+  "body": "When a topic file has an empty description, its type disappears from the manifest that AgenticMemoryMiddleware gives the retrieval model. For example, save this file under Memory/city.md:\n\n```markdown…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Shy7777"
+  },
+  "at_mobiles": []
+}
