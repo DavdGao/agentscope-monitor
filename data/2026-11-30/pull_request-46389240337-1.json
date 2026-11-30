@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T09:18:25.675496Z",
+  "title": "docs(contributing): sync CONTRIBUTING_zh.md with CONTRIBUTING.md",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4359",
+  "number": 4359,
+  "body": "## AgentScope Version\n\n2.0.13dev (main @ b76f2726)\n\n## Description\n\nFixes #4358 — this PR closes #4358 on merge.\n\n`CONTRIBUTING_zh.md` had drifted from `CONTRIBUTING.md` in four spots:\n\n- **Typo** at …",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "jadelike-wine",
+    "head_sha": "26734771a44bd8e024e64767e93f40ffa824336d",
+    "base_ref": "main",
+    "additions": 7,
+    "deletions": 4,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
