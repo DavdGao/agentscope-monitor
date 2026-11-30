@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "Greyrat-chengC",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T13:41:47.208513Z",
+  "title": "test: scope Gemini and checkout env mocks",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4407",
+  "number": 4407,
+  "body": "Fixes #4402\n\n## Description\n\nThree Windows tests still used `patch.dict(os.environ, ..., clear=True)`. Clearing and restoring the native process environment can leave an empty `GIT_CONFIG_VALUE_0` vis…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": false,
+    "draft": false,
+    "author": "Greyrat-chengC",
+    "head_sha": "3500cae20f9f531836821bf3173946b75bbbaf5d",
+    "base_ref": "main",
+    "additions": 5,
+    "deletions": 5,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
