@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T06:17:03.533896Z",
+  "title": "fix(rag): read a text box in a Word table cell once",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4330",
+  "number": 4330,
+  "body": "## AgentScope Version\n\n`2.0.13dev`, based on `7167d2a2d4167fde92f83f410be09d89eb208446`.\n\n## Description\n\nFixes #4329.\n\n`_extract_table_data` read each cell paragraph by collecting every `w:t` under i…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "shuxiachai",
+    "head_sha": "4b0c1c5226a52ed1e50f7fd92edf9c1e860db0e4",
+    "base_ref": "main",
+    "additions": 198,
+    "deletions": 12,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
