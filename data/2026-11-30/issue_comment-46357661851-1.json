@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Shy7777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T05:09:18.043714Z",
+  "title": "[Bug]: add_memory submits a second raw write after Mem0 Platform queues the first",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4392#issuecomment-7269398727",
+  "number": 4392,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Shy7777",
+    "commenter": "Shy7777"
+  },
+  "at_mobiles": []
+}
