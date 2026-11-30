@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ChaoDiDiaoAA",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:25:34.467263Z",
+  "title": "fix(storage): preserve SQL message insertion order",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4389",
+  "number": 4389,
+  "body": "Fixes #3995\n\n## AgentScope Version\n\n`2.0.13dev`\n\n## Description\n\nSQL message history currently breaks `created_at` ties by message ID, so messages written in the same clock tick can appear out of orde…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ChaoDiDiaoAA",
+    "head_sha": "27dae943a1aa813f09288b4eb3eab67d87a3f925",
+    "base_ref": "main",
+    "additions": 215,
+    "deletions": 30,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
