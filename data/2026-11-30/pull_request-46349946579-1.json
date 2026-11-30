@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "review_requested",
+  "action_cn": "请求审核",
+  "sender": "Shy7777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:54:47.694304Z",
+  "title": "fix(memory): keep blank frontmatter values on their own line",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4391",
+  "number": 4391,
+  "body": "Fixes #4390.\n\nA memory file with an empty `description:` followed by `type: project` appeared in the retrieval manifest with the description “type: project” and no type tag. An agent selecting relevan…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Shy7777",
+    "head_sha": "1af4744fff4957d15d64d03e33850a8b0800da73",
+    "base_ref": "main",
+    "additions": 5,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
