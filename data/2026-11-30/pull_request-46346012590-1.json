@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "wang1299",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T03:16:29.020815Z",
+  "title": "feat(app): add by-id authorized resource resolution",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4382",
+  "number": 4382,
+  "body": "## AgentScope Version\n\n2.0.13dev, based on main b76f272.\n\n## Description\n\nRefs #3311. Add a non-abstract `ResourceAccessPolicyBase.resolve_accessible(viewer_id, kind, resource_id, storage)` hook for a…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "wang1299",
+    "head_sha": "ace03796a78e88c0d149a520dd3fb7077f0d4307",
+    "base_ref": "main",
+    "additions": 280,
+    "deletions": 5,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
