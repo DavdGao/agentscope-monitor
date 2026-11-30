@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T01:20:54.454104Z",
+  "title": "fix(rag): accept text/xml when routing uploads to TextParser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4385",
+  "number": 4385,
+  "body": "## Problem\n\nThe knowledge base advertises `.xml` as a supported extension, but the multipart part's `Content-Type` is whichever XML media type the client sends. `TextParser` registers only `applicatio…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "2SinceJuly",
+    "head_sha": "479674bcc869baba524e0d9e496370971a1182b9",
+    "base_ref": "main",
+    "additions": 41,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
