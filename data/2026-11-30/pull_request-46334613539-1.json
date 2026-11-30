@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T01:23:55.719685Z",
+  "title": "fix(rag): infer text media types from known filename extensions",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4386",
+  "number": 4386,
+  "body": "## Problem\n\nAn upload with no part type, or the generic `application/octet-stream`, falls back to the filename when the declared type has no parser. The worker asks `mimetypes.guess_type` first, and w…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "2SinceJuly",
+    "head_sha": "bbea276fef9bfcec39a1e6df7e4616bc93d48ddf",
+    "base_ref": "main",
+    "additions": 96,
+    "deletions": 18,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
