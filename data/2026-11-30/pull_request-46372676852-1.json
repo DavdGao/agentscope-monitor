@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T07:18:22.768558Z",
+  "title": "test(backend): pin the remote realpath cases to POSIX path semantics",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4394",
+  "number": 4394,
+  "body": "`test_remote_realpath_uses_argument_vector` mocks a remote sandbox that answers with POSIX paths, but it builds a `LocalBackend` and leaves its path module at the host default. On a Windows host that …",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "gouyu-hou",
+    "head_sha": "b85f8b5e1e99117b8e507331808c672c4d98287d",
+    "base_ref": "main",
+    "additions": 5,
+    "deletions": 1,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
