@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T02:45:25.272959Z",
+  "title": "fix(chat): continue receipt cleanup after lookup failures",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4323",
+  "number": 4323,
+  "body": "## Problem\n\nA storage lookup failure while collecting chat submission receipts aborts the sweep, skipping subsequent receipts. This affects both an immediate failure and a retained lookup that fails a…",
+  "labels": [
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "505b9f997bea0f6214a8a2c0321d2977b37e4049",
+    "base_ref": "main",
+    "additions": 66,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
