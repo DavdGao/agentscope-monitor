@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T09:18:29.515807Z",
+  "title": "[Docs]: CONTRIBUTING_zh.md has drifted from CONTRIBUTING.md (typo + 3 missing sentences)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4358",
+  "number": 4358,
+  "body": "﻿## Description\n\n`CONTRIBUTING_zh.md` has drifted from `CONTRIBUTING.md`. Three confirmed gaps plus one typo:\n\n### 1. Typo at CONTRIBUTING_zh.md:34\n\n`所有人的事件都是宝贵的资源` — should be `时间` (time), matching C…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "jadelike-wine"
+  },
+  "at_mobiles": []
+}
