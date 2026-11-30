@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Shy7777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-11-30T05:09:39.110948Z",
+  "title": "fix(memory): honor pending Mem0 Platform writes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4393",
+  "number": 4393,
+  "body": "Fixes #4392.\n\nTested on AgentScope 2.0.13.dev0, Python 3.11, macOS arm64.\n\n`add_memory` currently submits the text twice when Mem0 Platform returns a pending event. The first POST starts extraction, t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Shy7777",
+    "head_sha": "7f62e95106aa7dab609237b161c44121545aefdd",
+    "base_ref": "main",
+    "additions": 36,
+    "deletions": 1,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
