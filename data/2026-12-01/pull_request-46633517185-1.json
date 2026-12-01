@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "bingermis",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T11:08:36.313446Z",
+  "title": "fix(agent): validate InjectionConfig.time_format carries date part (#4370)",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4434",
+  "number": 4434,
+  "body": "Fixes #4370\n\n## Problem\n`InjectionConfig.time_format` documents that the format must round-trip a full timestamp and carry the date part, but no validator enforced it. A time-only format such as `%H:%…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "bingermis",
+    "head_sha": "5a7c171248f5a29d0ec02c2ec92ef49c3b6c735b",
+    "base_ref": "main",
+    "additions": 58,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
