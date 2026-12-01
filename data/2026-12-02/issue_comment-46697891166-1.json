@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T17:00:06.011851Z",
+  "title": "[Bug]: OpenSandBoxBackend WriteEntry must Pass the decimal integer 644, not 0o644",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2904#issuecomment-7318579789",
+  "number": 2904,
+  "body": "Checked against current `main` (`779f2251`, 2026-12-01): **this is already fixed.**\n\n`OpenSandboxBackend.write_file` now passes the decimal `644` instead of `0o644`:\n\n```python\n# src/agentscope/worksp…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "freshman-0ne",
+    "commenter": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
