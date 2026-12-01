@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:19:11.390822Z",
+  "title": "test(windows): preserve empty values in the test environment",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4421",
+  "number": 4421,
+  "body": "## PR Title Format\n\n`test(windows): preserve empty values in the test environment`\n\n## AgentScope Version\n\n`2.0.13dev` (based on `f386f284`)\n\n## Description\n\nFixes #4402.\n\nSeveral tests replace or rep…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyesoso",
+    "head_sha": "8399fbe21bc39a9ecd70be14f49e62849dfbd8ea",
+    "base_ref": "main",
+    "additions": 54,
+    "deletions": 33,
+    "changed_files": 14
+  },
+  "at_mobiles": []
+}
