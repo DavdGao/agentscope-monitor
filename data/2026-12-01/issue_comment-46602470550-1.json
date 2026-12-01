@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:56:16.173417Z",
+  "title": "fix(rag): accept text/xml when routing uploads to TextParser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4385#issuecomment-7304662236",
+  "number": 4385,
+  "body": "Thanks for covering #4376 — this is the fix I had planned, so I am not opening a separate PR. One suggestion: since this fully resolves the issue, adding `Fixes #4376` to the PR description will let G…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "2SinceJuly",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
