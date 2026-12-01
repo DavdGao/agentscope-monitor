@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:56:24.654810Z",
+  "title": "fix(rag): infer text media types from known filename extensions",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4386#issuecomment-7304663074",
+  "number": 4386,
+  "body": "Thanks for covering #4349 — this is the fix I had planned, so I am not opening a separate PR. One suggestion: since this fully resolves the issue, adding `Fixes #4349` to the PR description will let G…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "2SinceJuly",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
