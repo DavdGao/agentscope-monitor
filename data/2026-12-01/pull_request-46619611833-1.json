@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:45:12.650068Z",
+  "title": "fix(workspace): expose Daytona auto-stop interval",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3283",
+  "number": 3283,
+  "body": "## AgentScope Version\n\n2.0.10. Latest validation includes upstream `main` at `07e2f434`.\n\n## Description\n\nFixes #3277.\n\nExpose `auto_stop_interval` on `DaytonaWorkspace` and `DaytonaWorkspaceManager`.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "yang0228",
+    "head_sha": "ca79d07a46d9241744cf9e152d9081c72a2f060c",
+    "base_ref": "main",
+    "additions": 496,
+    "deletions": 64,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
