@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:44:47.080797Z",
+  "title": "fix(deps): lift redis-py cap for fakeredis tests",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4423",
+  "number": 4423,
+  "body": "## AgentScope Version\n\n2.0.13dev\n\n## Description\n\nFollow-up to #4243 and #4242. The `dev` extra capped redis-py below 8.2 because fakeredis 2.40.0 failed to construct an async client with redis-py 8.2…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "qbc2016",
+    "head_sha": "553f913fac83721709a0fe6bcacd0f1628674250",
+    "base_ref": "main",
+    "additions": 1,
+    "deletions": 3,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
