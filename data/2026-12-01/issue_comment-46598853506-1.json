@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:30:16.480114Z",
+  "title": "fix(workspace): evict and rebuild OpenSandbox workspaces killed by server-side timeout",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2215#issuecomment-7304130331",
+  "number": 2215,
+  "body": "Thanks for investigating the stale workspace cache and adding tests for it. We’re going with the approach in #3274. When a cached workspace is requested and renewal is due, a 404 triggers a rebuild un…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "a-yeyang",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
