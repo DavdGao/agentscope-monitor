@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:23:03.627668Z",
+  "title": "docs(examples): demonstrate human-in-the-loop over HTTP",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4435",
+  "number": 4435,
+  "body": "## AgentScope version\n\n2.0.13.dev0\n\n## Description\n\nFixes #1120.\n\nAdd a runnable terminal client for the FastAPI-based Agent Service. It listens to the session SSE stream, presents a plan approval que…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "0204zll",
+    "head_sha": "699f82b3a7a1727894b17a2942dfc19e72e0683d",
+    "base_ref": "main",
+    "additions": 243,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
