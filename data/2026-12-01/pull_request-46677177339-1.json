@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:17:04.254669Z",
+  "title": "fix(app): skip resume trigger for idle session interrupts",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4452",
+  "number": 4452,
+  "body": "## AgentScope Version\n\n2.0.10\n\n## Description\n\n`ChatService.interrupt()` on an idle session (no lock held and no awaiting tool calls) previously enqueued a `WAKEUP_KIND_RESUME` trigger that spawned a …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyesoso",
+    "head_sha": "544f960d8ebeda66a801d894fa7a70812ab258a8",
+    "base_ref": "main",
+    "additions": 88,
+    "deletions": 8,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
