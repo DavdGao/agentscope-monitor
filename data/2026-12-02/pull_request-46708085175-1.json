@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "lll-hhh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T17:52:04.242573Z",
+  "title": "fix(message): preserve replayed block start timestamps",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4458",
+  "number": 4458,
+  "body": "## Summary\n\nFixes #4457.\n\n`Msg.append_event()` reconstructed streamed content blocks with their Pydantic default creation time, which is the time replay occurred, while `finished_at` came from the rec…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "lll-hhh",
+    "head_sha": "d631e8793a30921a5fa33ee79a6f3060b2d6904e",
+    "base_ref": "main",
+    "additions": 166,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
