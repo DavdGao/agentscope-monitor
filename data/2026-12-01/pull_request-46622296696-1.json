@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "golitter",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:01:09.066650Z",
+  "title": "fix(agent): emit events for URL attachments",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4426",
+  "number": 4426,
+  "body": "Fixes #4425\n\n## AgentScope Version\n\n`2.0.13dev` (based on `main` at `07e2f434`).\n\n## Description\n\nURL-backed attachments returned by a model appear in the final assistant message. `Agent.reply_stream(…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "golitter",
+    "head_sha": "cbaf70a1d45a59f70ede0e71cb8f02baa392ea27",
+    "base_ref": "main",
+    "additions": 83,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
