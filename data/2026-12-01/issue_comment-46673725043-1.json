@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:59:34.016639Z",
+  "title": "[Bug]: Three Windows test mocks drop empty Git config values for later tests",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4402#issuecomment-7315152558",
+  "number": 4402,
+  "body": "The fix moved to #4444 (same commits as #4421; the head branch was renamed, which closed the original PR).",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
