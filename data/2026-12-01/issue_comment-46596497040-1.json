@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:12:47.364763Z",
+  "title": "[Bug]: Knowledge base fails to index XML uploads with Content-Type text/xml",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4376#issuecomment-7303773451",
+  "number": 4376,
+  "body": "Stepping back from this one: #4385 by @2SinceJuly covers the `text/xml` case (registered alongside `application/xml`, with a regression test for the parameterised form), and I would rather not duplica…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
