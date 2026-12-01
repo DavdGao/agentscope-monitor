@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:14:21.532714Z",
+  "title": "fix(workspace): report a K8s read failure as what it is",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4428",
+  "number": 4428,
+  "body": "## Problem\n\n`K8sBackend.read_file()` streams the file out with `tar cf - -C <dir> <name>` and treats every non-zero exit as a missing file:\n\n```python\nif not result.ok():\n    stderr_text = result.stde…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "412fa9be70a287652437637ae2fa9d6a66959346",
+    "base_ref": "main",
+    "additions": 71,
+    "deletions": 3,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
