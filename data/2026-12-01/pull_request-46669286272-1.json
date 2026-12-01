@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:36:29.823019Z",
+  "title": "docs(rag): show how to index multiple source documents",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4437",
+  "number": 4437,
+  "body": "## AgentScope version\n\n2.0.13.dev0\n\n## Description\n\nFixes #1779.\n\nDocument the current library-mode workflow for loading multiple source files into one knowledge base. The example parses a text file a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "0204zll",
+    "head_sha": "eee571a4a7bac3943aef2a54b5dc699de7e577f0",
+    "base_ref": "main",
+    "additions": 34,
+    "deletions": 0,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
