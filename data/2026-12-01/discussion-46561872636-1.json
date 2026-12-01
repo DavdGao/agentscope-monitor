@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "askmorse",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T02:32:48.606882Z",
+  "title": "Proposal: a Morse credential and model cards (OpenAI-compatible provider)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4411",
+  "number": 4411,
+  "body": "### Background\n\nMorse is a private, OpenAI-compatible inference API (`https://inference.trymorse.ai/v1`) for open-weight models: DeepSeek V4.1 Flash, GLM 5.3, Qwen3.8, Kimi K3.1 Pro, MiniMax, Gemma, g…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "askmorse"
+  },
+  "at_mobiles": []
+}
