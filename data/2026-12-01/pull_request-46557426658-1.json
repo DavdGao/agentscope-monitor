@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T01:58:05.591900Z",
+  "title": "fix(message): wrap a single content block in UserMsg/AssistantMsg/SystemMsg",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3306",
+  "number": 3306,
+  "body": "## Summary\n\nFixes #3305.\n\n`UserMsg` / `AssistantMsg` / `SystemMsg` normalize content through `_to_blocks`, which only wrapped plain strings. A lone `ContentBlock` (natural when bridging from a UI even…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Li-john1021",
+    "head_sha": "6d30339e0e61fe32a52003a28901783674898b7e",
+    "base_ref": "main",
+    "additions": 5,
+    "deletions": 0,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
