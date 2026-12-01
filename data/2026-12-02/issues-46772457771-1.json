@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Ztwo02",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T23:43:35.883005Z",
+  "title": "[Bug]: replayed HintBlock uses playback time instead of the recorded event timestamp",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4463",
+  "number": 4463,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues, pull requests, and discussions for this one-shot hint replay case.\n- [x] This is a reproducible bug in message reconstruction.\n\n### Background …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Ztwo02"
+  },
+  "at_mobiles": []
+}
