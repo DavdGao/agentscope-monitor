@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T11:18:10.709471Z",
+  "title": "[Bug]: Chat receipt lifecycle tests flake on macOS CI: real-time collection budgets lapse under runner load",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4372",
+  "number": 4372,
+  "body": "### Background / Description\n\n`ChatReceiptLifecycleTest` drives the chat-input recovery sweep with a controlled fake clock (`agentscope.app._bus_ops.time` and `agentscope.app._chat_receipts.time` are …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "uhhgxg"
+  },
+  "at_mobiles": []
+}
