@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:37:06.662952Z",
+  "title": "fix(workspace): do not create a Daytona sandbox after a failed listing",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4429#issuecomment-7308451941",
+  "number": 4429,
+  "body": "Superseded by main: `_find_existing_sandboxes` (#3283) no longer wraps `client.list()` in a try/except, so a failed listing already propagates instead of creating a second sandbox. Closing this rather…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Kiko0301",
+    "commenter": "Kiko0301"
+  },
+  "at_mobiles": []
+}
