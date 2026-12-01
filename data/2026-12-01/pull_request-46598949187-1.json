@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:30:54.013567Z",
+  "title": "fix(workspace): renew OpenSandbox leases during long turns",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3274",
+  "number": 3274,
+  "body": "## Summary\n\nOpenSandbox renews the sandbox lease when a cached workspace is requested or a tool runs a shell command, reads a file, or writes a file. By default, renewal is due halfway through the 300…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "HsbcJone",
+    "head_sha": "62415250d996b6bd80c678f84e155ad6621c5985",
+    "base_ref": "main",
+    "additions": 790,
+    "deletions": 45,
+    "changed_files": 5
+  },
+  "at_mobiles": []
+}
