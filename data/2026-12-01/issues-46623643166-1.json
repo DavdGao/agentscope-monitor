@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:09:11.444775Z",
+  "title": "[Bug]: test_remote_realpath_uses_argument_vector fails on Windows with Python 3.13+ (ntpath.isabs)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4397",
+  "number": 4397,
+  "body": "### Background / Description\n\n`tests/service_workspace_files_test.py::WorkspaceEditorLocalPathTests::test_remote_realpath_uses_argument_vector` fails on **Windows with Python 3.13+**, but passes on th…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
