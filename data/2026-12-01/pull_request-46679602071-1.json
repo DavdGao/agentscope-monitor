@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "haotianqi666",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:29:15.553693Z",
+  "title": "perf(embedding): skip directory scans for unlimited file caches",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4455",
+  "number": 4455,
+  "body": "Fixes #4454\n\n## AgentScope Version\n\n2.0.13dev, tested against `779f22514f15`.\n\n## Description\n\nCallers can opt into `FileEmbeddingCache` when configuring an embedding model. With both eviction limits …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "haotianqi666",
+    "head_sha": "feff5333b60d5d6657b987061a09d5b0bb93719a",
+    "base_ref": "main",
+    "additions": 17,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
