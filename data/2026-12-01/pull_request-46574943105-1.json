@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T04:20:00.558985Z",
+  "title": "fix(realtime): forward xAI tools in the realtime shape",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4417",
+  "number": 4417,
+  "body": "## Problem\n\n`RealtimeAgent.connect()` hands the toolkit's schemas to the model unchanged, and `Toolkit.get_tool_schemas()` returns the chat-completions wrapper:\n\n```python\n{\"type\": \"function\", \"functi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "47ede437076ffe7976cd8ebcb1f6b1a652be3a1f",
+    "base_ref": "main",
+    "additions": 40,
+    "deletions": 3,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
