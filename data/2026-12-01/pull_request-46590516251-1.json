@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T06:27:16.259178Z",
+  "title": "fix(skill): locate SKILL.md case-insensitively in every scan path",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3253",
+  "number": 3253,
+  "body": "### Description\n\nFixes #3251\n\n- **What**: resolve the skill manifest through a case-insensitive lookup (`_find_skill_md`) in all three paths -- scan root, subdirectory walk, and `_load_single_skill` -…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ffffff55",
+    "head_sha": "d5430204ef68b303e5586f03de7ebc3b3b3d2922",
+    "base_ref": "main",
+    "additions": 130,
+    "deletions": 31,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
