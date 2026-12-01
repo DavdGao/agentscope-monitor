@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T04:16:49.161870Z",
+  "title": "fix(realtime): attach the terminal response to a failed OpenAI response",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4416",
+  "number": 4416,
+  "body": "## Problem\n\n`ModelErrorEvent.response` is documented as \"the terminal response when the error is scoped to one reply\", and `RealtimeAgent` keys on it:\n\n```python\ncase (me.ResponseDoneEvent() as done) …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "16bcdca48a06a680820e28d00878bb6db5c786e0",
+    "base_ref": "main",
+    "additions": 76,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
