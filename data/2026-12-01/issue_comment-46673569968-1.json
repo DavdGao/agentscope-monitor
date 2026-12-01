@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:58:47.939641Z",
+  "title": "test(windows): preserve empty values in the test environment",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4421#issuecomment-7315130825",
+  "number": 4421,
+  "body": "Superseded by #4444 — same commits, head branch renamed (GitHub closes fork PRs on head-branch rename). Please review there.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
