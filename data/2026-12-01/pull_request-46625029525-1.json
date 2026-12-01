@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:17:23.606764Z",
+  "title": "fix(workspace): do not create a Daytona sandbox after a failed listing",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4429",
+  "number": 4429,
+  "body": "## Problem\n\n`DaytonaWorkspace._find_existing_sandbox()` treats any listing error as \"there is no sandbox for this workspace\":\n\n```python\ncandidates: list[Any] = []\ntry:\n    async for sandbox in client…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "1eca59a082d6f10660188346200f44b1c04ce909",
+    "base_ref": "main",
+    "additions": 29,
+    "deletions": 6,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
