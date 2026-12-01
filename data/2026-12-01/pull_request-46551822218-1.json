@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ApacheWang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T01:15:17.787853Z",
+  "title": "fix(realtime): release OpenAI live websocket and reader task on abort or cancellation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4410",
+  "number": 4410,
+  "body": "## AgentScope Version\n\n`main` (`f386f28`)\n\n## Description\n\nFixes #4409\n\n`OpenAILiveModel` (`src/agentscope/realtime/_openai_live/_model.py`) could leak its WebSocket and `_reader` task or raise `Attri…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ApacheWang",
+    "head_sha": "64d9b3ed2a076816cd06802c873e4dd0c85ca7d9",
+    "base_ref": "main",
+    "additions": 150,
+    "deletions": 21,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
