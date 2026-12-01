@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:12:50.156168Z",
+  "title": "[Bug]: Knowledge base fails to index YAML uploads with a generic Content-Type",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4349#issuecomment-7303774237",
+  "number": 4349,
+  "body": "Stepping back from this one: #4386 by @2SinceJuly fixes the filename fallback for `.yaml`/`.yml` (plus Markdown and reST) with a regression test, which is exactly what this issue needs. I would rather…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
