@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "uhhgxg",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T03:16:26.358649Z",
+  "title": "test(chat-receipt): pin real-time collection budgets in the lifecycle suite",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4373#issuecomment-7299525866",
+  "number": 4373,
+  "body": "Thanks for catching this. I updated `test_slow_terminal_query_releases_receipt_quota` to override only its query timeout to 0.01s, keeping the 250ms lookup slower than the per-query budget while the r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "uhhgxg",
+    "commenter": "uhhgxg"
+  },
+  "at_mobiles": []
+}
