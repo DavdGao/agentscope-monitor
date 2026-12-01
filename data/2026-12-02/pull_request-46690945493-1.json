@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ydflow",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T16:25:29.124421Z",
+  "title": "fix(mcp): retrieve failed calls when closing progress streams",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4456",
+  "number": 4456,
+  "body": "## AgentScope version\n\n2.0.13.dev0, based on `779f2251`.\n\n## What happens\n\nRefs #1803. The [scoped report](https://github.com/agentscope-ai/agentscope/issues/1803#issuecomment-7317352231) and [assignm…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ydflow",
+    "head_sha": "c6a8435ce9b04039e03c5ac4f6fdd4f92d5cdd76",
+    "base_ref": "main",
+    "additions": 14,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
