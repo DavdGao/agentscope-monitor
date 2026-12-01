@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "lll-hhh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T17:34:36.226207Z",
+  "title": "[Bug]: Msg.append_event uses playback time for block start timestamps",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4457#issuecomment-7319510144",
+  "number": 4457,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Ztwo02",
+    "commenter": "lll-hhh"
+  },
+  "at_mobiles": []
+}
