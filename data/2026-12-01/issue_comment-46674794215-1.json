@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:05:07.068884Z",
+  "title": "feat(rag): support RAGFlow in a new `RAGFlowKnowledgeBase` class rather than VDB",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2481#issuecomment-7315308803",
+  "number": 2481,
+  "body": "A claim slot just freed up (#4376 closed via merged #4385), so I'd like to take this one. I'll open the PR from \feat/ragflow-knowledge-2481 (the rebased #2722) shortly.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
