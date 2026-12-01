@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ApacheWang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T02:56:56.838727Z",
+  "title": "fix(chat): preserve terminal submission state during chat input claim recovery",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4413",
+  "number": 4413,
+  "body": "## AgentScope Version\n\n`main` (`f386f28`)\n\n## Description\n\nFixes #4412\n\nIn `ChatInputQueue._claim_chat_input()` (`src/agentscope/app/_manager/_chat_input_queue.py`), recovering a claim with a `submiss…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "ApacheWang",
+    "head_sha": "10c6ee51e4377efa0c15874ea8f50bb79ae61e2e",
+    "base_ref": "main",
+    "additions": 121,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
