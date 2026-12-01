@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ApacheWang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T01:14:45.315189Z",
+  "title": "[Bug]: OpenAILiveModel leaks WebSocket and reader task on close cancellation or abort error",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4409",
+  "number": 4409,
+  "body": "### Describe the bug\n\n`OpenAILiveModel` in `src/agentscope/realtime/_openai_live/_model.py` has three related transport lifecycle bugs during shutdown, abort cleanup, and concurrent sends:\n\n1. **Cance…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ApacheWang"
+  },
+  "at_mobiles": []
+}
