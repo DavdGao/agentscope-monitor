@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T03:12:00.738069Z",
+  "title": "fix(service): apply chat model-card parameter defaults",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3284",
+  "number": 3284,
+  "body": "## AgentScope Version\n\n2.0.12.dev0; synchronized with main at `2f8c029966990aa8456e623d6664ceedd8188c2e`.\n\n## Description\n\nFixes #3280.\n\nThe chat factory previously built provider Parameters only from…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "yang0228",
+    "head_sha": "0b60503f39232a79a78b565c5df2bbe53b312152",
+    "base_ref": "main",
+    "additions": 342,
+    "deletions": 18,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
