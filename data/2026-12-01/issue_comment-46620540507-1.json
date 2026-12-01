@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "golitter",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:50:39.737433Z",
+  "title": "[Bug]: Agent.reply_stream drops URL-backed model output",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4425#issuecomment-7307282295",
+  "number": 4425,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "golitter",
+    "commenter": "golitter"
+  },
+  "at_mobiles": []
+}
