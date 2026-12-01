@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "haotianqi666",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T18:32:12.115271Z",
+  "title": "fix(rag): manage indexed documents after credential removal",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4460",
+  "number": 4460,
+  "body": "## AgentScope Version\n\n2.0.13dev, based on `779f225`.\n\n## Description\n\nFixes #4459.\n\nAfter an owner removes the embedding credential used to index a knowledge base, the original file still downloads, …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "haotianqi666",
+    "head_sha": "4f767828c9e9a036ed6276f40fe7feec0d557d2d",
+    "base_ref": "main",
+    "additions": 196,
+    "deletions": 25,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
