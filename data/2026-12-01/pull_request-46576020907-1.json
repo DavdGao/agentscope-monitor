@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T04:28:57.121520Z",
+  "title": "fix(model): accept a tool name that arrives after the opening delta",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4414",
+  "number": 4414,
+  "body": "## Problem\n\nThe streaming chat adapters (`_openai_chat`, `_dashscope`, `_deepseek`, `_moonshot`, `_volcengine`) record the name of a tool-call delta as `delta_name or stored_name`, and store `\"unknown…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "88b9c1e846d2afd0425c945a8ed48d24f0f35d72",
+    "base_ref": "main",
+    "additions": 41,
+    "deletions": 3,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
