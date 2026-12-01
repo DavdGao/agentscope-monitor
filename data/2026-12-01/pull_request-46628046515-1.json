@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:35:29.609331Z",
+  "title": "fix(workspace): roll back a failed sandbox initialization",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4427",
+  "number": 4427,
+  "body": "## Problem\n\n`SandboxedWorkspaceBase.initialize()` provisions the sandbox first and only sets `is_alive = True` on its last line:\n\n```python\nawait self._provision_backend()      # container / Pod / Day…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "37f10bef47ce9965d84c4847fbbf35fc876c51f5",
+    "base_ref": "main",
+    "additions": 190,
+    "deletions": 46,
+    "changed_files": 6
+  },
+  "at_mobiles": []
+}
