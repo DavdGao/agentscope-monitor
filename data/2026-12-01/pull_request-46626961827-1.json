@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:28:59.071319Z",
+  "title": "fix(tts): close the OpenAI TTS client when the model leaves scope",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4431",
+  "number": 4431,
+  "body": "## Problem\n\n`OpenAITTSModel.__init__` builds an `openai.AsyncClient` eagerly:\n\n```python\nself.client: openai.AsyncClient = openai.AsyncClient(\n    api_key=...,\n    organization=...,\n    base_url=...,\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "b367c784c85bc1802abfe0f72aeb60d23f31f8c8",
+    "base_ref": "main",
+    "additions": 34,
+    "deletions": 6,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
