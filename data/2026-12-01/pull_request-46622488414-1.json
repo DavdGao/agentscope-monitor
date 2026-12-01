@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T10:02:12.006686Z",
+  "title": "test(chat-receipt): pin real-time collection budgets in the lifecycle suite",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4373",
+  "number": 4373,
+  "body": "## Description\n\n### Background\n\n`ChatReceiptLifecycleTest` drives the chat-input recovery sweep with a controlled fake clock, but the sweep itself is still bounded by two **real-world wall-clock budge…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "uhhgxg",
+    "head_sha": "ad0e8be199fb5812781099e33666819c6b736b46",
+    "base_ref": "main",
+    "additions": 22,
+    "deletions": 12,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
