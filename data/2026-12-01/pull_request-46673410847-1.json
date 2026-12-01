@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:57:53.125317Z",
+  "title": "fix(rag): avoid deprecated pandas excel sheet parsing",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4443",
+  "number": 4443,
+  "body": "## PR Title Format\n\n`fix(rag): avoid deprecated pandas excel sheet parsing`\n\n## AgentScope Version\n\n`2.0.13dev` (based on `f386f284`)\n\n## Description\n\nFixes #4347.\n\nPandas 3.1 deprecates `ExcelFile.pa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyesoso",
+    "head_sha": "1994a2923b30e6104b5290f7045bbc20a5487b1b",
+    "base_ref": "main",
+    "additions": 31,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
