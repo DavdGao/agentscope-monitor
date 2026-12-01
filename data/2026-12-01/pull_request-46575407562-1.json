@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T04:23:50.480980Z",
+  "title": "fix(realtime): release the socket when setup is cancelled",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4418",
+  "number": 4418,
+  "body": "## Problem\n\n`connect()` opens the WebSocket, starts the reader task and then waits for the server to acknowledge the session:\n\n```python\n# _gemini/_model.py\nself._ws = await websockets.connect(...)\nse…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "f7a36af41806e2b9ba25eae19bd9c9f388c9a4e5",
+    "base_ref": "main",
+    "additions": 82,
+    "deletions": 10,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
