@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:04:06.814884Z",
+  "title": "test(chat): give attachment receipt collection time to finish",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4449",
+  "number": 4449,
+  "body": "## AgentScope version\n\n2.0.13.dev0\n\n## Description\n\nFixes #4446. Refs #4372.\n\nThe attachment cleanup test advances a fake clock and then expects one recovery sweep to retire the receipt. Give that swe…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "0204zll",
+    "head_sha": "7b8b9f9fdb0e7b83f596a8ab5da418acd0e1d1b6",
+    "base_ref": "main",
+    "additions": 15,
+    "deletions": 5,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
