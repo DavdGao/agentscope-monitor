@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:11:15.037814Z",
+  "title": "fix(app): reject non-user roles when editing a queued turn",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4380#issuecomment-7306331695",
+  "number": 4380,
+  "body": "Status re-check against `main` today (2026-12-01):\n\n- `origin/main` has moved to `07e2f434c`; I re-read `UpdateChatQueueItemRequest` on that commit and it still has only the two `str` fields and the `…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "2SinceJuly",
+    "commenter": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
