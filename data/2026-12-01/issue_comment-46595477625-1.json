@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:05:12.123952Z",
+  "title": "fix(tool): keep Glob out of version-control metadata",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4295#issuecomment-7303622490",
+  "number": 4295,
+  "body": "Two details on the red checks, in case they save a rerun decision.\n\n**`test (ubuntu-latest, 3.11)`** ends `1 failed, 4436 passed, 98 skipped, 3595 subtests passed in 612.17s (0:10:12)`. The single fai…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
