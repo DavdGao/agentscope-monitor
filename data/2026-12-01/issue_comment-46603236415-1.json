@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T08:01:31.538860Z",
+  "title": "[Feature]: 需要做一些懒加载",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1530#issuecomment-7304772138",
+  "number": 1530,
+  "body": "/assign\n\n我想处理当前 2.x 里一条可以独立验证的懒加载路径。仅执行 `from agentscope.model import ChatModelBase` 就会把 `openai` 加进 `sys.modules`，即使应用还没创建任何模型。这个 PR 会聚焦延迟 SDK 导入，保留现有公开导入方式，并用独立 Python 进程检查导入行为。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "buggiant-coder",
+    "commenter": "0204zll"
+  },
+  "at_mobiles": []
+}
