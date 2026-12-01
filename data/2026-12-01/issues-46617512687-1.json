@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:32:48.463837Z",
+  "title": "[Bug]: Knowledge base fails to index XML uploads with Content-Type text/xml",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4376",
+  "number": 4376,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions for duplicate reports.\n- [x] This is a bug in the knowledge-base upload flow.\n\n### Background / Description\n\nThe kno…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "xiaoyesoso"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
