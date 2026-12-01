@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:25:49.165643Z",
+  "title": "fix(pipeline): stop replaying consumed HITL events when retrying GoalPipeline verifier",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4448",
+  "number": 4448,
+  "body": "## AgentScope Version\n\n2.0.13dev (based on `main` at `b0ec1f53`)\n\n## Description\n\nFixes #4447\n\n### Background\nWhen `GoalPipeline` resumes a parked verifier with a `UserConfirmResultEvent` or `External…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyuCR7",
+    "head_sha": "e20025d7c5a55a6732f85a55d036c9366267e17e",
+    "base_ref": "main",
+    "additions": 244,
+    "deletions": 20,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
