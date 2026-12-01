@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Ztwo02",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T23:39:00.479378Z",
+  "title": "fix(message): preserve replayed block start timestamps",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4458#issuecomment-7329600784",
+  "number": 4458,
+  "body": "I reported #4457 and tested the one-shot `HintBlockEvent` that this PR lists as out of scope. I replayed the same event, recorded at 10:00 UTC, at 10:05 and 11:00. Both block timestamps changed to the…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "lll-hhh",
+    "commenter": "Ztwo02"
+  },
+  "at_mobiles": []
+}
