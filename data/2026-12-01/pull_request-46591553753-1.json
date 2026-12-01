@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T06:35:03.936809Z",
+  "title": "fix(tool): serialize concurrent Write/Edit on the same file",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4419",
+  "number": 4419,
+  "body": "Fixes #4316. Two agents writing the same file at the same time could both pass the read-check (mtime) and then both report success, with the later write silently overwriting the earlier one, because s…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "2532c71e23735323faabe8eb5ac841017d453659",
+    "base_ref": "main",
+    "additions": 180,
+    "deletions": 4,
+    "changed_files": 5
+  },
+  "at_mobiles": []
+}
