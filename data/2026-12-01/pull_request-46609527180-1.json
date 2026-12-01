@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T08:43:28.272920Z",
+  "title": "perf(model): defer OpenAI SDK imports until use",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4424",
+  "number": 4424,
+  "body": "Refs #1530.\n\n## Description\n\nImporting `ChatModelBase` loads the OpenAI SDK through the Responses adapter. Importing `JevClassifierModel` does the same through the OpenAI classifier. Both happen befor…",
+  "labels": [
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "0204zll",
+    "head_sha": "da4748f7676612bb26f2f46ad4a1ea24f9874f42",
+    "base_ref": "main",
+    "additions": 10,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
