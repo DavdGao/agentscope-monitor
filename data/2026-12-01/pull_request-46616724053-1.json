@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T09:28:13.800816Z",
+  "title": "fix(workspace): renew E2B sandbox lease during long turns",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3285",
+  "number": 3285,
+  "body": "Fixes the E2B half of the lifecycle-semantics gap mapped in #3276, and closes #3286: the E2B SDK provides `set_timeout()` to extend the server-side lease, but AgentScope never called it — a turn whose…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Koawa265Richard31",
+    "head_sha": "ba50b2dc7d2ef837de0db1d3604e302b03a12cf3",
+    "base_ref": "main",
+    "additions": 833,
+    "deletions": 83,
+    "changed_files": 9
+  },
+  "at_mobiles": []
+}
