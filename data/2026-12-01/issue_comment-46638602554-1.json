@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "its-amann",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T11:40:01.699367Z",
+  "title": "[Bug]: Chat model parameters are not validated at session write time",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4433#issuecomment-7309950939",
+  "number": 4433,
+  "body": "@qbc2016 can I take this? plan is to validate chat_model_config and fallback_chat_model_config parameters in _validate_session_config so a bad value like temperature 99 returns 400 at session create, …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "shengzhaowei",
+    "commenter": "its-amann"
+  },
+  "at_mobiles": []
+}
