@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:34:07.948342Z",
+  "title": "知识库添加多个文档 可以批量加吗",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1779#issuecomment-7314464935",
+  "number": 1779,
+  "body": "/assign\n\n我会在当前的 RAG 示例里补上文本和 PDF 分开入库的做法。使用同一个 `KnowledgeBase`，每份源文件单独调用 `insert_document`，这样每份文件都有自己的文档 ID，也能独立删除。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zkailinzhang",
+    "commenter": "0204zll"
+  },
+  "at_mobiles": []
+}
