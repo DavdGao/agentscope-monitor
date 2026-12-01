@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Solaris-star",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T17:20:20.086552Z",
+  "title": "[Bug]: agent interruption tests can cancel before tools start",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4442#issuecomment-7319133338",
+  "number": 4442,
+  "body": "I reproduced both failures on Linux with Python 3.12.16 at `779f22514f15774763a7189d0e7a9104d3108409`. The two tests pass unchanged on this machine; with the reported 200 ms delay before `Toolkit.call…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "0204zll",
+    "commenter": "Solaris-star"
+  },
+  "at_mobiles": []
+}
