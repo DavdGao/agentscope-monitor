@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:38:05.807793Z",
+  "title": "在a2a协议里面，怎么把图片作为传参，传进来给到大模型？",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1197#issuecomment-7314570107",
+  "number": 1197,
+  "body": "/assign\n\n我会补充 AgentScope 2.x 的 A2A 图片输入示例。当前客户端能发图片，但仓库示例服务只把文本传给模型。我会让示例服务保留内嵌图片，并用离线测试确认图片和文字都到了模型输入。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "dongdk",
+    "commenter": "0204zll"
+  },
+  "at_mobiles": []
+}
