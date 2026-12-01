@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T15:06:08.296957Z",
+  "title": "feat(rag): add HTTP-backed RAGFlow knowledge base",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4450",
+  "number": 4450,
+  "body": "# PR draft for #2481 — DO NOT OPEN until a claim slot is free (/assign first)\n\nTitle: feat(rag): add HTTP-backed RAGFlow knowledge base\n\n## AgentScope Version\n\n2.0.13dev\n\n## Description\n\nFixes #2481.\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyesoso",
+    "head_sha": "365fa29a646710ab0b510f3da7b93c2c2b411fb4",
+    "base_ref": "main",
+    "additions": 1591,
+    "deletions": 18,
+    "changed_files": 9
+  },
+  "at_mobiles": []
+}
