@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T14:10:00.328365Z",
+  "title": "[human in loop]how to interrupt the agent  flow and give a confirm/new information to the agent to continue the flow when coding by fastapi?",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1120#issuecomment-7313796367",
+  "number": 1120,
+  "body": "/assign\n\nI'd like to add a runnable example for the current FastAPI Agent Service. It will show how to park a turn for human confirmation, approve the pending tool call, and interrupt a turn before se…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "fhkankan",
+    "commenter": "0204zll"
+  },
+  "at_mobiles": []
+}
