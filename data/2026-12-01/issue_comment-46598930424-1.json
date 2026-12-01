@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-01T07:30:49.091614Z",
+  "title": "fix(workspace): recover expired OpenSandbox sandboxes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2488#issuecomment-7304140132",
+  "number": 2488,
+  "body": "Thanks for working through lease recovery, especially the concurrent requests and failure cleanup cases. We’re consolidating the OpenSandbox fix in #3274. It covers renewal on cache reuse and recovery…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "RICARDO51167",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
