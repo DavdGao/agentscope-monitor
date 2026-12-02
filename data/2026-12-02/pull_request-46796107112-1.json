@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:34:57.029891Z",
+  "title": "fix(asr): commit DashScope realtime sentences marked by end_time",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4415",
+  "number": 4415,
+  "body": "## Problem\n\n`DashScopeRealtimeASRModel._handle_result` commits a sentence only when the result carries `sentence_end`:\n\n```python\nself._current_sentence = text\nif sentence.get(\"sentence_end\") and text…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "a36627e3a29a4bc3f497d580569bb17ee1146dba",
+    "base_ref": "main",
+    "additions": 57,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
