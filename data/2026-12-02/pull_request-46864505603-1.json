@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "1828703450qqcom-ux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T10:46:23.861689Z",
+  "title": "fix(formatter): degrade unrepairable tool call JSON input to empty dict",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4422",
+  "number": 4422,
+  "body": "## Summary\n\nFixes `ToolJSONDecodeError` crashes in `AnthropicChatFormatter`, `GeminiChatFormatter`, and `OllamaChatFormatter` (as well as their multi-agent subclasses) when formatting `ToolCallBlock` …",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "1828703450qqcom-ux",
+    "head_sha": "91134610087abc6707ada142e33add824c03c76d",
+    "base_ref": "main",
+    "additions": 127,
+    "deletions": 16,
+    "changed_files": 7
+  },
+  "at_mobiles": []
+}
