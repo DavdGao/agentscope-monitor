@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T01:52:09.707614Z",
+  "title": "fix(workspace): renew E2B sandbox lease during long turns",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3285",
+  "number": 3285,
+  "body": "## What changed\n\nE2B workspaces renew their sandbox lease when a cached workspace or a shell or file tool is used. A pending shell command, including a bootstrap command, also renews at each deadline …",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "Koawa265Richard31",
+    "head_sha": "4ce2637b3812a08764cb2280ff090b9b7deab8cf",
+    "base_ref": "main",
+    "additions": 945,
+    "deletions": 83,
+    "changed_files": 9
+  },
+  "at_mobiles": []
+}
