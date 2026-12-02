@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T09:53:33.216202Z",
+  "title": "[Bug]: closing or cancelling a trace stream records the span as ERROR",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3924",
+  "number": 3924,
+  "body": "**<u>AgentScope is an open-source project. To involve a broader community, we recommend asking your questions in English.</u>**\n\n### Prerequisites\n\n- [x] I have searched the existing [issues](https://…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "ccclucky"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "ccclucky"
+  },
+  "at_mobiles": []
+}
