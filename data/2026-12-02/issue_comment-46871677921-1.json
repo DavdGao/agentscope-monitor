@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Ztwo02",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T11:29:28.783172Z",
+  "title": "fix(message): preserve hint timestamps during replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4472#issuecomment-7343986592",
+  "number": 4472,
+  "body": "Thanks, @2SinceJuly, for closing #4470. I’ll continue with #4472 for #4463. Could a maintainer approve the GitHub Actions runs for this fork PR? The regression test and commit hooks passed locally, an…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Ztwo02",
+    "commenter": "Ztwo02"
+  },
+  "at_mobiles": []
+}
