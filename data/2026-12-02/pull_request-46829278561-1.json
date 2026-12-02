@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T07:01:53.739429Z",
+  "title": "fix(rag): preserve PDF page numbers in citations",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4002",
+  "number": 4002,
+  "body": "## AgentScope Version\n\n2.0.12dev\n\n## Description\n\nFixes #4001.\n\nPDFParser records the 1-based page number, and the chunker preserves it. Include that page number when formatting a RAG hit so passages …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Yzzz88",
+    "head_sha": "ee3ca5687661bc0e19ebfb6634ec8ae9baf216b2",
+    "base_ref": "main",
+    "additions": 38,
+    "deletions": 4,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
