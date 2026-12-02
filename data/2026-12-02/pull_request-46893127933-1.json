@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:35:48.390284Z",
+  "title": "fix(workspace): clean gateway payload files after transfer failures",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4488",
+  "number": 4488,
+  "body": "## AgentScope Version\n\n2.0.13dev, based on main at `f788b793`.\n\n## Description\n\n`GatewayClient.exec_request()` leaks temporary payload files when a transfer is interrupted. A request upload can create…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "f55139e5bf20ced24a9405c2f769a4621ed9ce49",
+    "base_ref": "main",
+    "additions": 131,
+    "deletions": 8,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
