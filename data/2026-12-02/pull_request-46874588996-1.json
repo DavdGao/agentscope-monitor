@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T11:47:11.565370Z",
+  "title": "fix(tui): skip the diff file-header pair regardless of preamble",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3915",
+  "number": 3915,
+  "body": "Fixes #3912\n\n## Problem\n\n`_diff_stats` in `src/agentscope/tui/_messages.py` counts added/removed\nlines of a unified diff from a tool result's `metadata[\"diff\"]`, but it\nassumes the `---`/`+++` file-he…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "indexGin",
+    "head_sha": "f4879bc3539bc3ec4b67e5a0aa03219a1a78e2d8",
+    "base_ref": "main",
+    "additions": 42,
+    "deletions": 6,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
