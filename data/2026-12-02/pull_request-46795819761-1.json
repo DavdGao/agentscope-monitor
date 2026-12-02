@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "farfriend",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:32:39.160893Z",
+  "title": "feat(model): add zhipu (glm) chat model support",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4466",
+  "number": 4466,
+  "body": "## AgentScope Version\n\n`2.0.12dev`, rebased on current `main` (`4f20632`).\n\n## Description\n\nAdds a first-class Zhipu AI (GLM) chat model provider, following the design approved in\n[Discussion #4091](h…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "farfriend",
+    "head_sha": "493eabc553c3be874edaa886655616938dddfcf6",
+    "base_ref": "main",
+    "additions": 1302,
+    "deletions": 0,
+    "changed_files": 11
+  },
+  "at_mobiles": []
+}
