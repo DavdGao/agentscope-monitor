@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "GamerDubz",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T12:29:53.256519Z",
+  "title": "feat(plugins): add agents plugin marketplace",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4482",
+  "number": 4482,
+  "body": "## PR Title Format\n\n`feat(plugins): add agents plugin marketplace`\n\n## AgentScope Version\n\nThis change is docs and plugin metadata only. It does not depend on a specific AgentScope runtime version.\n\n#…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "GamerDubz",
+    "head_sha": "4ec536b9b1b1e908deecae296d62154326d69813",
+    "base_ref": "main",
+    "additions": 1040,
+    "deletions": 0,
+    "changed_files": 16
+  },
+  "at_mobiles": []
+}
