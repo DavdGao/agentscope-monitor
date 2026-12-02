@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "lihongyuan99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T11:32:16.031575Z",
+  "title": "fix(mcp): keep embedded binary resources in tool results",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4481",
+  "number": 4481,
+  "body": "## Summary\n\n`MCPTool` converts `TextContent`, `ImageContent`, `AudioContent`, `ResourceLink` and the text half of `EmbeddedResource`. The other half of `EmbeddedResource` — `BlobResourceContents` — ha…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "lihongyuan99",
+    "head_sha": "840158bc0a419bf00d88853fe687350dd58774e5",
+    "base_ref": "main",
+    "additions": 128,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
