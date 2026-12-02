@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "kassdinzheng123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T08:08:18.488443Z",
+  "title": "fix(realtime): release OpenAI and xAI sockets on failed connect or cancelled close",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4469",
+  "number": 4469,
+  "body": "Fixes #4468\n\n## PR Title Format\n\n`fix(realtime): release OpenAI and xAI sockets on failed connect or cancelled close`\n\n## AgentScope Version\n\n`2.0.13dev` (Python 3.12.16, Linux x86_64)\n\n## Description…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "kassdinzheng123",
+    "head_sha": "67530ab55a8446c8751da00ce88f9eb78a1643e7",
+    "base_ref": "main",
+    "additions": 845,
+    "deletions": 40,
+    "changed_files": 5
+  },
+  "at_mobiles": []
+}
