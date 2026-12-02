@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:13:45.346846Z",
+  "title": "fix(agent): don't persist a truncated tool-call input when the reply is interrupted",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4496",
+  "number": 4496,
+  "body": "Fixes #2469。修复点在 Agent.interrupt_reply：json.loads 失败的 input 规范化为 \"{}\"，有效输入不动。改动：src/agentscope/agent/_agent.py、tests/agent_interrupt_test.py。验证：tests/agent_interrupt_test.py 全文件 16 passed。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "b1969a02c36a295608e86b04676652ccf122ebd0",
+    "base_ref": "main",
+    "additions": 165,
+    "deletions": 47,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
