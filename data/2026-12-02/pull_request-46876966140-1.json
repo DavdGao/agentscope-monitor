@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T12:01:48.985163Z",
+  "title": "fix(mcp): close stateful clients whose handshake is still running",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3922",
+  "number": 3922,
+  "body": "## What\n\n`MCPClient.close()` raised `RuntimeError(\"not connected. Call connect() first.\")` whenever the stateful handshake was still in progress. This PR makes `close()` during a running handshake req…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Wilson0511",
+    "head_sha": "bf08da34b70d264508b8a9d2f93ca1a574403a78",
+    "base_ref": "main",
+    "additions": 533,
+    "deletions": 90,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
