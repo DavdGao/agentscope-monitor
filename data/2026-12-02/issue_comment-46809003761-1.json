@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yuchengpersonal",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T04:20:22.065956Z",
+  "title": "fix(tool): state original and omitted lengths in shell truncation notice",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4467#issuecomment-7334787044",
+  "number": 4467,
+  "body": "Closing this as an accidental duplicate: it was re-created by mistake when a helper script was invoked with the wrong arguments, re-running the submission flow of the earlier PR #4270. Issue #4191 was…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yuchengpersonal",
+    "commenter": "yuchengpersonal"
+  },
+  "at_mobiles": []
+}
