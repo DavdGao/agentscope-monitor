@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:36:00.040211Z",
+  "title": "[Bug]: legacy .xls parsing loses native Excel cell types",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4499",
+  "number": 4499,
+  "body": "The native-cell restoration in #4332 covers .xlsx. With a legacy binary .xls workbook containing booleans and numbers in the same column, the JSON and Markdown parsing paths can still coerce those val…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
