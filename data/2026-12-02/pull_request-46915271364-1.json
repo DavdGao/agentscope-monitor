@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:30:02.096013Z",
+  "title": "fix(model): keep Moonshot streamed tool calls separate when the server omits index",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4493",
+  "number": 4493,
+  "body": "同上，适配器为 Moonshot。改动：src/agentscope/model/_moonshot/_model.py、tests/model_moonshot_test.py。验证：全文件 28 passed + 115 subtests。",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "ab0e9d47076fac645511ccbae74e1bcef4620a2b",
+    "base_ref": "main",
+    "additions": 81,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
