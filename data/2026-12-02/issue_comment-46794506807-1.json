@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:22:43.708975Z",
+  "title": "[Bug]: knowledge-document sweeps silently skip every document whose user id contains a colon",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4159#issuecomment-7332759286",
+  "number": 4159,
+  "body": "Renewing the claim so it does not lapse tomorrow (the bot set 2026-12-03).\n\nOne fact worth putting in front of whoever decides between the two PRs: **#3696 is now `CONFLICTING` with `main`** (`mergeab…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
