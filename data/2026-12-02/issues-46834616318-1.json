@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T07:40:54.440224Z",
+  "title": "[Bug]: RAG citations lose page numbers from PDF search hits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4001",
+  "number": 4001,
+  "body": "### Prerequisites\n- [x] I searched for existing issues and pull requests.\n\n### Problem\n\nPDFParser keeps the 1-based page number in each section. ApproxTokenChunker carries that value into each chunk, …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "Yzzz88"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Yzzz88"
+  },
+  "at_mobiles": []
+}
