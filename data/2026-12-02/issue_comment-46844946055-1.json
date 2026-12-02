@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chinaux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T08:49:55.481699Z",
+  "title": "feat(rag): add zvec vector store backend",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4387#issuecomment-7339983291",
+  "number": 4387,
+  "body": "On the reuse claim — you are right and I have narrowed it. The description now says the reuse covers collections `ZvecStore` itself created, and names the record layout the adapter expects (`document_…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "chinaux",
+    "commenter": "chinaux"
+  },
+  "at_mobiles": []
+}
