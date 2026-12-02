@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "kassdinzheng123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T04:57:09.990019Z",
+  "title": "[Bug]: OpenAIRealtimeModel and XAIRealtimeModel leak WebSockets/readers on connect failure or cancelled close and mix events across reconnects",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4468",
+  "number": 4468,
+  "body": "## Background / Description\n\n`OpenAIRealtimeModel` (`src/agentscope/realtime/_openai/_model.py`) and `XAIRealtimeModel` (`src/agentscope/realtime/_xai/_model.py`) have four related lifecycle and sessi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "kassdinzheng123"
+  },
+  "at_mobiles": []
+}
