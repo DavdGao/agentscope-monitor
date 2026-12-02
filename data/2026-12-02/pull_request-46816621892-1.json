@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Ztwo02",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T05:22:34.253162Z",
+  "title": "fix(message): preserve hint timestamps during replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4472",
+  "number": 4472,
+  "body": "## AgentScope Version\n\nAgentScope `2.0.13dev`, tested with Python 3.12.0 on Windows 11.\n\n## Description\n\nFixes #4463.\n\n`Msg.append_event()` reconstructed a one-shot `HintBlock` with timestamps from th…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": true,
+    "author": "Ztwo02",
+    "head_sha": "a362b348bdad7da92581681b9c2cfde9fb484a6e",
+    "base_ref": "main",
+    "additions": 44,
+    "deletions": 6,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
