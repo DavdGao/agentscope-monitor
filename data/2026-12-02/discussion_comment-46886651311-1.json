@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "srpadmanabhuni",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T12:59:16.004099Z",
+  "title": "Add a coding-agent evaluation example?",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4054#discussioncomment-20080634",
+  "number": 4054,
+  "body": "+1 to pytest tasks instead of an LLM judge. It keeps results reproducible and cheap to re-run. Disclosure: I work on agent trace testing at AiEnsured. Three suggestions from doing similar work:\n\n- **S…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "srpadmanabhuni",
+    "discussion_author": "Greyrat-chengC"
+  },
+  "at_mobiles": []
+}
