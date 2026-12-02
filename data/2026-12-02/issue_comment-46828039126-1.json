@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T06:52:27.713048Z",
+  "title": "fix(tui): compare elapsed timestamps with a consistent clock",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4006#issuecomment-7337502239",
+  "number": 4006,
+  "body": "Thanks for looking into this. I’m closing this PR because the existing code already calculates elapsed time correctly when a running block has a UTC-aware start time. The regression test makes `dateti…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Kiko0301",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
