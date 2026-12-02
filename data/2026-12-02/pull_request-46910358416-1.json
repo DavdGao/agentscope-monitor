@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:05:48.161176Z",
+  "title": "fix(model): keep DeepSeek streamed tool calls separate when the server omits index",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4492",
+  "number": 4492,
+  "body": "同上，适配器为 DeepSeek。改动：src/agentscope/model/_deepseek/_model.py、tests/model_deepseek_test.py。验证：全文件 23 passed。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "ec2556d6388b52eca2c14e08d86ed5eb00717b46",
+    "base_ref": "main",
+    "additions": 85,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
