@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T10:30:11.935821Z",
+  "title": "fix(utils): preserve example annotations when flattening schemas",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4477#issuecomment-7342552996",
+  "number": 4477,
+  "body": "This touches the flattening path that already preserves `default`, `const`, `enum`, and `examples`. Singular `example` is still traversed as schema data, so a literal `$ref` or `$defs` key inside an e…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
