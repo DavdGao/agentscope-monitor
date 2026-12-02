@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:22:47.359477Z",
+  "title": "fix(workflows): apply the open-PR rule when granting a claim",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4170#issuecomment-7332765212",
+  "number": 4170,
+  "body": "Status line, mirroring the note on #4169 (where the claim is renewed): `mergeable / clean`, one file, YAML only, all checks green.\n\nContext for why I am commenting at all: this has been open since 11-…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
