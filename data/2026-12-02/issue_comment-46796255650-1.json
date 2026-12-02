@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "farfriend",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:36:02.829101Z",
+  "title": "feat(model): add zhipu (glm) chat model support",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4466#issuecomment-7332998186",
+  "number": 4466,
+  "body": "Heads-up: the Pre-commit, Python Unittest Coverage and PR Title workflows show \u0007ction_required — they are waiting for a maintainer to approve running them on this fork. Locally everything passes: pre-…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "farfriend",
+    "commenter": "farfriend"
+  },
+  "at_mobiles": []
+}
