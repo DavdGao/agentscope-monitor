@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:12:15.719102Z",
+  "title": "[Bug]: agent interruption tests can cancel before tools start",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4442",
+  "number": 4442,
+  "body": "### Prerequisites\n\n- [x] I searched for reports and PRs covering these cancellation tests.\n- [x] This report includes a local reproduction.\n\n### Background / Description\n\nThe tests in `tests/agent_int…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
