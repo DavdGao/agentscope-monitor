@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:34:50.215885Z",
+  "title": "fix(workspace): lease a workspace for the whole run",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3694",
+  "number": 3694,
+  "body": "## Problem\n\nEvery workspace manager caches built workspaces and evicts a cache\nentry once its *last access* is older than `ttl`:\n\n```python\nexpired_ids = [\n    wid\n    for wid, (_, ts) in self._cache.…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "39f88d47e2af5d132162c64f9d81b942a5910bda",
+    "base_ref": "main",
+    "additions": 327,
+    "deletions": 191,
+    "changed_files": 19
+  },
+  "at_mobiles": []
+}
