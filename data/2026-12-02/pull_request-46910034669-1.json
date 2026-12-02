@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:04:13.625330Z",
+  "title": "fix(model): keep DashScope streamed tool calls separate when the server omits index",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4491",
+  "number": 4491,
+  "body": "参照 #4010，同类问题 #4011 只修了 OpenAI Chat，未覆盖 DashScope 适配器。index 为 None 时按 (\"id\", id) 键入，新 id 开新调用、无 id 续最近一次；有 index 时行为完全不变。改动：src/agentscope/model/_dashscope/_model.py、tests/model_dashscope_test.py。验证：t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "335709834afad569932d151269307331a40fcf01",
+    "base_ref": "main",
+    "additions": 81,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
