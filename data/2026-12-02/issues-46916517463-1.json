@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:36:01.343102Z",
+  "title": "[Bug]: OpenAI base64 embeddings reach the vector cache as strings",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4498",
+  "number": 4498,
+  "body": "Pass `encoding_format=\"base64\"` to the OpenAI embedding model and request an embedding using an SDK-compatible transport that returns base64-encoded float32 data. The model returns the encoded string …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
