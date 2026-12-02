@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:30:46.770555Z",
+  "title": "fix(model): keep Volcengine streamed tool calls separate when the server omits index",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4494",
+  "number": 4494,
+  "body": "同上，适配器为 Volcengine。改动：src/agentscope/model/_volcengine/_model.py、tests/model_volcengine_test.py。验证：全文件 25 passed。",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "166184b8cf3705fd167498d44a46b2341e815e21",
+    "base_ref": "main",
+    "additions": 85,
+    "deletions": 5,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
