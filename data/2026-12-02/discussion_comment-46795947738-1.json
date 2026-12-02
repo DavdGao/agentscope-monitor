@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "farfriend",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:33:36.319942Z",
+  "title": "Proposal: first-class Zhipu AI (GLM) chat model provider",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4091#discussioncomment-20069026",
+  "number": 4091,
+  "body": "Opened #4466 with the full provider (model, formatter, credential, model cards and offline tests), rebased on current `main`. Thanks for the pointers to Moonshot and Ollama — the always-on thinking gu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "farfriend",
+    "discussion_author": "farfriend"
+  },
+  "at_mobiles": []
+}
