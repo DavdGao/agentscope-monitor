@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "lihongyuan99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T11:33:56.632227Z",
+  "title": "fix(workspace): report a cut-off K8s exec stream as an unknown outcome",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2891",
+  "number": 2891,
+  "body": "## Summary\n\n`K8sBackend.exec_shell` reported `exit_code=0` — a success — when the exec\nstream ended before the Pod delivered its channel-3 status frame, which is\nexactly what aiohttp does with a broke…",
+  "labels": [
+    "state/stale-pr",
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "lihongyuan99",
+    "head_sha": "b0614926d0918e7a40da1cd2be09a01299fe1e7c",
+    "base_ref": "main",
+    "additions": 247,
+    "deletions": 3,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
