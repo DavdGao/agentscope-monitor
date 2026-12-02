@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:31:31.689956Z",
+  "title": "fix(formatter): reuse one cached file per unsupported base64 tool result",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4495",
+  "number": 4495,
+  "body": "Fixes #2173。落盘改为按 SHA-256(media_type + b\"\\0\" + bytes) 命名、固定缓存目录 $TMPDIR/agentscope_unsupported_media，已存在则复用；并发写用同目录临时文件 + os.replace 原子落位。改动：src/agentscope/formatter/_formatter_base.py、新 tests/formatt…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "c317f3f066f94d2ccc7d6df883094d0ffa340611",
+    "base_ref": "main",
+    "additions": 158,
+    "deletions": 14,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
