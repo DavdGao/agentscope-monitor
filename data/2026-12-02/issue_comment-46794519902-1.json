@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:22:41.744563Z",
+  "title": "fix(storage): escape index tokens so both global sweeps can find colon-bearing user ids",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4160#issuecomment-7332761062",
+  "number": 4160,
+  "body": "Status line only, so the decision does not need to be rebuilt from a 12-day-old diff: `mergeable / clean`, every check green, three `fakeredis` tests that fail on unmodified `main`.\n\nThe competing #36…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
