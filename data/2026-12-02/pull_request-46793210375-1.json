@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:12:09.892621Z",
+  "title": "test(agent): wait for tool readiness before cancelling",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4445",
+  "number": 4445,
+  "body": "## AgentScope version\n\n2.0.13.dev0\n\n## Description\n\nFixes #4442.\n\nThe cancellation tests used a 50 ms sleep before cancelling, even though their assertions require the tool calls to be in flight. Unde…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": true,
+    "draft": false,
+    "author": "0204zll",
+    "head_sha": "8fc63b9eea78d1ff4137271d6bec111edb6a9d6a",
+    "base_ref": "main",
+    "additions": 74,
+    "deletions": 47,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
