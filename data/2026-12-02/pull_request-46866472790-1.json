@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "uhhgxg",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T10:58:13.319518Z",
+  "title": "test(tui): give realtime stream waits a load-tolerant CI budget",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4479",
+  "number": 4479,
+  "body": "## AgentScope Version\n\n2.0.13dev (main @ 24b0ec8)\n\n## Description\n\n`Python Unittest Coverage` on `main` failed twice on 2026-12-02 with the same test, on both the ubuntu-latest and macos-26 lanes (run…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "uhhgxg",
+    "head_sha": "0a67a64c0a052ba648ad3a17ab1ebba9814a5fd8",
+    "base_ref": "main",
+    "additions": 6,
+    "deletions": 2,
+    "changed_files": 1
+  },
+  "at_mobiles": []
+}
