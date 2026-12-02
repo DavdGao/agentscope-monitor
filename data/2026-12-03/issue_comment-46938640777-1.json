@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Solaris-star",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T18:20:10.844420Z",
+  "title": "fix(scheduler): fail startup when initial subscription fails",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4474#issuecomment-7353732818",
+  "number": 4474,
+  "body": "There may be an overlap with the still-open #3725 (from #3724). I compared the exact `__aenter__` / `_listen` methods at `bb5492d` and `27f58be` using an in-process async-iterator stub, without a real…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wuwenbo0626",
+    "commenter": "Solaris-star"
+  },
+  "at_mobiles": []
+}
