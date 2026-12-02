@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "MannXo",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T14:38:50.493584Z",
+  "title": "feat(channel): add Slack channel support",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2267#issuecomment-7348892041",
+  "number": 2267,
+  "body": "Merged main again (`8798f640`) to clear the conflict. Nothing else changed: the only conflict was in `tests/service_chat_channel_delivery_test.py`, where #3694 made the test `_WorkspaceManager` subcla…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "MannXo",
+    "commenter": "MannXo"
+  },
+  "at_mobiles": []
+}
