@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T10:29:35.447276Z",
+  "title": "fix(utils): preserve example annotations when flattening schemas",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4477",
+  "number": 4477,
+  "body": "## AgentScope Version\n\n2.0.13dev (`main` at `24b0ec833ee90ad5448ad83b2321b7c504c935ff`)\n\n## Description\n\n`_flatten_json_schema` preserves literal instance data under `default`, `const`, `enum`, and `e…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "he-yufeng",
+    "head_sha": "17dbb7fd821384b7450ba0fbb4a6439881aa2293",
+    "base_ref": "main",
+    "additions": 39,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
