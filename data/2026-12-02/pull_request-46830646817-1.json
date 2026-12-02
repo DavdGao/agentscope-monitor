@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T07:11:54.579815Z",
+  "title": "fix(rag): roll back a MongoDB collection when its index fails",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3987",
+  "number": 3987,
+  "body": "## Problem\n\n`MongoDBStore.create_collection()` creates the MongoDB collection before\ncreating its vector search index. If index creation or the readiness wait\nfails (including cancellation), the empty…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "603bc9968b1e612a49f42306435c52cddc681c5b",
+    "base_ref": "main",
+    "additions": 192,
+    "deletions": 23,
+    "changed_files": 4
+  },
+  "at_mobiles": []
+}
