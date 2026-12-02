@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "GamerDubz",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T12:31:58.743278Z",
+  "title": "Add an agent-agnostic plugin marketplace (.agents/plugins) with Claude Code and Codex manifests",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4483",
+  "number": 4483,
+  "body": "AgentScope skills can't currently be installed as a plugin from agent hosts that read `.agents/plugins`, Claude Code or Codex. Adding a marketplace manifest and plugin manifests would let users instal…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "GamerDubz"
+  },
+  "at_mobiles": []
+}
