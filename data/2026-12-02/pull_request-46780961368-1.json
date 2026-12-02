@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T00:41:20.432432Z",
+  "title": "fix(agent): skip context compression when no messages can be compressed",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4453",
+  "number": 4453,
+  "body": "## AgentScope Version\n\n2.0.13dev\n\n## Description\n\nFixes #4451\n\n### Root Cause\nIn `Agent._compress_context_impl` (`src/agentscope/agent/_agent.py`), after `_split_context_for_compression` returns an em…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "xiaoyuCR7",
+    "head_sha": "d6e3ffa1cd272d38c91c8a15e2fee77870430344",
+    "base_ref": "main",
+    "additions": 155,
+    "deletions": 21,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
