@@ -1,0 +1,33 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:06:15.030830Z",
+  "title": "feat(rag): support updating knowledge base chunker configuration",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2440",
+  "number": 2440,
+  "body": "## AgentScope Version\n\n2.0.7\n\n## Description\n\n### Summary\n\nEnable users to update the chunker type and parameters of an existing knowledge base from the web UI.\n\n### Changes\n\n- Extend the knowledge ba…",
+  "labels": [
+    "pr/awaiting-review",
+    "pr/no-linked-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "qbc2016",
+    "head_sha": "65e25a4bc3511e24710b00d96642fa1c19a56663",
+    "base_ref": "main",
+    "additions": 9395,
+    "deletions": 1000,
+    "changed_files": 66
+  },
+  "at_mobiles": []
+}
