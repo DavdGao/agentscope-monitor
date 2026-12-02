@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T16:05:54.573383Z",
+  "title": "[Bug]: OpenAI base64 embeddings reach the vector cache as strings",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4498#issuecomment-7351374653",
+  "number": 4498,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "0204zll",
+    "commenter": "0204zll"
+  },
+  "at_mobiles": []
+}
