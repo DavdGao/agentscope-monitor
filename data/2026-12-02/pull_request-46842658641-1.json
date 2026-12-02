@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T08:35:35.579882Z",
+  "title": "fix(tracing): don't record early stream close or cancellation as span ERROR",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3925",
+  "number": 3925,
+  "body": "Closes #3924\n\n## Problem\n\n`TracingMiddleware`'s three async-generator hooks caught `BaseException` and routed everything through `_set_span_error_status()`. Two control-flow exceptions reach them rout…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "inchang-ing",
+    "head_sha": "d95c8e69a15f8491ba36c4a52f0d02827469ca4c",
+    "base_ref": "main",
+    "additions": 279,
+    "deletions": 51,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
