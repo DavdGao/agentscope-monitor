@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:11:59.725119Z",
+  "title": "Support opt-in discovery for large and changing tool catalogs",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4464",
+  "number": 4464,
+  "body": "## Problem\n\nAgentScope normally sends the schemas of all active tools with each model request. In sessions with large Python or MCP tool catalogs, most schemas are unused on a given turn. Adding a too…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
