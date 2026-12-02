@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "shengzhaowei",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T15:32:40.799825Z",
+  "title": "fix(session): repair persisted tool calls that lack matching results on load",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4497",
+  "number": 4497,
+  "body": "Fixes #1888。新增 SessionService.repair_orphaned_tool_calls()（src/agentscope/app/_service/_session.py），在 ChatService._run_impl 加载持久化 state 后调用：扫描全部 assistant 消息，无匹配结果且状态非 ASKING/SUBMITTED 的调用补 INTERRUPTE…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "shengzhaowei",
+    "head_sha": "b01c0e7a775e39c3c0b7b4e04fc3e2b96be5b532",
+    "base_ref": "main",
+    "additions": 258,
+    "deletions": 1,
+    "changed_files": 3
+  },
+  "at_mobiles": []
+}
