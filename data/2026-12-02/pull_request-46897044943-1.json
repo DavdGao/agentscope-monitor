@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:57:16.968177Z",
+  "title": "fix(embedding): honor configured Gemini multimodal parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4489",
+  "number": 4489,
+  "body": "## AgentScope Version\n\n2.0.13dev, based on main `f788b7939d81da34c6d0bf6bf48228fcee0e602e`.\n\n## Description\n\n`GeminiEmbeddingModel(model=\"gemini-embedding-2\", parameters=GeminiEmbeddingModel.Parameter…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "6d29ec2142459b34bef45339f564e347cb274fef",
+    "base_ref": "main",
+    "additions": 76,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
