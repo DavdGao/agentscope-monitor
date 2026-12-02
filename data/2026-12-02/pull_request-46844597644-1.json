@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T08:47:46.603866Z",
+  "title": "fix(message): replay HintBlock with the recorded event timestamp",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4470",
+  "number": 4470,
+  "body": "## Problem\n\n`Msg.append_event()` rebuilds a one-shot `HintBlock` from the recorded `HintBlockEvent`, but it does not carry the event's `created_at`:\n\n```python\ncase EventType.HINT_BLOCK:\n    hint_bloc…",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "merged": false,
+    "draft": false,
+    "author": "2SinceJuly",
+    "head_sha": "38cdbd44d47555f2837ad777e3662a31b39e8eaf",
+    "base_ref": "main",
+    "additions": 23,
+    "deletions": 1,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
