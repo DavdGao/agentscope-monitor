@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yyydddkkk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:23:04.925624Z",
+  "title": "[Bug]: tool: FunctionTool rejects functions with a model_dump parameter",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4484",
+  "number": 4484,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and discussions and did not find a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\n`FunctionTool` raises `Value…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yyydddkkk"
+  },
+  "at_mobiles": []
+}
