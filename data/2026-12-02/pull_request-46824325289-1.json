@@ -1,0 +1,32 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "synchronize",
+  "action_cn": "更新提交",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T06:24:12.721909Z",
+  "title": "fix(tool): build input schemas for underscore-prefixed parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4032",
+  "number": 4032,
+  "body": "Fixes #4335\n\n## Summary\n\n`_extract_input_schema()` feeds every signature parameter straight into `pydantic.create_model()`, which rejects field names starting with an underscore (they read as private …",
+  "labels": [
+    "pr/awaiting-review"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "laoyyu",
+    "head_sha": "6407248b05b202a436b4042e05cc7c426ab137a8",
+    "base_ref": "main",
+    "additions": 154,
+    "deletions": 8,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
