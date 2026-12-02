@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "wuwenbo0626",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T07:03:58.311207Z",
+  "title": "[Bug]: SchedulerManager can wait indefinitely when its initial subscription fails",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4473",
+  "number": 4473,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this does not appear to be a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\n`Sch…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "wuwenbo0626"
+  },
+  "at_mobiles": []
+}
