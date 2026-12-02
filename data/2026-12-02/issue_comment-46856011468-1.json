@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "farfriend",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T09:56:17.365684Z",
+  "title": "feat(model): add zhipu (glm) chat model support",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4466#issuecomment-7341706017",
+  "number": 4466,
+  "body": "Thanks for the review — all six points are addressed in `9f250b1`:\n\n1. **`finish_reason=\"sensitive\"`** now raises `ContentBlockedError` in both the streaming and non-streaming parsers when `raise_on_c…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "farfriend",
+    "commenter": "farfriend"
+  },
+  "at_mobiles": []
+}
