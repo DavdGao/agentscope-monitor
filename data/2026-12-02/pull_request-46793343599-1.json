@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T02:13:30.707937Z",
+  "title": "feat(agent): add opt-in portable tool discovery",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4465",
+  "number": 4465,
+  "body": "Fixes #4464\n\n## AgentScope Version\n\n`2.0.13dev`\n\n## Description\n\nLarge or changing tool catalogs can make model requests longer and invalidate a cached prompt prefix. This adds an opt-in discovery mod…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "qbc2016",
+    "head_sha": "46fc25a1539d4392c49fa8698bb588c9b3c26831",
+    "base_ref": "main",
+    "additions": 3483,
+    "deletions": 236,
+    "changed_files": 34
+  },
+  "at_mobiles": []
+}
