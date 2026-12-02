@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T10:29:18.101181Z",
+  "title": "[Bug]: schema flattening rewrites literal $ref values inside example annotations",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4476",
+  "number": 4476,
+  "body": "### Background / Description\n\n`_flatten_json_schema` preserves instance data under `default`, `const`, `enum`, and `examples`, but not under `example`. The singular `example` annotation is used by Ope…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "he-yufeng"
+  },
+  "at_mobiles": []
+}
