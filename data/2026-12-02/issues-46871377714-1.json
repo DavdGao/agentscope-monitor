@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "lihongyuan99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T11:27:38.238072Z",
+  "title": "[Bug]: MCP embedded binary resources arrive as an empty tool result",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4480",
+  "number": 4480,
+  "body": "## Summary\n\nAn MCP tool result that embeds a **binary** resource (`EmbeddedResource` wrapping `BlobResourceContents`) arrives at the agent as `ToolChunk(content=[])`. The call is reported as successfu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "lihongyuan99"
+  },
+  "at_mobiles": []
+}
