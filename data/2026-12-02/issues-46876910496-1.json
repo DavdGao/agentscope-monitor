@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T12:01:23.722993Z",
+  "title": "Redis upsert_message double-inserts a message under concurrent writers",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3895",
+  "number": 3895,
+  "body": "### Description\n\n`RedisStorage.upsert_message` decides insert-vs-update with two separate steps — read the id index (`SISMEMBER`), then write (`RPUSH` + `SADD`) — with no lock, `WATCH`, or Lua in betw…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Wilson0511"
+  },
+  "at_mobiles": []
+}
