@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kassdinzheng123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T08:51:33.758078Z",
+  "title": "fix(realtime): release OpenAI and xAI sockets on failed connect or cancelled close",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4469#issuecomment-7340017059",
+  "number": 4469,
+  "body": "Thanks for the review and the simplification idea! Applied in `c55fffc1` for both `OpenAIRealtimeModel` and `XAIRealtimeModel` (-82 net lines):\n\n- Collapsed teardown into a single retained `self._clos…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kassdinzheng123",
+    "commenter": "kassdinzheng123"
+  },
+  "at_mobiles": []
+}
