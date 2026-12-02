@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:27:36.544128Z",
+  "title": "fix(realtime): skip running tool outputs when replaying DashScope history",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4486",
+  "number": 4486,
+  "body": "When `DashScopeAudioRealtimeModel.replay_history()` receives a running tool-result snapshot followed by the completed result for the same call ID, it currently sends both as `function_call_output` ite…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "5903bc7140ae7f16a21d6382dfe37b140252794f",
+    "base_ref": "main",
+    "additions": 75,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
