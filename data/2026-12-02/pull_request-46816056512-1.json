@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T05:17:54.414882Z",
+  "title": "refactor(formatter): add off-loop media read helpers",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4471",
+  "number": 4471,
+  "body": "## Problem\n\nEvery async formatter that renders a remote `URLSource` (or decodes a base64 `DataBlock`) does the read on the event-loop thread inside `async def format()`. A slow disk or a remote downlo…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "2SinceJuly",
+    "head_sha": "9f39c07b11121837a785e9bb0ec8652d1b3af896",
+    "base_ref": "main",
+    "additions": 143,
+    "deletions": 0,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
