@@ -1,0 +1,30 @@
+{
+  "event_name": "pull_request",
+  "event_cn": "Pull Request",
+  "emoji": "🔀",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-02T13:58:14.301754Z",
+  "title": "fix(embedding): honor configured Ollama embedding parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4490",
+  "number": 4490,
+  "body": "## AgentScope Version\n\n2.0.13dev, based on main `f788b7939d81da34c6d0bf6bf48228fcee0e602e`.\n\n## Description\n\n`OllamaEmbeddingModel(..., parameters=OllamaEmbeddingModel.Parameters(truncate=False, optio…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "author": "Kiko0301",
+    "head_sha": "1e099102038834ef5e7bf161c24d0c7d7df0c2bc",
+    "base_ref": "main",
+    "additions": 67,
+    "deletions": 2,
+    "changed_files": 2
+  },
+  "at_mobiles": []
+}
