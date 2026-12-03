@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Winoren",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:20:56.430039Z",
+  "title": "[Bug]: GoalPipeline retries while a partially confirmed participant is still parked",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4523",
+  "number": 4523,
+  "body": "## Background\n\nAn executor or verifier can park on two tool calls in one reply. After the first `UserConfirmResultEvent` supplies only one answer, `Agent.reply_stream` emits that tool result and retur…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Winoren"
+  },
+  "at_mobiles": []
+}
