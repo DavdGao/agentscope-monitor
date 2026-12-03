@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wuwenbo0626",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T06:42:30.162870Z",
+  "title": "[Bug]: SchedulerManager can wait indefinitely when its initial subscription fails",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4473#issuecomment-7370135177",
+  "number": 4473,
+  "body": "Closing this as a duplicate of #3724. The earlier #3725 already carries the same fix and includes the additional pre-ready EOF and startup cancellation coverage. Thank you for the review and compariso…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "wuwenbo0626",
+    "commenter": "wuwenbo0626"
+  },
+  "at_mobiles": []
+}
