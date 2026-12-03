@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:42:30.914771Z",
+  "title": "[Bug]: Generic XLSX uploads fail to index when the host MIME mapping is missing",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4405",
+  "number": 4405,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues, pull requests and discussions for XLSX/Excel uploads with `application/octet-stream` and for filename fallback.\n- [x] This is a bug affecting a…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
