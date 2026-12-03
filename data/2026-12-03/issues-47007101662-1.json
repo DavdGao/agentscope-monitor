@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T00:54:37.527841Z",
+  "title": "[Bug]: FunctionTool drops ordinary _agent_state parameters when state injection is disabled",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4515",
+  "number": 4515,
+  "body": "### Background / Description\n\n`FunctionTool` unconditionally removes any parameter named `_agent_state` from the generated input schema, even when the tool was created with the default `is_state_injec…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "laoyyu"
+  },
+  "at_mobiles": []
+}
