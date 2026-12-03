@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T10:17:26.983190Z",
+  "title": "[Bug]: On Windows, `.env.` or `.env::$DATA` skips the dangerous-path check for a new file",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4403",
+  "number": 4403,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "anishmehta24"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "anishmehta24"
+  },
+  "at_mobiles": []
+}
