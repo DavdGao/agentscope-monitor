@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T03:02:16.942838Z",
+  "title": "bug(tool): escaped delimiters in sed substitution expressions bypass check_sed_constraints",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4384",
+  "number": 4384,
+  "body": "**Describe the bug**\n\nIn `BashCommandParser.check_sed_constraints` (`src/agentscope/tool/_builtin/_bash_parser.py`, step 3 of `Bash.check_permissions`, marked `bypass_immune=True`), Pattern 2 splits `…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "FFXFF1"
+  },
+  "at_mobiles": []
+}
