@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T10:27:53.277146Z",
+  "title": "Preserve output-limit status and support bounded text continuation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4526",
+  "number": 4526,
+  "body": "## Problem\n\nWhen a provider stops at its output limit, an agent can report a partial answer as completed. If the limit cuts off a tool argument or a structured result, repairing the JSON can turn an u…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
