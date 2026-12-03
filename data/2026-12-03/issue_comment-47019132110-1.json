@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T02:22:20.675147Z",
+  "title": "fix(app): reject non-user roles when editing a queued turn",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4380#issuecomment-7365385367",
+  "number": 4380,
+  "body": "Thanks for the patch and the regression tests. A pending queue item can contain a conversation history with both user and assistant messages. With this change, a client that edits only the final user …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "2SinceJuly",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
