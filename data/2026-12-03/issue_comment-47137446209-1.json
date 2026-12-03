@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T15:21:02.719071Z",
+  "title": "[Bug]: tool argument repair silently rewrites values — the dropped-key guard does not detect substitutions from `stream_stable=True`",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4531#issuecomment-7382983966",
+  "number": 4531,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "muyangrendequzhang",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
