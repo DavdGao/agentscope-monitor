@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T09:11:56.771832Z",
+  "title": "[Bug]: ChatInputQueue._claim_chat_input() overwrites terminal submission state during claim recovery",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4412",
+  "number": 4412,
+  "body": "### Describe the bug\n\nIn `ChatInputQueue._claim_chat_input()` (`src/agentscope/app/_manager/_chat_input_queue.py`, lines 941–955), whenever a recovered claim carries a `submission_id`, the submission …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "ApacheWang"
+  },
+  "at_mobiles": []
+}
