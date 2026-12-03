@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wuwenbo0626",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T06:40:30.675411Z",
+  "title": "fix(scheduler): fail startup when initial subscription fails",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4474#issuecomment-7370096171",
+  "number": 4474,
+  "body": "Thanks for catching this and for the detailed comparison. You're right that #3725 predates this PR and covers the same startup failure more completely, including the pre-ready EOF and cancellation cas…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wuwenbo0626",
+    "commenter": "wuwenbo0626"
+  },
+  "at_mobiles": []
+}
