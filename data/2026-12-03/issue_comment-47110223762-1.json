@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "aloneangel45",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T12:54:33.606969Z",
+  "title": "fix(model): map DeepSeek compatibility reasoning_effort aliases",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4513#issuecomment-7379017166",
+  "number": 4513,
+  "body": "@iluv7 Thanks for the detailed review! Updated in `3ccbd14`:\n\n- Widened `DeepSeekChatModel.Parameters.reasoning_effort` to `Literal[\"none\", \"minimal\", \"low\", \"medium\", \"high\", \"xhigh\", \"max\"] | None` …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "aloneangel45",
+    "commenter": "aloneangel45"
+  },
+  "at_mobiles": []
+}
