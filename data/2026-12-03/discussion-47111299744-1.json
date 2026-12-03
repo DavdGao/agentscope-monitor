@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "muyangrendequzhang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T13:00:59.429799Z",
+  "title": "[Question]: deleting a schedule removes the sessions it spawned — should the UI warn first?",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4528",
+  "number": 4528,
+  "body": "## What I observed\n\nWith the default `stateful=False`, every fire of a schedule creates a new\nsession (`_scheduler_manager.py:253-279`). Those sessions appear in the chat\nlist like any other.\n\nDeletin…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "General",
+    "author": "muyangrendequzhang"
+  },
+  "at_mobiles": []
+}
