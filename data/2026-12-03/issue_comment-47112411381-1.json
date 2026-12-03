@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T13:07:32.277473Z",
+  "title": "[Bug]: FunctionTool drops ordinary _agent_state parameters when state injection is disabled",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4515#issuecomment-7379341924",
+  "number": 4515,
+  "body": "/unassign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "laoyyu",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
