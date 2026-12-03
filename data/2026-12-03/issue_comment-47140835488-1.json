@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T15:37:56.544207Z",
+  "title": "fix(tool): extract quoted bash paths and fail closed on expansions",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4534#issuecomment-7383462727",
+  "number": 4534,
+  "body": "Deferring to #4533: ccclucky opened it about a minute before I claimed, and it is the same fix. Closing this to avoid splitting review. One gap worth folding into #4533: unresolved expansions are drop…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "nanami7777777",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
