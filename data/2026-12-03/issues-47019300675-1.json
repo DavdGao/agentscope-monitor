@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T02:23:37.787854Z",
+  "title": "feat(model): add zhipu (glm) chat model support",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4062",
+  "number": 4062,
+  "body": "### Background\n\nAgentScope v2 ships dedicated providers for DeepSeek, Moonshot, MiniMax and\nVolcengine, but Zhipu AI (BigModel, GLM series) is only reachable today by\npointing `OpenAIChatModel` at `ht…",
+  "labels": [
+    "triage/not-a-bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "farfriend"
+  },
+  "at_mobiles": []
+}
