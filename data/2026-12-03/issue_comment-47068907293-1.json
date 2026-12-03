@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "a794756267",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:45:25.493707Z",
+  "title": "[Bug]: SDK SOP steps drop parallel tool requests and can fail after the client answers",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4524#issuecomment-7372621833",
+  "number": 4524,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "a794756267",
+    "commenter": "a794756267"
+  },
+  "at_mobiles": []
+}
