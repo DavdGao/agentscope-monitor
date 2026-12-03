@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T06:52:27.155606Z",
+  "title": "[Bug]: Knowledge base fails to index YAML uploads with a generic Content-Type",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4349",
+  "number": 4349,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions for this case.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\nThe knowledge base advertise…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "xiaoyesoso"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
