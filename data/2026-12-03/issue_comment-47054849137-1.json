@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "a794756267",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T07:04:01.220659Z",
+  "title": "[Bug]: Tracing fails to identify Zhipu provider for ZhipuChatModel and BigModel OpenAI-compatible base URL",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4521#issuecomment-7370545070",
+  "number": 4521,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "a794756267",
+    "commenter": "a794756267"
+  },
+  "at_mobiles": []
+}
