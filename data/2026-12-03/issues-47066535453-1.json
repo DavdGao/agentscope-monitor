@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "a794756267",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:26:40.837206Z",
+  "title": "[Bug]: SDK SOP steps drop parallel tool requests and can fail after the client answers",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4524",
+  "number": 4524,
+  "body": "## Background\n\nAn SDK SOP step can delegate work or verification to an Agent that calls two client-side tools in parallel. A client consuming the entire SOP stream receives only one execution request.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "a794756267"
+  },
+  "at_mobiles": []
+}
