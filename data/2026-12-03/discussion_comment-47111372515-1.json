@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "muyangrendequzhang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T13:01:26.599069Z",
+  "title": "[Question]: deleting a schedule removes the sessions it spawned — should the UI warn first?",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4528#discussioncomment-20108659",
+  "number": 4528,
+  "body": "### Willingness to contribute\n\nIf a change is wanted here, I would like to take it. My understanding of the\noptions, roughly in increasing scope:\n\n1. **UI only** — a confirmation dialog on delete that…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "muyangrendequzhang",
+    "discussion_author": "muyangrendequzhang"
+  },
+  "at_mobiles": []
+}
