@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:16:47.241639Z",
+  "title": "[Bug]: repeated TeamPipeline cancellation interrupts member cleanup",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4395",
+  "number": 4395,
+  "body": "### Background / Description\n\nCancelling a `TeamPipeline.reply_stream` consumer twice can interrupt a member tool's asynchronous cleanup. The first cancellation enters cleanup. A second cancellation w…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Winoren"
+  },
+  "at_mobiles": []
+}
