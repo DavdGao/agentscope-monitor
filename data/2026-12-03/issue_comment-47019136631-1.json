@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T02:22:26.121233Z",
+  "title": "[Bug]: Editing a queued chat message accepts system/assistant roles and bypasses the public chat role check",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3646#issuecomment-7365385918",
+  "number": 3646,
+  "body": "Thanks for reporting this. We want clients to be able to edit a pending conversation history that includes both user and assistant messages. Closing this issue because a user-only restriction would pr…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Tong-bit-art",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
