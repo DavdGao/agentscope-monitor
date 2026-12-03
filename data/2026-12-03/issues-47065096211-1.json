@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T08:16:59.099894Z",
+  "title": "[Bug]: add_memory submits a second raw write after Mem0 Platform queues the first",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4392",
+  "number": 4392,
+  "body": "### Background\n\nThe `add_memory` tool issues a second, raw write when Mem0 Platform has already accepted the extraction job. The Platform client passes through a receipt such as `{\"event_id\": \"evt-a\",…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "Shy7777"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Shy7777"
+  },
+  "at_mobiles": []
+}
