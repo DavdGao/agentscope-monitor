@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T15:35:08.534375Z",
+  "title": "[Bug]: quoted, concatenated and ANSI-C-quoted paths are dropped by extract_file_paths, so ACCEPT_EDITS / DONT_ASK auto-allow outside targets",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4532#issuecomment-7383384805",
+  "number": 4532,
+  "body": "I'd like to take this. The /assign bot still says the issue is being verified, so I can't hold the assignment yet. I have a fix with regression tests for quoted, concatenated and ANSI-C paths, plus fa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ccclucky",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
