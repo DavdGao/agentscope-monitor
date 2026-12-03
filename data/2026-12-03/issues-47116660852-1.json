@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "q2727",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T13:31:59.479947Z",
+  "title": "[Bug]: context compression evicts read_file_cache for files with reserved Write calls",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4529",
+  "number": 4529,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "q2727"
+  },
+  "at_mobiles": []
+}
