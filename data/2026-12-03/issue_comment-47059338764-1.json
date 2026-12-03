@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wang1299",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T07:36:52.038303Z",
+  "title": "feat(app): retry failed knowledge documents explicitly",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4388#issuecomment-7371205335",
+  "number": 4388,
+  "body": "Follow-up to the Pre-commit failure after 186f7f2: f01aa967783c800e84c6080a10939d58a012020d preserves the Redis recovery fix and only adjusts the test fixtures/formatting. It initializes the actor in …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wang1299",
+    "commenter": "wang1299"
+  },
+  "at_mobiles": []
+}
