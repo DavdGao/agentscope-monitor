@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-03T02:25:46.836348Z",
+  "title": "[Bug]: OpenAI base64 embeddings reach the vector cache as strings",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4498#issuecomment-7365446301",
+  "number": 4498,
+  "body": "PR opened: #4518. It decodes a base64 string embedding back to a list of floats in `OpenAIEmbeddingModel._call_api` before the cache write, so both the live response and a cached copy keep the `Embedd…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "0204zll",
+    "commenter": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
