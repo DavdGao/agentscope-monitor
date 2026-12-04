@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Koawa265Richard31",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T05:11:00.513062Z",
+  "title": "[Bug]: E2BWorkspace never renews the sandbox lease — turns longer than 300s lose their sandbox mid-turn",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3286#issuecomment-7402096314",
+  "number": 3286,
+  "body": "Fixed by #3285 (merged as b9a9a1c3).",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Koawa265Richard31",
+    "commenter": "Koawa265Richard31"
+  },
+  "at_mobiles": []
+}
