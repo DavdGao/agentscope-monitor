@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:33:34.048066Z",
+  "title": "[Bug]: importing agentscope.embedding eagerly loads NumPy",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4439",
+  "number": 4439,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for this specific import path.\n- [x] This report includes a local reproduction.\n\n### Background / Description\n\nImporting `Embedd…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
