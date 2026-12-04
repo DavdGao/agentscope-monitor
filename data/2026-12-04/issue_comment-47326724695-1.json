@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ccclucky",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T11:36:34.357876Z",
+  "title": "fix(tool): extract quoted and concatenated bash paths",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4533#issuecomment-7410316439",
+  "number": 4533,
+  "body": "@nanami7777777 Good catch — confirmed on head `47e1a6ae` before changing anything:\n\n```\nsed --regexp-extended 's/a/b/' ./decoy  -> [('sed', 's/a/b/'), ('sed', './decoy')]\nsed --debug '1d' ./decoy     …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "ccclucky"
+  },
+  "at_mobiles": []
+}
