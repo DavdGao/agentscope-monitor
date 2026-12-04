@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "a794756267",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T03:37:53.484674Z",
+  "title": "fix(tracing): identify the zhipu provider",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4522#issuecomment-7400280664",
+  "number": 4522,
+  "body": "Thank you, @iluv7, for the review and approval! Both nits are addressed in e1ac547.\n\n- Updated the comment to “Map hostname patterns to provider names for OpenAI-compatible APIs”.\n- Added `(\"z.ai\", Pr…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "a794756267",
+    "commenter": "a794756267"
+  },
+  "at_mobiles": []
+}
