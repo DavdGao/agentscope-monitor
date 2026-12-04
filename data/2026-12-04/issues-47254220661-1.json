@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:47:01.031426Z",
+  "title": "[Bug]: ExcelParser fails when pandas treats the ExcelFile.parse deprecation as an error",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4347",
+  "number": 4347,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and pull requests for `ExcelFile.parse` and `Pandas4Warning`. The warning is noted in #4134, but #4134 and its linked PR #4332 address mixed boolean…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "xiaoyesoso"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
