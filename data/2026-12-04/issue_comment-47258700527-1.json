@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T03:22:53.005891Z",
+  "title": "Fix/4531 nan and guard tightening",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4537#issuecomment-7400006869",
+  "number": 4537,
+  "body": "Folded `3e31140c` into #4535: both changes (the NaN/Infinity substitution cases and raising when the stable reference cannot be computed) are now on that branch, with your commit authorship preserved.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "muyangrendequzhang",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
