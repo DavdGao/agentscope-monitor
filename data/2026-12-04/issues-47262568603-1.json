@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T03:54:15.747051Z",
+  "title": "[Bug]: Three Windows test mocks drop empty Git config values for later tests",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4402",
+  "number": 4402,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for duplicates.\n- [x] This is a bug report.\n\n### Background / Description\n\nAfter #4378, the ordered Windows regression for the i…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "xiaoyesoso"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
