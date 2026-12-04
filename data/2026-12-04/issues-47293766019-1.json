@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T08:00:24.278230Z",
+  "title": "Formatters block the event loop while fetching remote media (URLSource)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4081",
+  "number": 4081,
+  "body": "### Describe the bug\n\nWhen a message contains a `DataBlock` (image / audio / video) whose source is a `URLSource` pointing to a remote URL, the Anthropic and DashScope formatters fetch the media synch…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "NUAAwqy"
+  },
+  "at_mobiles": []
+}
