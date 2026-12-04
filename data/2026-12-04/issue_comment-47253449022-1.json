@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:41:00.777614Z",
+  "title": "docs(rag): show how to index multiple source documents",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4437#issuecomment-7399221628",
+  "number": 4437,
+  "body": "Thanks for putting together the TXT and PDF example and testing it with Qdrant.\n\n#1779 asks whether the older `SimpleKnowledge.add_documents()` API supports two successive calls. It does. The existing…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "0204zll",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
