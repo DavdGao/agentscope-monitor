@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:41:34.462008Z",
+  "title": "知识库添加多个文档 可以批量加吗",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1779",
+  "number": 1779,
+  "body": "https://github.com/agentscope-ai/agentscope/blob/278696c38c7d1e36d031a4ba1dbe04e707218fb8/examples/functionality/rag/basic_usage.py#L50\n示例给的    \nawait knowledge.add_documents(documents + pdf_documents…",
+  "labels": [
+    "state/stale-issue"
+  ],
+  "assignees": [
+    "0204zll"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "zkailinzhang"
+  },
+  "at_mobiles": []
+}
