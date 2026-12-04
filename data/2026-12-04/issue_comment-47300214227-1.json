@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T08:44:57.476251Z",
+  "title": "fix(tool): extract quoted and concatenated bash paths",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4533#issuecomment-7406341557",
+  "number": 4533,
+  "body": "Re-reviewed `47e1a6ae`, and the hole I reported is closed. Classifying the script position once is the right shape: `sed -i 's/a/b/' ./decoy '/tmp/outside'` now yields both operands, so a quoted `./de…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
