@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T05:52:45.249353Z",
+  "title": "fix(model): normalize DeepSeek reasoning_effort compatibility values",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4505#issuecomment-7402827970",
+  "number": 4505,
+  "body": "Thanks for the fix and regression tests. I’m closing this PR as a duplicate of #4513. Both resolve #4503 by mapping `low` and `medium` to `high`, and `xhigh` to `max`.\n\nI verified that both patches pa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "shengzhaowei",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
