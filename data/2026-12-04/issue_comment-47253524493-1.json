@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:41:34.560153Z",
+  "title": "知识库添加多个文档 可以批量加吗",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1779#issuecomment-7399233044",
+  "number": 1779,
+  "body": "Yes, both approaches work in the version you linked. You can make two calls on the same `knowledge` instance.\n\n```python\nawait knowledge.add_documents(documents)\nawait knowledge.add_documents(pdf_docu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zkailinzhang",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
