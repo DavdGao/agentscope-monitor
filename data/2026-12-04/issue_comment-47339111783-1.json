@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T12:57:53.278339Z",
+  "title": "fix(tool): report a failed last PowerShell statement as an error",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4546#issuecomment-7412165550",
+  "number": 4546,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"ceca86d618e0435386692673db7b55d6f1ff11b0\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "anishmehta24",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
