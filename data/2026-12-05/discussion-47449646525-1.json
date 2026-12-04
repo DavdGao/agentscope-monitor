@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yogev-nimble",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T23:48:44.121006Z",
+  "title": "Proposal: an example agent that searches and reads the web with keyless WebRouter tools",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4551",
+  "number": 4551,
+  "body": "## Summary\n\nI'd like to contribute a small example, `examples/web_router_search/` (`main.py` + `README.md`), in which an AgentScope `Agent` gets two read-only `FunctionTool`s, `web_search` and `web_ex…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "yogev-nimble"
+  },
+  "at_mobiles": []
+}
