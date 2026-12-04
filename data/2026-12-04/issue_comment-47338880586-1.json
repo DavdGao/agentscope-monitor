@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "anishmehta24",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T12:56:21.782014Z",
+  "title": "[Bug]: PowerShell tool reports a failed last command as success",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4545#issuecomment-7412131925",
+  "number": 4545,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "anishmehta24",
+    "commenter": "anishmehta24"
+  },
+  "at_mobiles": []
+}
