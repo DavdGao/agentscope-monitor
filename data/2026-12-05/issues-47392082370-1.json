@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ADad644412",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T17:55:00.315989Z",
+  "title": "[Bug]: Msg.append_event stamps playback time on tool result output blocks during replay",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4549",
+  "number": 4549,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ADad644412"
+  },
+  "at_mobiles": []
+}
