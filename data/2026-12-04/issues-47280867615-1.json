@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T06:23:05.311272Z",
+  "title": "[Bug]: Msg.append_event uses playback time for block start timestamps",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4457",
+  "number": 4457,
+  "body": "### Background / Description\n\nReplaying recorded events through `Msg.append_event()` gives a content block the time of playback as its `created_at`. Its `finished_at` comes from the recorded END event…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "lll-hhh"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Ztwo02"
+  },
+  "at_mobiles": []
+}
