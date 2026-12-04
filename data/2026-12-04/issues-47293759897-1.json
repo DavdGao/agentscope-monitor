@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T08:00:22.787010Z",
+  "title": "[Bug]: Remote media downloads in async formatters block the event loop",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2724",
+  "number": 2724,
+  "body": "## Describe the bug\n\nAgentScope's public formatter APIs are async, but their remote media paths call synchronous `requests.get(...)` directly on the event-loop thread. Formatting a message containing …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "wangtaotaotao95"
+  },
+  "at_mobiles": []
+}
