@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nanami7777777",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-04T02:30:23.700469Z",
+  "title": "fix(tool): extract quoted and concatenated bash paths",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4533#issuecomment-7399010180",
+  "number": 4533,
+  "body": "Your last comment looks like it pasted a local path (`@/tmp/agentscope-4533-reply.md`) instead of the reply text. Could you paste the content here? If it was the sed-position fix, I can review it righ…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "nanami7777777"
+  },
+  "at_mobiles": []
+}
