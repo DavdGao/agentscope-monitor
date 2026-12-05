@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T00:20:02.093495Z",
+  "title": "[Bug]: closing TeamPipeline.reply_stream leaves the leader stream open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4552#issuecomment-7428128658",
+  "number": 4552,
+  "body": "The report body has been corrected with the triage finding: the public forwarding boundary and the active delegated leader stream both need explicit `aclosing` ownership. The workflow only runs its tr…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "laoyyu",
+    "commenter": "laoyyu"
+  },
+  "at_mobiles": []
+}
