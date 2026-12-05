@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jack-yu-matrix",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T03:06:54.728838Z",
+  "title": "[Feature]: Support Durable HTTP Tool Calls with Request Persistence and Idempotency Keys",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4558#discussioncomment-20152759",
+  "number": 4558,
+  "body": "- deerflow insight regarding this for reference: https://github.com/bytedance/deer-flow/discussions/7970 \n- https://github.com/agentscope-ai/agentscope-java/issues/4612\n- https://github.com/agentscope…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "jack-yu-matrix",
+    "discussion_author": "jack-yu-matrix"
+  },
+  "at_mobiles": []
+}
