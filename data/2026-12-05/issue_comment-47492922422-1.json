@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RerankerGuo",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T07:13:28.166223Z",
+  "title": "fix(middleware): count a reply whose start event was swallowed",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3013#issuecomment-7433972563",
+  "number": 3013,
+  "body": "Closing this one: the same fix landed upstream in #3534 (`32c2693a`, \"tolerate unseen replies in budget middleware accumulation\"), which reads the per-reply counter with `middle_context.get(middleware…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "RerankerGuo",
+    "commenter": "RerankerGuo"
+  },
+  "at_mobiles": []
+}
