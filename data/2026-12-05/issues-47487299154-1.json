@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yyydddkkk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T06:07:48.937397Z",
+  "title": "[Bug]: WordParser ignores tracked deletion of paragraph marks",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4561",
+  "number": 4561,
+  "body": "## Background / Description\n\n`WordParser` incorrectly preserves a line break when a paragraph mark has been deleted through Word's Track Changes feature.\n\nThe previous fix in #4223 handles empty parag…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yyydddkkk"
+  },
+  "at_mobiles": []
+}
