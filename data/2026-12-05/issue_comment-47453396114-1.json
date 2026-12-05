@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T00:18:38.379654Z",
+  "title": "[Bug]: closing TeamPipeline.reply_stream leaves the leader stream open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4552#issuecomment-7428103568",
+  "number": 4552,
+  "body": "Thank you, the triage result is correct and I have updated the report. The outer `aclosing` alone is insufficient because `_reply()` has bare delegation loops. The revised scope applies ownership at b…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "laoyyu",
+    "commenter": "laoyyu"
+  },
+  "at_mobiles": []
+}
