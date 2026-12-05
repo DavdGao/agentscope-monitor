@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jack-yu-matrix",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T03:06:12.368764Z",
+  "title": "[Feature]: Support Durable HTTP Tool Calls with Request Persistence and Idempotency Keys",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4558",
+  "number": 4558,
+  "body": "Feature Request: Support Durable HTTP Tool Calls with Request Persistence and Idempotency Keys\nIs your feature request related to a problem? Please describe.\n\nWhen an Agent invokes a tool that perform…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "jack-yu-matrix"
+  },
+  "at_mobiles": []
+}
