@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T00:07:23.199601Z",
+  "title": "[Bug]: closing TeamPipeline.reply_stream leaves the leader stream open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4552",
+  "number": 4552,
+  "body": "### Prerequisites\n\n- [x] I have searched existing issues, discussions, and open/closed PRs for this specific `TeamPipeline` stream-closure path.\n- [x] This report describes a reproducible bug, not a u…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "laoyyu"
+  },
+  "at_mobiles": []
+}
