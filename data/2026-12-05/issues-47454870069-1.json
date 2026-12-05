@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "jazib",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T00:30:45.383890Z",
+  "title": "[Bug]: Glob returns no files for an absolute pattern",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4553",
+  "number": 4553,
+  "body": "### Background / Description\n\n`Glob` treats an absolute pattern as if it were relative to `path` (or the working directory). `/tmp/glob-repro/src/*.py` finds nothing even though `/tmp/glob-repro/src/a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "jazib"
+  },
+  "at_mobiles": []
+}
