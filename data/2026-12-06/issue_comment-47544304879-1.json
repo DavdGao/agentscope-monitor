@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T16:50:21.552429Z",
+  "title": "[Bug]: WordParser indexes tracked-deleted table rows",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4563#issuecomment-7441633655",
+  "number": 4563,
+  "body": "Opened #4578 with a focused fix: rows with `w:del` directly under `w:trPr` are skipped in `_extract_table_data`, plus a regression test covering both markdown and json output. Reverting the fix makes …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
