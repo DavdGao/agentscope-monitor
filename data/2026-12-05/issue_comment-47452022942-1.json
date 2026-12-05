@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T00:07:32.101269Z",
+  "title": "[Bug]: closing TeamPipeline.reply_stream leaves the leader stream open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4552#issuecomment-7427885848",
+  "number": 4552,
+  "body": "I would like to work on this. The scope is limited to `TeamPipeline.reply_stream()`: close and await the private `_reply()` stream with `contextlib.aclosing`, plus one regression test for outer `aclos…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "laoyyu",
+    "commenter": "laoyyu"
+  },
+  "at_mobiles": []
+}
