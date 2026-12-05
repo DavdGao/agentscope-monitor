@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RerankerGuo",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T07:35:23.444484Z",
+  "title": "fix(tool): let Bash see the paths a shell variable names",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3017#issuecomment-7434241846",
+  "number": 3017,
+  "body": "Head is now `0d08f057`: formatting only — black removed two trailing blank lines at the end of `_bash_parser.py`. No code change; the verification above still applies.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "RerankerGuo",
+    "commenter": "RerankerGuo"
+  },
+  "at_mobiles": []
+}
