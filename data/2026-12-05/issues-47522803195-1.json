@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "12kkqq",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T13:02:27.163276Z",
+  "title": "[Bug]: RAG citations drop PowerPoint slide numbers",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4575",
+  "number": 4575,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues and PRs. #4002 covers PDF page numbers.\n- [x] Reproduced on upstream main.\n\n### Background / Description\n\nRAG citations for PowerPoint hits show the f…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "12kkqq"
+  },
+  "at_mobiles": []
+}
