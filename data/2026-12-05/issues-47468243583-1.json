@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "uhhgxg",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-05T02:33:38.734459Z",
+  "title": "[Bug]: Flaky 1s wait_for budget in test_batch_failure_waits_for_sibling_cleanup (macOS CI TimeoutError)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4556",
+  "number": 4556,
+  "body": "### Background / Description\n\nThe `test_batch_failure_waits_for_sibling_cleanup` test in `tests/embedding_base_test.py` failed on the `macos-26` lane of the `Python Unittest Coverage` workflow with a …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "uhhgxg"
+  },
+  "at_mobiles": []
+}
