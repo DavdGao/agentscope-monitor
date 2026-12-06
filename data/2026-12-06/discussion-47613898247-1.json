@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "shisan12323",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T05:36:42.318153Z",
+  "title": "Exposing only two Giky API catalog tools in AgentScope 2",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4587",
+  "number": 4587,
+  "body": "A media planning step usually needs model names, input schemas and published rates before anyone asks for a generation job. I made an AgentScope 2.0.12 Toolkit that exposes just the two Giky API catal…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "shisan12323"
+  },
+  "at_mobiles": []
+}
