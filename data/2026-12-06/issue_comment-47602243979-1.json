@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "NginxL",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T03:14:55.629371Z",
+  "title": "[Bug]: `ScheduleCreate` lets the model pick `permission_mode=\"bypass\"`, so a scheduled run skips user approval",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4585#issuecomment-7450536448",
+  "number": 4585,
+  "body": "I am taking the focused path suggested in the report: remove `permission_mode` from the model-facing tool parameters and pin agent-created schedules to `dont_ask`, leaving the authenticated HTTP sched…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Vancir",
+    "commenter": "NginxL"
+  },
+  "at_mobiles": []
+}
