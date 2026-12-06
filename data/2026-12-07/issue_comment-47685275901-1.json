@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T18:26:38.995034Z",
+  "title": "docs(scripts): list the llava model needed by the Ollama multimodal examples",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4597#issuecomment-7462484870",
+  "number": 4597,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"b761be8d2d0df93c44dd6135264c716096b450ad\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kevinWangSheng",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
