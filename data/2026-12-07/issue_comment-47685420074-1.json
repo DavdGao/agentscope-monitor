@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T18:28:01.477753Z",
+  "title": "docs(examples): pass ReMe middleware settings via Parameters in README",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4598#issuecomment-7462505430",
+  "number": 4598,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"23736610e0ff8d51f35c5b27dd2fa6bd6f21366c\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kevinWangSheng",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
