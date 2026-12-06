@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T00:31:44.679755Z",
+  "title": "[Bug]: Replayed ExternalExecutionResultEvent leaves tool call in submitted state",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4581#issuecomment-7448436392",
+  "number": 4581,
+  "body": "I would like to work on this confirmed replay-state mismatch. The scope is limited to the `EXTERNAL_EXECUTION_RESULT` branch in `Msg.append_event()` and an assertion in `tests/event_to_message_test.py…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "laoyyu",
+    "commenter": "laoyyu"
+  },
+  "at_mobiles": []
+}
