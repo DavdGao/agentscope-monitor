@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Vancir",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T03:02:56.890055Z",
+  "title": "[Bug]: `ScheduleCreate` lets the model pick `permission_mode=\"bypass\"`, so a scheduled run skips user approval",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4585",
+  "number": 4585,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Vancir"
+  },
+  "at_mobiles": []
+}
