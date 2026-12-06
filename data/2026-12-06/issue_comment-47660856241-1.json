@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "peterzhang987723",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T14:26:43.868559Z",
+  "title": "[Bug]: Scoped KnowledgeBase inserts overwrite another scope's records in a shared collection when document IDs overlap",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3475#issuecomment-7458993886",
+  "number": 3475,
+  "body": "I noticed Zvec landed in #4387 after #3852 and #3945 were opened, so neither PR covers it yet. Zvec builds the record ID from the document ID and chunk index on insert, and `list_chunks` builds the sa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "shuxiachai",
+    "commenter": "peterzhang987723"
+  },
+  "at_mobiles": []
+}
