@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T02:02:54.606283Z",
+  "title": "[Bug]: Channel reply-stream deduplication test races with its terminal event",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4566#issuecomment-7449641951",
+  "number": 4566,
+  "body": "The triage bot was unable to confirm this because the failure is timing-dependent: the race only manifests under event-loop scheduling pressure, and a single CI run is likely to pass. The 30-run repea…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
