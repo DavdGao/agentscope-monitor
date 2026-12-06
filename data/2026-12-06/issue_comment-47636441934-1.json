@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "lihongyuan99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T10:04:22.206936Z",
+  "title": "[Bug]: E2B and Daytona exec timeouts skip the backend \"timed out\" sentinel, so Bash/Grep misreport them",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4592#issuecomment-7455579039",
+  "number": 4592,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "lihongyuan99",
+    "commenter": "lihongyuan99"
+  },
+  "at_mobiles": []
+}
