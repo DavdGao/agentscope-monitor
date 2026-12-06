@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "HYYAlex",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T08:23:30.557058Z",
+  "title": "[Bug]: Text items of an MCP tool result reach the model glued together",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4589#issuecomment-7454341285",
+  "number": 4589,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "HYYAlex",
+    "commenter": "HYYAlex"
+  },
+  "at_mobiles": []
+}
