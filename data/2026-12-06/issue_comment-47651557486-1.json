@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-06T12:51:04.279706Z",
+  "title": "[Bug]: Stateful scheduled tasks reuse existing session without syncing updated permission_mode",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4594#issuecomment-7457687174",
+  "number": 4594,
+  "body": "Thanks for the detailed report — reproduced it locally. Opened #4595: on the reuse branch the stored mode is now compared against the record and persisted when it differs. Test: `test_reused_stateful_…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "czTangt",
+    "commenter": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
