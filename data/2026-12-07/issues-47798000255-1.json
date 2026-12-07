@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T10:13:58.176519Z",
+  "title": "[Bug]: Reading pickled text blocks and replaying start events from v2.0.12 raises AttributeError",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4612",
+  "number": 4612,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues and discussions for a duplicate.\n- [x] Confirmed this is a reproducible bug.\n\n### Background / Description\n\nAfter upgrading from v2.0.12, loading a pi…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
