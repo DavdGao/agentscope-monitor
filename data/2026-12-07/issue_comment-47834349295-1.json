@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Sinfony8838",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T13:47:23.493362Z",
+  "title": "[Bug]: Stateful scheduled tasks reuse existing session without syncing updated permission_mode",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4594#issuecomment-7484015016",
+  "number": 4594,
+  "body": "/assign\n\nI'd like to take this. Plan: when a stateful schedule reuses an existing session in `SchedulerManager._build_trigger()`, sync `session.state.permission_context.mode` (and persist it) from `re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "czTangt",
+    "commenter": "Sinfony8838"
+  },
+  "at_mobiles": []
+}
