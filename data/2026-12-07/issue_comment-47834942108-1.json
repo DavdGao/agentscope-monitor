@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T13:50:35.331597Z",
+  "title": "fix(scheduler): sync permission_mode on stateful session reuse",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4617#issuecomment-7484099934",
+  "number": 4617,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"e20cf7bae88b12203d2e0e3fc23497a9875115ee\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Sinfony8838",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
