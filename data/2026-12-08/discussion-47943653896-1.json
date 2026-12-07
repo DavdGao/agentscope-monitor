@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "4thwithme",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T23:22:16.450158Z",
+  "title": "2026 AgentScope year in numbers and charts",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4626",
+  "number": 4626,
+  "body": "Hi AgentScope team and community,\n\nWe are [showoffer.tech](https://showoffer.tech), a small startup that works on engineering performance and analytics. As a small new-year thank-you, we prepared a fe…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "4thwithme"
+  },
+  "at_mobiles": []
+}
