@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "MannXo",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T17:47:13.040152Z",
+  "title": "[Bug]: prepare_build_context leaks temporary as-ws-build-* directory when writing build context files fails",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4622#issuecomment-7490901683",
+  "number": 4622,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yjhannis",
+    "commenter": "MannXo"
+  },
+  "at_mobiles": []
+}
