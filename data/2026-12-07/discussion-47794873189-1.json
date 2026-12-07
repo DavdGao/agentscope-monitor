@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "leechen298",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T09:55:29.872684Z",
+  "title": "AgentScope｜Code2Skill｜从现有业务代码生成 Skill 和 MCP 工具",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4610",
+  "number": 4610,
+  "body": "> Code2Skill 是我独立开发和维护的开源项目。\n\nCode2Skill 用现有业务代码快速生成 **Skill、Function 和 MCP 工具**。这次我用一个只有员工列表和维护表单的示例项目，试了两件日常工作。先在 AgentScope 网页里新建一名员工，再用一句话更正他的岗位。两次操作都能在原来的员工后台查到结果。[Code2Skill 源码](https://github.c…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "leechen298"
+  },
+  "at_mobiles": []
+}
