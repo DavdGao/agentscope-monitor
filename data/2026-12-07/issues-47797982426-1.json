@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T10:13:52.374263Z",
+  "title": "[Bug]: Pipeline voice stops listening when a reply reaches the output limit",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4611",
+  "number": 4611,
+  "body": "## Prerequisites\n\n- [x] Searched the existing issues and discussions for this behavior.\n- [x] Reproduced the bug in the Web UI event handler.\n\n## Background / Description\n\nIn a Pipeline voice conversa…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
