@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gggyd123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T02:51:11.248621Z",
+  "title": "[Bug]: 9 optional backends raise a bare ModuleNotFoundError while 6 others already give an install hint",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4475#issuecomment-7470213429",
+  "number": 4475,
+  "body": "I'd like to take this one - align the nine bare ModuleNotFoundError sites with the helpful ImportError pattern already used by the six extras (name the package and the pip install command). Will submi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "muyangrendequzhang",
+    "commenter": "gggyd123"
+  },
+  "at_mobiles": []
+}
