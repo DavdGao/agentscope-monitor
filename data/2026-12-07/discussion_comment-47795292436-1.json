@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "leechen298",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T09:58:12.648183Z",
+  "title": "AgentScope｜Code2Skill｜从现有业务代码生成 Skill 和 MCP 工具",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4610#discussioncomment-20201618",
+  "number": 4610,
+  "body": "## English version\n\n**AgentScope | Code2Skill | Generate Skills and MCP Tools from Existing Business Code**\n\n> Code2Skill is an open-source project that I develop and maintain independently.\n\nCode2Ski…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "leechen298",
+    "discussion_author": "leechen298"
+  },
+  "at_mobiles": []
+}
