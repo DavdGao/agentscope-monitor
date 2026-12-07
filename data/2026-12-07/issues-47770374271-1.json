@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T07:15:43.524473Z",
+  "title": "[Bug]: GLM formatter inserts image media between split tool responses",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4542",
+  "number": 4542,
+  "body": "## What happened\n\nWith GLM vision enabled, formatting an assistant tool call followed by two consecutive tool-result messages can insert a synthetic user message between those tool results. This happe…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Reason07"
+  },
+  "at_mobiles": []
+}
