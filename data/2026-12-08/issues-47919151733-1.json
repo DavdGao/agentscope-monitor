@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "joelp22-maker",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T21:07:09.669699Z",
+  "title": "[Bug]: OpenAITTSModel defaults to `tts-1`, which OpenAI shuts down on January 6, 2027",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4625",
+  "number": 4625,
+  "body": "### Background / Description\n\nOpenAI's deprecations page (https://developers.openai.com/api/docs/deprecations, read on 2026-12-07) lists its three text-to-speech models for shutdown on January 6, 2027…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "joelp22-maker"
+  },
+  "at_mobiles": []
+}
