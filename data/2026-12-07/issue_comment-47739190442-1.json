@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T02:59:03.037671Z",
+  "title": "fix(rag): manage indexed documents after credential removal",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4460#issuecomment-7470337121",
+  "number": 4460,
+  "body": "Closing this in favor of #4539, which has been merged. Users can now browse and delete indexed documents after removing the embedding credential.\n\nThanks for tracking down the cause and writing the re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "haotianqi666",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
