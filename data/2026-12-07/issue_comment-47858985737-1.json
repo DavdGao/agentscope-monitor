@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "sokolova-1",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T15:50:41.126329Z",
+  "title": "feat(model): add aimlapi.com as an LLM provider",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2576#issuecomment-7487601862",
+  "number": 2576,
+  "body": "Hi team, we're still interested in getting this in. Could a maintainer take a look when you have a moment? Happy to rebase or adjust anything.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "hugoaimlapi",
+    "commenter": "sokolova-1"
+  },
+  "at_mobiles": []
+}
