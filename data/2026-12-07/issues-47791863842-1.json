@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T09:37:51.260102Z",
+  "title": "[Bug]: concurrent Redis message upserts with distinct IDs can exhaust retries",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4605",
+  "number": 4605,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues and discussions for this regression.\n- [x] Confirmed the bug against a real Redis server.\n\n### Background / Description\n\nTen concurrent calls to `Redi…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
