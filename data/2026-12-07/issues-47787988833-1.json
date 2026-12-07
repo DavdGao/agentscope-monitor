@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T09:15:01.099642Z",
+  "title": "[Bug]: KnowledgeBase and FunctionTool pickles from 2.0.12 fail on first use",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4608",
+  "number": 4608,
+  "body": "## Prerequisites\n\n- [x] I searched the existing issues and discussions for duplicate reports.\n- [x] I reproduced this bug.\n\n## Background / Description\n\nA `KnowledgeBase` or `FunctionTool` saved with …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
