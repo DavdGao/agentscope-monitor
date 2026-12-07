@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-07T09:11:25.016445Z",
+  "title": "[Bug]: Web UI frozen install fails on the VAD patch with pnpm 10",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4606",
+  "number": 4606,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues and discussions for this regression.\n- [x] Confirmed this is a reproducible bug.\n\n### Background / Description\n\nA frozen install in `examples/web_ui` …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
