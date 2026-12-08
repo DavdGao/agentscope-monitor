@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T09:29:45.439372Z",
+  "title": "[Bug]: cron schedules silently ignore the step on named month ranges",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4643",
+  "number": 4643,
+  "body": "## Background\n\nThe same quarterly schedule has different fire dates depending on whether the month range is numeric or named. A user scheduling a quarterly task can end up running it every month.\n\n## …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
