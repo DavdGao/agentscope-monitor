@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T09:15:21.656141Z",
+  "title": "[Bug]: closing GoalPipeline's reply stream leaves the participant stream open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4548",
+  "number": 4548,
+  "body": "## Description\n\n`GoalPipeline.reply_stream` forwards executor, verifier, and parked-interrupt output with nested `async for` loops. If the consumer stops at a yielded event and explicitly calls `aclos…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Winoren"
+  },
+  "at_mobiles": []
+}
