@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "srpadmanabhuni",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T06:37:50.904536Z",
+  "title": "Unbounded wait for tool workers in ReAgent cancellation path:any worker stuck on external I/O spins the event loop at 100% CPU with no self-recovery",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4632#discussioncomment-20225801",
+  "number": 4632,
+  "body": "I think the hang comes from how asyncio cancels a task that is awaiting another task, not from anyio itself. Reading `_execute_tool_calls` on main (around L2418-2424 of `src/agentscope/agent/_agent.py…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "srpadmanabhuni",
+    "discussion_author": "chengjiji"
+  },
+  "at_mobiles": []
+}
