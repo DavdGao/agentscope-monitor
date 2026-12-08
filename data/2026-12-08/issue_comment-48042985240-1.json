@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:45:49.681190Z",
+  "title": "[Bug]: TracingMiddleware.on_model_call reads nonexistent model.generate_kwargs instead of model.parameters, dropping all gen_ai.request.* parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4648#issuecomment-7514442549",
+  "number": 4648,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lunriv",
+    "commenter": "Lunriv"
+  },
+  "at_mobiles": []
+}
