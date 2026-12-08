@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "its-amann",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T03:30:57.689095Z",
+  "title": "fix(formatter): restrict media downloads to public addresses",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4269#issuecomment-7504777753",
+  "number": 4269,
+  "body": "@qbc2016 hey, could you have a look at this one when you get time? the test jobs never finished on it so a rerun would help",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "its-amann",
+    "commenter": "its-amann"
+  },
+  "at_mobiles": []
+}
