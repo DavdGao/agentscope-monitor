@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T15:48:47.840934Z",
+  "title": "[Bug]: Bash.match_rule wildcard rules miss newlines (bypassing DENY rules) and fail to escape lone backslashes",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4663#issuecomment-7522378183",
+  "number": 4663,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lunriv",
+    "commenter": "Lunriv"
+  },
+  "at_mobiles": []
+}
