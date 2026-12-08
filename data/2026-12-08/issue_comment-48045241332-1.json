@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:59:40.291553Z",
+  "title": "[Bug]: OpenAIResponseModel._parse_completion_response treats non-length/non-filter incomplete and cancelled responses as COMPLETED",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4651#issuecomment-7514770455",
+  "number": 4651,
+  "body": "I’ll take this. I’ll reproduce the non-completed status handling in the current non-streaming parser, align it with the existing stream terminal-event contract, and add regressions for unrecognized in…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lunriv",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
