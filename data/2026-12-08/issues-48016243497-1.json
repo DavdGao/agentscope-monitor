@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T08:05:17.626741Z",
+  "title": "[Bug]: Channel reply-stream deduplication test races with its terminal event",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4566",
+  "number": 4566,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions for duplicates.\n- [x] This is a bug report.\n\n### Background / Description\n\n`EventStreamTest.test_seam_events_are_not_delive…",
+  "labels": [
+    "triage/failed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
