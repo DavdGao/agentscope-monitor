@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ishaanxgupta",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T08:44:46.994977Z",
+  "title": "Supermemory as a long-term memory backend for AgentScope",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4639",
+  "number": 4639,
+  "body": "hey @qbc2016 & @DavdGao, I am Ishaan from the engg. team at supermemory\nagentscope makes multi-agent apps easy to build, and long-term memory is what turns those agents into something users come back …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "ishaanxgupta"
+  },
+  "at_mobiles": []
+}
