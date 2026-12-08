@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T09:19:30.055603Z",
+  "title": "[Bug]: Escaped RAG hint context placeholder drops retrieved text",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4540",
+  "number": 4540,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and discussions for this report.\n- [x] This report describes a reproducible bug.\n\n### Background / Description\n\nIn static RAG mode, `RAGMiddleware.P…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Hans2573"
+  },
+  "at_mobiles": []
+}
