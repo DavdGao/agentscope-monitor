@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T12:47:31.814507Z",
+  "title": "[Bug]: TTSMiddleware calls push() and synthesize() on empty and whitespace-only blocks in realtime mode",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4654",
+  "number": 4654,
+  "body": "### Describe the bug\n\nIn `TTSMiddleware`, non-realtime models (`realtime=False`) skip empty and whitespace-only text blocks (`if not self.tts.realtime and not text.strip(): return` in `_audio_events`)…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
