@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "huihuitui",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T16:20:23.936809Z",
+  "title": "[Bug]: Cron silently ignores steps on named weekday ranges",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4665",
+  "number": 4665,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "huihuitui"
+  },
+  "at_mobiles": []
+}
