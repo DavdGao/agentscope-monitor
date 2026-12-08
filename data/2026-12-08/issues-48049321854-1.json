@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yjhannis",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T11:23:59.546076Z",
+  "title": "[Bug]: AppleContainerWorkspace leaks `container` CLI subprocesses and pipe FDs on `asyncio.CancelledError` across all 9 call sites (missed by PR #4487)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4653",
+  "number": 4653,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yjhannis"
+  },
+  "at_mobiles": []
+}
