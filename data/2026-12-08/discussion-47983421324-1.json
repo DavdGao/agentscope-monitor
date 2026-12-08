@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chengjiji",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T04:02:32.525393Z",
+  "title": "Unbounded wait for tool workers in ReAgent cancellation path:any worker stuck on external I/O spins the event loop at 100% CPU with no self-recovery",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4632",
+  "number": 4632,
+  "body": "When a run is cancelled(user stop / client disconnect / timeout watchdog)while a tool worker is stuck on uninterruptible external I/O (FUSE file operations,zomble subprocess,thread-pool congestion),th…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "General",
+    "author": "chengjiji"
+  },
+  "at_mobiles": []
+}
