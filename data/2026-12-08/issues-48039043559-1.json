@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:22:54.562316Z",
+  "title": "[Bug]: Edit and Write permission checks ignore backend.getcwd() and auto-allow the launcher cwd",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4646",
+  "number": 4646,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Lunriv"
+  },
+  "at_mobiles": []
+}
