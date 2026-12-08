@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yan-debuger",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T14:45:58.189460Z",
+  "title": "[Bug]: DashScope, DeepSeek, Moonshot and Volcengine formatters put tool-result media between split tool responses",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4661#issuecomment-7520580617",
+  "number": 4661,
+  "body": "I'd like to work on this. The fix ports what #4580 did for OpenAI to these four formatters: the chat formatter keeps the promoted media pending across messages and flushes it before the next non-tool …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yan-debuger",
+    "commenter": "yan-debuger"
+  },
+  "at_mobiles": []
+}
