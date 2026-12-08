@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lesereingrape",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T01:56:50.123924Z",
+  "title": "fix(mcp): keep resource_link and embedded binary tool results",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2799#issuecomment-7502616004",
+  "number": 2799,
+  "body": "Closing: superseded by #4481 (*fix(mcp): keep embedded binary resources in tool results*, merged 2026-12-04, commit `1f6cc4f0`).\n\n`_convert_mcp_content_to_blocks` now handles the content types this PR…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Lesereingrape",
+    "commenter": "Lesereingrape"
+  },
+  "at_mobiles": []
+}
