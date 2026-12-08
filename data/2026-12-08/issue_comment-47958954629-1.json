@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gggyd123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T01:01:35.710640Z",
+  "title": "fix(tool): preserve missing final newlines in file diffs",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3244#issuecomment-7501363007",
+  "number": 3244,
+  "body": "Sorry, the mention in my last comment didn't resolve to a real handle — @Akaliup are you still planning to continue with this? If not, I'd be happy to pick it up.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Akaliup",
+    "commenter": "gggyd123"
+  },
+  "at_mobiles": []
+}
