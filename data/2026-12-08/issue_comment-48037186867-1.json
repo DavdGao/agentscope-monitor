@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:12:05.381665Z",
+  "title": "[Bug]: Toolkit reports inactive 'Skill' tool as belonging to 'basic' instead of the actual skill group",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4644#issuecomment-7513603314",
+  "number": 4644,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "TeRiRi-H",
+    "commenter": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
