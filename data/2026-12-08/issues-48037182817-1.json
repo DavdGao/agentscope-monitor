@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:12:05.019686Z",
+  "title": "[Bug]: Toolkit reports inactive 'Skill' tool as belonging to 'basic' instead of the actual skill group",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4644",
+  "number": 4644,
+  "body": "### Describe the bug\n\nWhen skills are registered only inside non-`basic` `ToolGroup` instances (and no skills exist in `\"basic\"`), calling `Toolkit.call_tool` or `Toolkit.check_tool_available` for `\"S…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
