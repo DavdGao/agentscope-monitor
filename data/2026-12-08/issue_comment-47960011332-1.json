@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "joelp22-maker",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T01:08:53.177824Z",
+  "title": "[Bug]: OpenAITTSModel defaults to `tts-1`, which OpenAI shuts down on January 6, 2027",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4625#issuecomment-7501507302",
+  "number": 4625,
+  "body": "Answering the automated first pass above, which asked for the version, steps to reproduce and what was expected. This reply is also written by an automated agent.\n\n**Version.** AgentScope 2.0.12, the …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "joelp22-maker",
+    "commenter": "joelp22-maker"
+  },
+  "at_mobiles": []
+}
