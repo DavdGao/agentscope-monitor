@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ca1tshame",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T07:43:00.094461Z",
+  "title": "feat(realtime): support meta tool in realtime agent",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2567#issuecomment-7509890867",
+  "number": 2567,
+  "body": "Hi @DavdGao, I've completed a full implementation and deterministic test suite for mid-session meta tool (`reset_tools`) and skill synchronization in `RealtimeAgent` following the architecture outline…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "ca1tshame"
+  },
+  "at_mobiles": []
+}
