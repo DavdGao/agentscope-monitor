@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T07:10:28.064123Z",
+  "title": "[Bug]: reset_tools runs concurrently with other tool calls and can wrongly reject them with ToolGroupInactiveError",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4501#issuecomment-7509173610",
+  "number": 4501,
+  "body": "Could you share a minimal runnable example that reproduces `ToolGroupInactiveError`, including which groups are active before the model responds? If `extra` starts inactive, its tools are omitted from…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "shengzhaowei",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
