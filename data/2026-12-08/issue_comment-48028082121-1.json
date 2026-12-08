@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T09:18:50.718365Z",
+  "title": "fix(formatter): reuse one cached file per unsupported base64 tool result",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4495#issuecomment-7512151014",
+  "number": 4495,
+  "body": "Thanks for working on this. I’m closing this PR as a duplicate: #2404 already fixed #2173. On `main`, replaying the same tool result reuses its file, while a separate tool result gets its own file eve…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "shengzhaowei",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
