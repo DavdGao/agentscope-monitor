@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T10:31:21.188456Z",
+  "title": "[Bug]: Edit and Write permission checks ignore backend.getcwd() and auto-allow the launcher cwd",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4646#issuecomment-7514084830",
+  "number": 4646,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lunriv",
+    "commenter": "Lunriv"
+  },
+  "at_mobiles": []
+}
