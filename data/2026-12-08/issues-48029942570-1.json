@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T09:29:44.523727Z",
+  "title": "[Bug]: a rejected batch leaves earlier messages in the agent context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4642",
+  "number": 4642,
+  "body": "## Background\n\nA failed call to `Agent.observe` or `Agent.reply` can leave the accepted prefix in `agent.state.context`. Retrying the batch after correcting its last message then duplicates a user ins…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
