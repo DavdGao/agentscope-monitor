@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-08T08:29:56.675786Z",
+  "title": "Search chat sessions by message text and jump to the matching message",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4637",
+  "number": 4637,
+  "body": "## Problem\n\nWhen someone remembers a phrase from an earlier chat but has forgotten the session name, the Web UI requires opening sessions and scrolling through history. A match can be thousands of mes…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
