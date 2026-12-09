@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T01:04:24.457067Z",
+  "title": "[Bug]: AnthropicChatModel streaming drops usage and response id on empty-content streams and mutates prior chunks' ChatUsage in place",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4666#issuecomment-7536599451",
+  "number": 4666,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lunriv",
+    "commenter": "Lunriv"
+  },
+  "at_mobiles": []
+}
