@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Ruhan-Verse",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T13:31:16.904837Z",
+  "title": "feat(rag): accept TSV uploads with the text parser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4671#issuecomment-7552633269",
+  "number": 4671,
+  "body": "The local TSV tests and pre-commit hooks pass. The Python and pre-commit GitHub workflows are awaiting maintainer approval to run on this fork. Could a maintainer approve those runs?\n\nThe PR State Lab…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Ruhan-Verse",
+    "commenter": "Ruhan-Verse"
+  },
+  "at_mobiles": []
+}
