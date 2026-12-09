@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "roy-tong",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T02:47:07.490334Z",
+  "title": "feat(middleware): add TrajectoryMiddleware for RL/eval rollout capture and verification",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4209#issuecomment-7538540742",
+  "number": 4209,
+  "body": "Adding a zero-dependency `TrajectoryMiddleware` alongside `TracingMiddleware` to capture structured multi-step rollouts and context compaction events gives RLVR and eval pipelines a clean, replayable …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "peterzhang987723",
+    "commenter": "roy-tong"
+  },
+  "at_mobiles": []
+}
