@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T02:51:32.212604Z",
+  "title": "fix(tts): close the OpenAI TTS client when the model leaves scope",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4431#issuecomment-7538618112",
+  "number": 4431,
+  "body": "Thanks for working on this. I’d hold off on merging this as written because it introduces a regression for SDK users who reuse a `TTSMiddleware` with an `OpenAITTSModel` across replies. I reproduced i…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Kiko0301",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
