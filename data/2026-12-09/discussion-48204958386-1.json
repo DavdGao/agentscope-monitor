@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xuchaoguo1983",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T01:27:24.768564Z",
+  "title": "Per-request busy policy for `POST /chat/` (reject / enqueue / interrupt)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4668",
+  "number": 4668,
+  "body": "Since 2.0.13, ordinary messages always enter the per-session FIFO. This fixes the check-then-spawn race and works well for chat UIs that process messages one by one.\n\nSome deployments need a different…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "xuchaoguo1983"
+  },
+  "at_mobiles": []
+}
