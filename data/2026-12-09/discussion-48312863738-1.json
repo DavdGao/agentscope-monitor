@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Ruhan-Verse",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T13:29:46.771635Z",
+  "title": "Support TSV uploads in knowledge bases",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4673",
+  "number": 4673,
+  "body": "TSV files are plain text, but knowledge base uploads currently do not recognize the `text/tab-separated-values` media type, and `.tsv` is missing from the advertised supported extensions.\n\nI propose r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "Ruhan-Verse"
+  },
+  "at_mobiles": []
+}
