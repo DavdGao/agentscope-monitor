@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T02:02:51.980508Z",
+  "title": "[human in loop]how to interrupt the agent  flow and give a confirm/new information to the agent to continue the flow when coding by fastapi?",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1120",
+  "number": 1120,
+  "body": "The current agent flow is coding by fastapi，the agent is a plan agent. \n\nwe have two situations:\n\n1.when the agent give a plan, how can I interrupt the agent and make the agent wait the confirm messag…",
+  "labels": [
+    "good first issue"
+  ],
+  "assignees": [
+    "0204zll"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "fhkankan"
+  },
+  "at_mobiles": []
+}
