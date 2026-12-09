@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "golitter",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T08:02:00.971885Z",
+  "title": "fix(agent): emit events for URL attachments",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4426#issuecomment-7544496132",
+  "number": 4426,
+  "body": "I haven’t found a built-in chat adapter that reproduces #4425. I ran 34 live requests against `deepseek-flash` through eight built-in adapters. Fifteen of those requests returned `image_url` fields in…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "golitter",
+    "commenter": "golitter"
+  },
+  "at_mobiles": []
+}
