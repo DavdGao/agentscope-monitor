@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yang0228",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T16:48:08.413355Z",
+  "title": "[Bug]: WebRTC checkpoints delete saved text history after delegated context compression",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4677",
+  "number": 4677,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions and did not find this persistence bug reported.\n- [x] This is a bug, not a usage question.\n\n### Background / Descrip…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yang0228"
+  },
+  "at_mobiles": []
+}
