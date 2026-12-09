@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T02:02:52.886917Z",
+  "title": "[human in loop]how to interrupt the agent  flow and give a confirm/new information to the agent to continue the flow when coding by fastapi?",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1120#issuecomment-7537716743",
+  "number": 1120,
+  "body": "Thanks for raising this back in the AgentScope 1.x days. AgentScope 2.x now supports both workflows you described.\n\n1. **Wait for approval before executing a plan.** Have the agent present its plan, t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "fhkankan",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
