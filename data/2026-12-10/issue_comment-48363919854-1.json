@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Solaris-star",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T17:37:46.171106Z",
+  "title": "[Bug]: MCP tool results containing resource_link blocks are silently dropped",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2798#issuecomment-7560210118",
+  "number": 2798,
+  "body": "I rechecked this on `main` at `549cb8a` with MCP SDK 2.3.0, using `MCPTool.call()` and a scripted session. The original empty-result symptom is gone: both link-only and mixed text/link results retain …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lesereingrape",
+    "commenter": "Solaris-star"
+  },
+  "at_mobiles": []
+}
