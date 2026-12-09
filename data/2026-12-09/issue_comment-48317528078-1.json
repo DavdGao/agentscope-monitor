@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wzdsnd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T13:54:32.582937Z",
+  "title": "[Bug]:React agent陷入反复工具调用",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1362#issuecomment-7553292367",
+  "number": 1362,
+  "body": "/assign\n\n我希望参与这个 Issue 的开发，主要负责尚未解决的 `return_direct` 功能。\n\n我注意到 PR #4034 已经在处理单工具调用次数限制，因此本次贡献将聚焦于工具执行后直接返回结果并终止 ReAct 循环的机制，避免与现有 PR 的开发内容重复。\n\n我会先分析现有的 Agent 执行流程和工具调用机制，确认实现方案，并补充相应的单元测试。请问这个开发方向是否合适…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "AmberSecurity",
+    "commenter": "wzdsnd"
+  },
+  "at_mobiles": []
+}
