@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xuchaoguo1983",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-09T03:59:58.618395Z",
+  "title": "Per-request busy policy for `POST /chat/` (reject / enqueue / interrupt)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4668#discussioncomment-20250832",
+  "number": 4668,
+  "body": "One more gap that matters for hosts using `enqueue`.\n\nThe extra tool and middleware factories are called with `(user_id, agent_id, session_id[, workspace])` only (`app/_service/_chat.py`, the `factory…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "xuchaoguo1983",
+    "discussion_author": "xuchaoguo1983"
+  },
+  "at_mobiles": []
+}
