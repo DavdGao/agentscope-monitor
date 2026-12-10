@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T06:17:47.670777Z",
+  "title": "fix(app): skip resume trigger for idle session interrupts",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4452#issuecomment-7577147097",
+  "number": 4452,
+  "body": "Please hold off merging the current head (`544f960d`). I reproduced the stale-session ordering discussed on #4299 on **this PR** as well: `get_session` captures a snapshot before the run parks, the ru…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
