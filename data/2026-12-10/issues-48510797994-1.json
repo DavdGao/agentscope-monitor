@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yan-debuger",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T09:04:49.279593Z",
+  "title": "[Bug]: When a model calls a skill by name as a tool, the error doesn't say it's a skill",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4701",
+  "number": 4701,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this is not a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\nWith skills registe…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yan-debuger"
+  },
+  "at_mobiles": []
+}
