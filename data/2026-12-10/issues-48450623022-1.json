@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "Zhangyao719",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T01:42:56.464235Z",
+  "title": "Console HTTP input and Portal skills compatibility",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4681",
+  "number": 4681,
+  "body": "Two production compatibility issues found after v2.0.14 / R1:\\n\\n1. Web Console cannot send messages when opened over plain HTTP on an intranet IP. The browser reports crypto.randomUUID is not a funct…",
+  "labels": [
+    "triage/verifying"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Zhangyao719"
+  },
+  "at_mobiles": []
+}
