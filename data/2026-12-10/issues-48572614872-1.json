@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "jinliyl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T14:50:07.445206Z",
+  "title": "[Feature Request]: Improve DashScope batch ASR no-speech handling, metadata, and PCM integration",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4713",
+  "number": 4713,
+  "body": "> **Consolidated into [#4714](https://github.com/agentscope-ai/agentscope/issues/4714).**\n>\n> The full ASR reproduction, requested behaviors, source references, and regression coverage have been incor…",
+  "labels": [
+    "triage/not-a-bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "jinliyl"
+  },
+  "at_mobiles": []
+}
