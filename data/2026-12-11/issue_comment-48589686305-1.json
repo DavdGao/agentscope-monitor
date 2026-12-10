@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ccclucky",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T16:12:12.130630Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7592369840",
+  "number": 4714,
+  "body": "Thanks for the detailed report. I verified the TTS completion finding against current `main` (`64e1ac65`): the local `src/agentscope/tts/_dashscope/_cosyvoice_utils.py` is byte-identical to the main v…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "ccclucky"
+  },
+  "at_mobiles": []
+}
