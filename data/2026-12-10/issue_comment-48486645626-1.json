@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T06:21:21.615785Z",
+  "title": "[Bug]: Deleting an agent while one of its skill uploads is in flight leaves the deleted agent's skills on disk",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4689#issuecomment-7577243521",
+  "number": 4689,
+  "body": "I'd like to work on this one.\n\nPlan: make `purge_agent` take `_skill_lock` and record the agent as deleted, and have the skill installers check that record after they acquire the lock. An install that…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ljblob",
+    "commenter": "fancyboi999"
+  },
+  "at_mobiles": []
+}
