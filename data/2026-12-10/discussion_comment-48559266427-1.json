@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T13:42:49.353686Z",
+  "title": "Support native PPT chart data extraction in PPTParser",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4705#discussioncomment-20291218",
+  "number": 4705,
+  "body": "I've opened PR https://github.com/agentscope-ai/agentscope/pull/4712 with an implementation of this proposal. The feedback on the implementation is welcome.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "LostSnowfluff",
+    "discussion_author": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
