@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "0204zll",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T02:31:05.511910Z",
+  "title": "[Bug]: A transient workspace read failure can replace existing offloaded context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4684",
+  "number": 4684,
+  "body": "## What happened\n\n`WorkspaceBase.offload_context()` appends by reading the existing JSONL file and writing the combined bytes. If an existing file cannot be read temporarily but can still be written, …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "0204zll"
+  },
+  "at_mobiles": []
+}
