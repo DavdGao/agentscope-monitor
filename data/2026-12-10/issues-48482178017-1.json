@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ljblob",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T05:47:23.709963Z",
+  "title": "[Bug]: AgenticMemoryMiddleware: creating MEMORY.md on first use can erase a memory another session has just written",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4693",
+  "number": 4693,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ljblob"
+  },
+  "at_mobiles": []
+}
