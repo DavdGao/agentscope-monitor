@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T10:03:42.572764Z",
+  "title": "Support native PPT chart data extraction in PPTParser",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4705",
+  "number": 4705,
+  "body": "## Motivation\n\nPPT slides often present key metrics directly in charts. `PPTParser` currently extracts text, tables, and images, but skips native chart shapes. A slide containing only a chart therefor…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
