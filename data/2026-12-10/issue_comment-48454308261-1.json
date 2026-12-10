@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zhangkom",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T02:10:26.901169Z",
+  "title": "[Bug]: AskUser TUI renders model-generated questions and context as Textual markup",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4682#issuecomment-7572502570",
+  "number": 4682,
+  "body": "I would like to work on this issue. I will investigate rendering questions and context as literal text and add regression tests for both the initial display and updates.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Dizzzzy0x00",
+    "commenter": "zhangkom"
+  },
+  "at_mobiles": []
+}
