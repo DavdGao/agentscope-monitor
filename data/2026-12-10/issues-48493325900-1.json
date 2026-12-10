@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T07:10:16.181098Z",
+  "title": "[Bug]: quoted, concatenated and ANSI-C-quoted paths are dropped by extract_file_paths, so ACCEPT_EDITS / DONT_ASK auto-allow outside targets",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4532",
+  "number": 4532,
+  "body": "## Background\n\n`BashCommandParser._extract_paths_from_node` only treats a tree-sitter child of type `word` as a path. Shell quoting produces other node types, so the target is silently dropped:\n\n- `'.…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "nanami7777777"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "ccclucky"
+  },
+  "at_mobiles": []
+}
