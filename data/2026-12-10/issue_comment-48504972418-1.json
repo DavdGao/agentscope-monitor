@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T08:28:57.826778Z",
+  "title": "fix(tool): let Bash see the paths a shell variable names",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4538#issuecomment-7579997286",
+  "number": 4538,
+  "body": "Closing this PR as superseded by #3017, which resolved #3016 by requiring confirmation when a Bash file target depends on shell expansion. That approach also preserves literal filenames in `Write` and…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
