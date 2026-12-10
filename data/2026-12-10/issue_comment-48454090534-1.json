@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zhangkom",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T02:08:50.365238Z",
+  "title": "[Bug]: TeamPipeline.reply_stream() skips member history reset when closed at ReplyEndEvent",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4683#issuecomment-7572470864",
+  "number": 4683,
+  "body": "I would like to work on this issue. I will investigate stream closure at the leader reply end and add regression coverage for member cleanup while preserving existing reset behavior.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "master1018",
+    "commenter": "zhangkom"
+  },
+  "at_mobiles": []
+}
