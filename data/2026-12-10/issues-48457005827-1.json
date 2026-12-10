@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T02:30:45.671495Z",
+  "title": "[Bug]: Mid-stream failures can leave orphan tool_calls and brick sessions",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1888",
+  "number": 1888,
+  "body": "### Describe the bug\n\nIn AgentScope Python 2.0.2, a chat run can fail after an assistant tool call has been appended to `AgentState.context`, but before the matching `ToolResultBlock` is recorded and …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "75ACOL"
+  },
+  "at_mobiles": []
+}
