@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ljblob",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T05:07:56.293589Z",
+  "title": "[Bug]: Bash tool: cancelling a running command (chat interrupt, server shutdown) leaves the shell and its children running",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4688",
+  "number": 4688,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ljblob"
+  },
+  "at_mobiles": []
+}
