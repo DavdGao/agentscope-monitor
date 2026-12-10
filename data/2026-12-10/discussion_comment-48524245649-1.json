@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "sefragovernance",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T10:22:24.974351Z",
+  "title": "[Feature]: Support Durable HTTP Tool Calls with Request Persistence and Idempotency Keys",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4558#discussioncomment-20287115",
+  "number": 4558,
+  "body": "+1. One edge case: derive the key from the workflow step, not the model's tool call id, since a re-plan can issue the same call under a new id. And some payment APIs drop keys after about a day, so a …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "sefragovernance",
+    "discussion_author": "jack-yu-matrix"
+  },
+  "at_mobiles": []
+}
