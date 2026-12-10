@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "jinliyl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T14:42:54.387540Z",
+  "title": "[Feature Request]: Improve DashScope batch ASR no-speech handling, metadata, and PCM integration",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4713",
+  "number": 4713,
+  "body": "### Background / Description\n\nHi maintainers, thank you for the speech support in AgentScope.\n\nWhile integrating AgentScope 2.0.13 into ReMe, I checked whether `DashScopeASRModel` could replace our ex…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "jinliyl"
+  },
+  "at_mobiles": []
+}
