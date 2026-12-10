@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "dev11062004",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T11:05:26.993982Z",
+  "title": "[Bug]: Deleting a session while one of its tools runs in the background recreates the session's event log after the purge",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4703#issuecomment-7583882501",
+  "number": 4703,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ljblob",
+    "commenter": "dev11062004"
+  },
+  "at_mobiles": []
+}
