@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "jinliyl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T14:42:55.459760Z",
+  "title": "[Bug]: CosyVoice close without completion can return a successful final audio chunk",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714",
+  "number": 4714,
+  "body": "### Background / Description\n\nHi maintainers, thank you for the recent DashScope/CosyVoice TTS improvements.\n\nWhile evaluating `DashScopeCosyVoiceTTSModel` in AgentScope 2.0.13, I found that the share…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "jinliyl"
+  },
+  "at_mobiles": []
+}
