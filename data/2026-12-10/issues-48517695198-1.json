@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T09:44:53.173259Z",
+  "title": "Workspace MCP panel truncates tool descriptions and omits input details",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4685",
+  "number": 4685,
+  "body": "## Background\n\nThe workspace MCP panel limits each tool description to two lines. When a description is longer, the panel shows an ellipsis and offers no way to read the rest. It also leaves users gue…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
