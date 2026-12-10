@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "akshj17",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T11:58:46.680788Z",
+  "title": "[Bug]: DeepSeekChatModel (non-streaming) reports interrupted generations as completed and repairs their truncated tool calls",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4678#issuecomment-7585192113",
+  "number": 4678,
+  "body": "Hi! I'd like to claim this issue. I'll handle insufficient_system_resource (and non-normal finish reasons) in DeepSeekChatModel so interrupted generations aren't marked completed or repaired into trun…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "MaiAditya",
+    "commenter": "akshj17"
+  },
+  "at_mobiles": []
+}
