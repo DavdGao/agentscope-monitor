@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "akshj17",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T11:57:04.689144Z",
+  "title": "[Bug]: five optional backends still raise a bare ModuleNotFoundError after #4600",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4669#issuecomment-7585154135",
+  "number": 4669,
+  "body": "Hi! I'd like to claim this issue. I'll update those five optional backends to use lazy imports with the same helpful missing-dependency error message pattern from #4600, add unit tests, and run pre-co…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "muyangrendequzhang",
+    "commenter": "akshj17"
+  },
+  "at_mobiles": []
+}
