@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-10T10:04:55.295645Z",
+  "title": "Allow pausing an MCP server for a single session",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4706",
+  "number": 4706,
+  "body": "## Problem\n\nThe session MCP panel lets users disable individual tools or remove a server. Pausing a server with many tools means changing each selection and remembering which tools to restore. Removin…",
+  "labels": [
+    "Feature"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
