@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ccclucky",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T08:05:26.748898Z",
+  "title": "fix(tts): label OpenAI audio by effective extra_body response_format",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4725#issuecomment-7614119600",
+  "number": 4725,
+  "body": "@coderabbitai review",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "ccclucky"
+  },
+  "at_mobiles": []
+}
