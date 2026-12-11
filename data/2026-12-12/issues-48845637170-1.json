@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "blackirlsama",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T18:17:51.796726Z",
+  "title": "[Bug]: Realtime backend TTFB includes audio transport wait time",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4732",
+  "number": 4732,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "blackirlsama"
+  },
+  "at_mobiles": []
+}
