@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T06:56:40.145407Z",
+  "title": "fix(storage): escape index tokens so both global sweeps can find colon-bearing user ids",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4160#issuecomment-7612717137",
+  "number": 4160,
+  "body": "Closing this — the change is already in `main`, so there is nothing left to merge here.\n\n`a0868d8c` re-added `src/agentscope/app/storage/_redis_storage.py` and `tests/storage_redis_test.py` with this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
