@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T08:32:42.492101Z",
+  "title": "[Bug]: OpenSandboxBackend.exec_shell leaves remote sandbox commands running on asyncio.CancelledError (e.g., ToolStop)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4726",
+  "number": 4726,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions to ensure this bug has not already been reported.\n- [x] I am running the latest version of AgentScope (`main` at `64e1ac65`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "fancyboi999"
+  },
+  "at_mobiles": []
+}
