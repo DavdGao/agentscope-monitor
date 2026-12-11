@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "its-amann",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T05:44:40.104515Z",
+  "title": "fix(tool): preserve a file's line endings when Edit rewrites it",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3682#issuecomment-7611308933",
+  "number": 3682,
+  "body": "`_detect_line_ending` says it returns the dominant line ending, but it returns CRLF as soon as there is a single `\\r\\n` anywhere in the file. So a mostly LF file with one stray CRLF line gets every li…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Kiko0301",
+    "commenter": "its-amann"
+  },
+  "at_mobiles": []
+}
