@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "blackirlsama",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T18:04:16.760703Z",
+  "title": "perf(realtime): improve the current realtime agent implementation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2563#issuecomment-7629936096",
+  "number": 2563,
+  "body": "Hi maintainers! I'd like to take the backend time-to-first-audio follow-up under this issue. Could you assign it to me for that scope?\n\nOn `main`, `RealtimeAgent` records `backend_first_audio_at` afte…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "blackirlsama"
+  },
+  "at_mobiles": []
+}
