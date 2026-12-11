@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T05:51:14.283829Z",
+  "title": "[Bug]: GeminiEmbeddingModel returns and caches incomplete embedding batches",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4720",
+  "number": 4720,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and discussions and did not find a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\n`GeminiEmbeddingModel` accep…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
