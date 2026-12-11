@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T10:08:31.927155Z",
+  "title": "fix(pipeline): reset member history before delivering the completed reply",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4708#issuecomment-7616958928",
+  "number": 4708,
+  "body": "A three-way check of this head and #4710 against `64e1ac65` finds one textual conflict in the leader event loop. #4710 wraps the participant stream in `aclosing`, but still puts the reset after `yield…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
