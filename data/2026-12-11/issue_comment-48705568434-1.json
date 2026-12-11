@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T03:24:56.969345Z",
+  "title": "[Bug]: Redis inbox consumer marker expires while a chat run still holds the session lock",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4717#issuecomment-7608682942",
+  "number": 4717,
+  "body": "I'd like to work on this. Plan: refresh the consumer marker from the run that owns it (tied to the session-lock lifetime), and make `registry_set` with a TTL atomic on Redis, with a regression test ba…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "maktu6",
+    "commenter": "fancyboi999"
+  },
+  "at_mobiles": []
+}
