@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "embrace897",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T04:15:48.938054Z",
+  "title": "fix(rag): validate rerank_prompt placeholders with Formatter.parse",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4687#issuecomment-7609622833",
+  "number": 4687,
+  "body": "Closing as duplicate of #4675, which already addresses the same `rerank_prompt` placeholder validation.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "embrace897",
+    "commenter": "embrace897"
+  },
+  "at_mobiles": []
+}
