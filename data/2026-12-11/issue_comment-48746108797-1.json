@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T08:35:04.892727Z",
+  "title": "[Bug]: OpenSandboxBackend.exec_shell leaves remote sandbox commands running on asyncio.CancelledError (e.g., ToolStop)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4726#issuecomment-7614769307",
+  "number": 4726,
+  "body": "i will push a pr after a while",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "fancyboi999",
+    "commenter": "fancyboi999"
+  },
+  "at_mobiles": []
+}
