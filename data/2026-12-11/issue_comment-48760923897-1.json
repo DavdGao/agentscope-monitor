@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T10:09:40.277330Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7616985602",
+  "number": 4714,
+  "body": "There is a separate retry consequence when the SDK raises a completion timeout instead of calling `on_close`. In an offline check on `64e1ac65`, `TTSMiddleware` emitted a PCM prefix before the timeout…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
