@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "maktu6",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T03:22:49.864956Z",
+  "title": "[Bug]: Redis inbox consumer marker expires while a chat run still holds the session lock",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4717",
+  "number": 4717,
+  "body": "## Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this is not a duplicate.\n- [x] This is a bug, not a usage question.\n\n## Background / Description\n\nIn `src/agentscope/ap…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "maktu6"
+  },
+  "at_mobiles": []
+}
