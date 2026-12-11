@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "dsmolchanov",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T04:15:33.097411Z",
+  "title": "[Bug]: OpenAI TTS labels WAV as MP3 when extra_body overrides response_format",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4719",
+  "number": 4719,
+  "body": "### Background\n\n#2980 fixed the MIME type for a direct `response_format` override. There is a second path through `extra_body`. The OpenAI SDK merges it into the JSON body last, while `OpenAITTSModel`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "dsmolchanov"
+  },
+  "at_mobiles": []
+}
