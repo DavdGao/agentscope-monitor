@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T08:32:53.247564Z",
+  "title": "ToolOffloadMiddleware: customizable background placeholder guidance and clarifying disguised polling",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4727",
+  "number": 4727,
+  "body": "### Background\n\nIn `src/agentscope/app/middleware/_tool_offload_middleware.py` (lines 464–473), when a long-running tool call exceeds `timeout_secs` and is offloaded to the background, `ToolOffloadMid…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "fancyboi999"
+  },
+  "at_mobiles": []
+}
