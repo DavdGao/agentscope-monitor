@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-11T11:43:12.844721Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7619264094",
+  "number": 4714,
+  "body": "I'd like to take the batch ASR metadata item in this issue. I confirmed that `DashScopeASRModel.transcribe()` drops `request_id` and `usage` from a mocked successful response. I plan to preserve both …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
