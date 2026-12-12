@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "blackirlsama",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-12T16:26:37.888800Z",
+  "title": "fix(realtime): record first audio before sending to transport",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4733#issuecomment-7655537132",
+  "number": 4733,
+  "body": "Could a maintainer approve the pending [Python Unittest Coverage](https://github.com/agentscope-ai/agentscope/actions/runs/48846079474) and pre-commit runs? The regression test holds the transport sen…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "blackirlsama",
+    "commenter": "blackirlsama"
+  },
+  "at_mobiles": []
+}
