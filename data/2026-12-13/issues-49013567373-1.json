@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yjhannis",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-12T19:01:53.504004Z",
+  "title": "[Bug]: Unbounded per-connection queue and replay.queued growth on slow SSE and channel readers",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4739",
+  "number": 4739,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yjhannis"
+  },
+  "at_mobiles": []
+}
