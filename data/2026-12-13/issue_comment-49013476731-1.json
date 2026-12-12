@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "vishnukusi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-12T19:01:03.099978Z",
+  "title": "[Bug]: Realtime backend TTFB includes audio transport wait time",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4732#issuecomment-7657920380",
+  "number": 4732,
+  "body": "Hi, I’d like to work on this issue. From what I understand, the backend’s first-audio response time is currently being recorded after the audio is sent through the transport. This means any delay in t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "blackirlsama",
+    "commenter": "vishnukusi"
+  },
+  "at_mobiles": []
+}
