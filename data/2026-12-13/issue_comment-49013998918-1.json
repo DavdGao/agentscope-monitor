@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "vishnukusi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-12T19:06:09.178234Z",
+  "title": "[Bug]: Realtime backend TTFB includes audio transport wait time",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4732#issuecomment-7657997305",
+  "number": 4732,
+  "body": "I noticed that PR https://github.com/agentscope-ai/agentscope/pull/4733 already appears to address this issue, including the timestamp change and a regression test for a blocked transport. I don't wan…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "blackirlsama",
+    "commenter": "vishnukusi"
+  },
+  "at_mobiles": []
+}
