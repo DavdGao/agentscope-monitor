@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-12T15:41:54.530170Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7654662265",
+  "number": 4714,
+  "body": "I'd like to take the raw PCM input guidance item in this issue. I plan to improve the error message for unsupported PCM input, explain how to wrap PCM in WAV while preserving its audio parameters, and…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
