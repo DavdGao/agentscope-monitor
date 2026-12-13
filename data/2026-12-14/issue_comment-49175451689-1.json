@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-13T22:55:41.696359Z",
+  "title": "[Bug]: RealtimeAgent loses the first playback time when audio starts during a tool call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4749#issuecomment-7682083997",
+  "number": 4749,
+  "body": "/assign\n\nI'd like to take this one. Plan: preserve the earliest playback timestamp for the active reply across response/tool transitions (capturing it before the transport resets per-item counters), k…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "GoldArowana",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
