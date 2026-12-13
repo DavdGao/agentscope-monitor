@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rezian33",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-13T09:37:04.110035Z",
+  "title": "[Bug]: Session inbox payloads are drained before the turn is saved, so a crash mid-turn loses them",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4745#issuecomment-7669869060",
+  "number": 4745,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "rezian33",
+    "commenter": "rezian33"
+  },
+  "at_mobiles": []
+}
