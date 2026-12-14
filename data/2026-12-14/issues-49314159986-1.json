@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "aldarund",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T14:51:59.554208Z",
+  "title": "[Feature]: Add opt-in prompt caching to AnthropicChatModel",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4783",
+  "number": 4783,
+  "body": "## Problem\n\n- Agent loops resend the system prompt, tool schemas, and conversation history on every reasoning step.\n- AgentScope already keeps prompt prefixes and tool schemas stable for provider-side…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "aldarund"
+  },
+  "at_mobiles": []
+}
