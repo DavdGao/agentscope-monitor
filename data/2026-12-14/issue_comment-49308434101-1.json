@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T14:24:42.011924Z",
+  "title": "fix(rag): release the KB collection when the record write is cancelled",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3703#issuecomment-7702211907",
+  "number": 3703,
+  "body": "Heads-up on the \"Python Unittest Coverage\" check: its failing test on this head is `tests/workspace_sandbox_tool_toggle_test.py::SandboxToolToggleTest::test_first_open_can_pause_while_lookup_is_locked…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Wilson0511",
+    "commenter": "Wilson0511"
+  },
+  "at_mobiles": []
+}
