@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T08:51:51.855089Z",
+  "title": "feat(rag): extract native PowerPoint chart data in PPTParser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4712#issuecomment-7692880639",
+  "number": 4712,
+  "body": "I ran a compatibility check against current `main` at `bcc4ed2cb9f45cd3e709be1047abb64168fe63e8`.\n\nI applied this PR together with the current changes from #4690, #4757, and #4762 in a temporary sourc…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "LostSnowfluff",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
