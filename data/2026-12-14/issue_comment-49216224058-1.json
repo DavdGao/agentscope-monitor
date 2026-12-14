@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T05:00:40.562169Z",
+  "title": "[Bug]: PPTParser indexes text from covered cells in merged PowerPoint tables",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4753#issuecomment-7688144073",
+  "number": 4753,
+  "body": "I retested the original retrieval case with the #4757 diff (`440429a`) applied on top of the blank-paragraph fix in #4762 (`1df9be4`) in a local snapshot. The parser changes applied independently; the…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
