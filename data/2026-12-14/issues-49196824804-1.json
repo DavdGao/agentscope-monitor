@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "HarishSingaravelan",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T02:12:40.731503Z",
+  "title": "[Bug]: OllamaChatModel ignores tool_choice mode, so \"none\" and a named tool are not honored",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4754",
+  "number": 4754,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "HarishSingaravelan"
+  },
+  "at_mobiles": []
+}
