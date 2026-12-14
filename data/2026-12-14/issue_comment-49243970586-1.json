@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T08:25:37.862580Z",
+  "title": "fix(memory): create the index without clobbering concurrent writes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4722#issuecomment-7692262476",
+  "number": 4722,
+  "body": "I ran a cross-process check in addition to the in-process regression. A spawned initializer invoked `AgenticMemoryMiddleware.on_system_prompt`; I held it at the initialization boundary, let a separate…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
