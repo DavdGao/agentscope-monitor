@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T05:39:16.337714Z",
+  "title": "[Bug]: WordParser joins words separated by a positional tab in DOCX paragraphs and table cells",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4764",
+  "number": 4764,
+  "body": "### Prerequisites\n\n- [x] Searched issues, pull requests and discussions for this behavior.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nIn a Word file, a positional tab (w:ptab) se…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
