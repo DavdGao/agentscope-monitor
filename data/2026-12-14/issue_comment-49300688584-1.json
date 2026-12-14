@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T13:46:07.840960Z",
+  "title": "fix(formatter): skip assistant-role media where the API rejects it",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3951#issuecomment-7701005776",
+  "number": 3951,
+  "body": "Rebased onto current `main` (`082d600`). The conflicts were all at the same spot: the `DataBlock` branch of each formatter's message loop, where upstream made the data-block formatting awaitable. The …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Wilson0511",
+    "commenter": "Wilson0511"
+  },
+  "at_mobiles": []
+}
