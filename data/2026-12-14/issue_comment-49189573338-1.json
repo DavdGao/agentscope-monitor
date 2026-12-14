@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T01:07:50.898566Z",
+  "title": "[Bug]: DashScope text embedding accepts and caches invalid batch indices",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4724#issuecomment-7684232575",
+  "number": 4724,
+  "body": "Additional downstream impact from an offline check on `64e1ac6`: I used the real `KnowledgeBase.insert_document` and `search` with in-memory Qdrant, with no embedding cache and only `TextEmbedding.cal…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
