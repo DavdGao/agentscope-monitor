@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T08:15:53.860765Z",
+  "title": "feat(rag): support PowerPoint speaker notes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4690#issuecomment-7692038829",
+  "number": 4690,
+  "body": "I ran an offline end-to-end ingestion check using the parser at `90a5c6a5` and matching RAG modules. The test generated a two-slide `.pptx` with a maintenance instruction present only in the first sli…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
