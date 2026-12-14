@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T02:14:33.417561Z",
+  "title": "fix(tool): de-quote find predicate tokens before the mutating-find guard",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3066#issuecomment-7685335308",
+  "number": 3066,
+  "body": "Closing this PR since #3063 has merged and resolves #3058. I verified that all 18 regression cases added here pass against the merged implementation. Thanks for the fix and for documenting the trade-o…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "RerankerGuo",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
