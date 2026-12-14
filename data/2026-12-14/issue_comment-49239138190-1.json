@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T07:53:58.807454Z",
+  "title": "fix(embedding): stop OpenAI SDK retries multiplying batch retries",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4771#issuecomment-7691546807",
+  "number": 4771,
+  "body": "Thanks for the careful check — you're right, disabling the SDK retries narrowed the retry policy. Pushed `4da04a8` to address it:\n\n- `EmbeddingModelBase` gains an `_is_retryable_error()` hook (default…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
