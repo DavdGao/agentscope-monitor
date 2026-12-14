@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T07:56:45.111125Z",
+  "title": "fix(embedding): stop OpenAI SDK retries multiplying batch retries",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4771#issuecomment-7691607314",
+  "number": 4771,
+  "body": "Thanks for the update. I reran the full OpenAI embedding and embedding-base test modules on `4da04a8` with OpenAI SDK 3.57.0: 35 tests and 35 subtests passed, including the NumPy cache cases. The sepa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
