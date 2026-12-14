@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T07:32:38.956079Z",
+  "title": "fix(embedding): stop OpenAI SDK retries multiplying batch retries",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4771#issuecomment-7691094406",
+  "number": 4771,
+  "body": "I checked `095b09a` against `667f58c` with the real OpenAI SDK (3.57.0) and `httpx.MockTransport`. The 429 request counts changed from 3/6/12 to 1/2/4 as expected, and the OpenAI/base embedding suites…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
