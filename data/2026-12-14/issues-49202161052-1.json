@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "tanbopiao",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T02:59:38.493327Z",
+  "title": "Proposal: peer identity verification & tamper-evident handshake records for cross-framework A2A connections (Middleware extension)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4758",
+  "number": 4758,
+  "body": "Hi team — thanks for AgentScope 2.0. The permission system (allow / require-approval / deny at tool level), HITL, and the Workspace sandbox abstraction cover the *in-framework* trust story well. This …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "tanbopiao"
+  },
+  "at_mobiles": []
+}
