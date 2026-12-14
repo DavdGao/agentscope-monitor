@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T07:55:09.862724Z",
+  "title": "fix(console): keep line boundary between overlapping text blocks",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4772#issuecomment-7691571702",
+  "number": 4772,
+  "body": "Independent verification for #4767, which is currently labeled `triage/failed`: using the real `Agent.reply_stream()` and `ConsoleRenderer` with the repository’s `MockModel` (no provider calls), I rep…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
