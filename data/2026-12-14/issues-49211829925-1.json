@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T04:25:44.067234Z",
+  "title": "[Bug]: Bash read-only checks miss quoted find predicates and pager options",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4564",
+  "number": 4564,
+  "body": "### Background / Description\n\nThe Bash permission fast path can classify commands with mutating or\ncommand-executing options as read-only.\n\n`BashCommandParser._is_mutating_find_command` compares the r…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Reason07"
+  },
+  "at_mobiles": []
+}
