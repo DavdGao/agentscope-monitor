@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yym36991",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T10:25:48.288263Z",
+  "title": "fix(model): send auth_token to anthropic-compatible gateways",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4776#issuecomment-7695433906",
+  "number": 4776,
+  "body": "Some context on why this path matters: the native ZhipuChatModel (#4466) covers the OpenAI-compatible API, while this fixes the Anthropic-compatible endpoint (https://open.bigmodel.cn/api/anthropic), …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yym36991",
+    "commenter": "yym36991"
+  },
+  "at_mobiles": []
+}
