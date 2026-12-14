@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "tanbopiao",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T03:08:54.610060Z",
+  "title": "Proposal: peer identity verification & tamper-evident handshake records for cross-framework A2A connections (Middleware extension)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4758#issuecomment-7686242563",
+  "number": 4758,
+  "body": "Follow-up as promised: I did a source-level review of the Python backend (commit `a0f426a`, main, 2026-12-14). Summary:\n\n1. **Assertion A confirmed at code level.** `A2AAgent.__init__` (`src/agentscop…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "tanbopiao",
+    "commenter": "tanbopiao"
+  },
+  "at_mobiles": []
+}
