@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T04:07:46.668199Z",
+  "title": "fix(app): skip resume trigger for idle session interrupts",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4452#issuecomment-7687234108",
+  "number": 4452,
+  "body": "Update: the reviewed follow-up is now pushed to the existing PR branch as commit `286a846568f71ed6f192644afe29fef2bd65ae74`, a direct child of the previous head `544f960d`. This is not a competing PR.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
