@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T08:09:07.422407Z",
+  "title": "fix(rag): keep cells of rows wider than the header in Markdown tables",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4734#issuecomment-7691875229",
+  "number": 4734,
+  "body": "I tested `e6c72ec` together with the tracked-deleted-row fix in #4584 (`d033458`). In a synthetic DOCX, a three-cell tracked-deleted row precedes a one-cell visible header and a three-cell visible dat…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Bhargavvv412",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
