@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "LowmistLMT",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T11:16:36.249999Z",
+  "title": "fix(pipeline): reject blank TeamAssign prompts and external resolution of managed calls",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4571#issuecomment-7696910782",
+  "number": 4571,
+  "body": "Thanks for the clear and helpful review! You're right on all counts — I've simplified the PR to focus strictly on issues reproducible through the existing `Agent` execution path:\n\n1. **Mixed external …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "LowmistLMT",
+    "commenter": "LowmistLMT"
+  },
+  "at_mobiles": []
+}
