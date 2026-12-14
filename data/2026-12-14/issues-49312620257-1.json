@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T14:44:52.178820Z",
+  "title": "[Bug]: OpenAIEmbeddingModel returns cached batches with the wrong number of vectors",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4782",
+  "number": 4782,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions and found no duplicate.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nOpenAIEmbeddingModel checks …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
