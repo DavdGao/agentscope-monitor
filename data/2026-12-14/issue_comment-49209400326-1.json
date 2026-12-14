@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T04:02:15.740431Z",
+  "title": "feat(rag): add HTTP-backed RAGFlow knowledge base",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4450#issuecomment-7687136901",
+  "number": 4450,
+  "body": "I ran the unchanged merge commit `13bb172c3221cb8703b16420c5438dcb4cd90adf` on my fork in an isolated diagnostic branch, without modifying this PR. The original `unittest.yml` workflow completed succe…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
