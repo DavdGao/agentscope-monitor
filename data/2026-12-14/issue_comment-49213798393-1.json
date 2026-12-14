@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T04:39:24.891724Z",
+  "title": "`ChatService.interrupt()` on an idle/unlocked session spawns a full `resume-run` into `ChatRunRegistry`, racing the caller's next `spawn` (\"already has an active chat run in this p",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4231#issuecomment-7687785196",
+  "number": 4231,
+  "body": "Update on the idle-interrupt fix: PR #4452 now includes the stale-session recheck follow-up at commit `286a846568f71ed6f192644afe29fef2bd65ae74`. The latest required Ubuntu, Windows, macOS, pre-commit…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Mzq12138",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
