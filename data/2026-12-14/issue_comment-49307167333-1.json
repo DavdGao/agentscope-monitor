@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "egg119",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T14:18:34.136695Z",
+  "title": "[Bug]: Gateway runtime-headers route and GatewayMCPClient.set_runtime_headers bypass registration fencing",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4778#issuecomment-7701991732",
+  "number": 4778,
+  "body": "Standing down on this one: #4780 already covers the registration fence (PUT carries `registration_id`, the gateway returns 409 on a mismatch, and a late reply is discarded). I won't open a duplicate.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyuCR7",
+    "commenter": "egg119"
+  },
+  "at_mobiles": []
+}
