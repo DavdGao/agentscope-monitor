@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T01:19:32.383278Z",
+  "title": "Support indexing .xlsm workbooks in a knowledge base",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4406#discussioncomment-20376892",
+  "number": 4406,
+  "body": "I reran this on `main` at `64e1ac6` after #4386. Using the existing FastAPI upload test harness and a macro-free workbook with the `.xlsm` package subtype, I checked the capability endpoint, the final…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "xiaoyesoso",
+    "discussion_author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
