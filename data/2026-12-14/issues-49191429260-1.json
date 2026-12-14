@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T01:24:05.815967Z",
+  "title": "[Bug]: PPTParser drops interior blank paragraphs in slide text frames",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4751",
+  "number": 4751,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions for duplicates.\n- [x] This is a reproducible bug, not a usage question.\n\n### Background / Description\n\n`PPTParser` d…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
