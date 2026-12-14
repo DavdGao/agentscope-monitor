@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T09:19:30.201393Z",
+  "title": "fix(agent): let cancellation end a pending realtime confirmation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3934#issuecomment-7693573172",
+  "number": 3934,
+  "body": "Closing this as superseded by #4544, which fixes the shutdown behavior while preserving tool-result cleanup and interruption handling.\n\nThanks for identifying and reporting the original issue.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Kiko0301",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
