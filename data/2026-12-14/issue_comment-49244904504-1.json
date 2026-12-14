@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-14T08:31:26.947731Z",
+  "title": "fix(embedding): validate Gemini batch response counts",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4723#issuecomment-7692396935",
+  "number": 4723,
+  "body": "I tested the upgrade path through `KnowledgeBase.insert_document` and `KnowledgeBase.search` using a real `FileEmbeddingCache` and in-memory Qdrant. The same two text chunks were tested with both `gem…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
