@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T02:12:36.296155Z",
+  "title": "Support indexing only visible Excel worksheets",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4787",
+  "number": 4787,
+  "body": "### Use case\n\nWhen a workbook is exported as a report, the visible worksheets may be the intended knowledge-base source, while hidden worksheets hold calculation inputs or intermediate tables. `ExcelP…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
