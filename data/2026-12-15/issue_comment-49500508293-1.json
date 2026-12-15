@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T08:45:29.738953Z",
+  "title": "[Bug]: DashScope multimodal embeddings reject mixed-case media types and miss batch limits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4797#issuecomment-7728983787",
+  "number": 4797,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Kiko0301",
+    "commenter": "Kiko0301"
+  },
+  "at_mobiles": []
+}
