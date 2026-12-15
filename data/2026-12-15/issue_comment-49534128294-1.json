@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "junwen403",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T11:55:19.470990Z",
+  "title": "fix(pipeline): preserve the pending goal when rejecting new messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4761#issuecomment-7733984549",
+  "number": 4761,
+  "body": "Hi @qbc2016, sorry to bother you! Whenever you have a moment, would you mind taking a look at this PR? It fixes #4760 (already labeled \\`triage/confirmed\\`) and adds regression tests.\n\nSince this is m…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "junwen403",
+    "commenter": "junwen403"
+  },
+  "at_mobiles": []
+}
