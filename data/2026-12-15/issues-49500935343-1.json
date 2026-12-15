@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T08:48:02.498221Z",
+  "title": "[Bug]: FunctionTool passes raw JSON to parameters annotated with a pydantic model or Enum",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4311",
+  "number": 4311,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this is not a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\n`FunctionTool` buil…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "shaojunying"
+  },
+  "at_mobiles": []
+}
