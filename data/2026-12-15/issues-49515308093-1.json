@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T10:09:07.460088Z",
+  "title": "[Bug]: AG-UI middleware drops text containing U+2028/U+2029/U+0085 because splitlines breaks JSON payloads",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4801",
+  "number": 4801,
+  "body": "## Problem\n\n`ProtocolMiddlewareBase._convert_sse_frame` splits frames with `str.splitlines(keepends=True)`. Besides CR/LF, `splitlines` also breaks on U+2028 (LINE SEPARATOR), U+2029 (PARAGRAPH SEPARA…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "he-yufeng"
+  },
+  "at_mobiles": []
+}
