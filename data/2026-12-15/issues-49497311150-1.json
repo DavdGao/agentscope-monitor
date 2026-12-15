@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T08:26:33.206506Z",
+  "title": "[Bug]: DashScope multimodal embeddings reject mixed-case media types and miss batch limits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4797",
+  "number": 4797,
+  "body": "### Prerequisites\n\n- [x] I searched issues, pull requests and discussions for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nPassing a `DataBlock` with `media_type=\"Image/PN…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Kiko0301"
+  },
+  "at_mobiles": []
+}
