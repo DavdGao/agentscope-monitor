@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "pgqihere",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T18:25:54.553991Z",
+  "title": "[Bug]: xAI formatter puts tool-result media between tool results that span messages",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4809",
+  "number": 4809,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "pgqihere"
+  },
+  "at_mobiles": []
+}
