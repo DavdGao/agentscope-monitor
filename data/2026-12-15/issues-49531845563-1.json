@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T11:42:13.415853Z",
+  "title": "[Bug]: LocalWorkspace.initialize() leaves a half-written seed skill behind when cancelled mid-copy",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4806",
+  "number": 4806,
+  "body": "### Background / Description\n\n`LocalWorkspace.initialize()` copies each `skill_paths` seed with a bare awaited `asyncio.to_thread(shutil.copytree, ...)` (`src/agentscope/workspace/_local_workspace.py`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Wilson0511"
+  },
+  "at_mobiles": []
+}
