@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jin0502",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T10:23:12.278723Z",
+  "title": "Running a 48-hour reliability audit pilot for agent fleets — looking for 2-3 pilot teams",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4804",
+  "number": 4804,
+  "body": "Hi AgentScope community — for teams building multi-agent applications, I run a small fleet of AI agents in production (dispatch, claiming, independent audit, recovery), and the failures that actually …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "jin0502"
+  },
+  "at_mobiles": []
+}
