@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ydflow",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T02:59:50.028197Z",
+  "title": "fix(mcp): shield stateless tool discovery cleanup from repeated cancellation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4788#issuecomment-7721769240",
+  "number": 4788,
+  "body": "Could a maintainer please rerun the macOS and Windows jobs? The [macOS run](https://github.com/agentscope-ai/agentscope/actions/runs/49449190355/job/152218086948) timed out in `test_first_open_can_pau…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ydflow",
+    "commenter": "ydflow"
+  },
+  "at_mobiles": []
+}
