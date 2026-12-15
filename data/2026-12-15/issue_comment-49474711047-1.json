@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mzq12138",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T05:54:04.625455Z",
+  "title": "`ChatService.interrupt()` on an idle/unlocked session spawns a full `resume-run` into `ChatRunRegistry`, racing the caller's next `spawn` (\"already has an active chat run in this p",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4231#issuecomment-7725147719",
+  "number": 4231,
+  "body": "Status check: PR #4452 (with the stale-session recheck at `286a8465`) has all checks green and is awaiting maintainer review. It only addresses the idle-session case in this issue. There is also an ov…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Mzq12138",
+    "commenter": "Mzq12138"
+  },
+  "at_mobiles": []
+}
