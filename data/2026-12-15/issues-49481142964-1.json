@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T06:39:59.282337Z",
+  "title": "[Bug]: WordParser indexes tracked-deleted table rows",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4563",
+  "number": 4563,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions for duplicates. #4216 covers deleted runs within cells, and #4561 covers paragraph marks.\n- [x] This is a reproducib…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
