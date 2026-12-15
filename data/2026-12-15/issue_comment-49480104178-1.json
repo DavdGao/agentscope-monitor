@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T06:32:41.676105Z",
+  "title": "fix(rag): skip tracked-deleted Word table rows",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4584#issuecomment-7726016115",
+  "number": 4584,
+  "body": "Thanks for the contribution! This issue has been addressed in #4578, which also covers tracked-deleted rows inside text boxes and fully deleted tables. Your regression test passes against the updated …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
