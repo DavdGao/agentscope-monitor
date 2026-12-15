@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nickhuuu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T12:33:53.040817Z",
+  "title": "fix(embedding): skip directories when clearing file caches",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4636#issuecomment-7735060881",
+  "number": 4636,
+  "body": "方便时能否批准这条 PR 的 CI？它只修 #4635 中清理 embedding 缓存时遇到 `.npy` 同名目录就中断的问题，有对应回归测试。也欢迎反馈共享缓存目录的预期行为，谢谢！",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "nickhuuu",
+    "commenter": "nickhuuu"
+  },
+  "at_mobiles": []
+}
