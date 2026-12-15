@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T02:23:57.239755Z",
+  "title": "Preview audio and video files in the chat workspace drawer",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4345#discussioncomment-20408752",
+  "number": 4345,
+  "body": "I rechecked this on `main` at `082d6006`. A synthetic 16,044-byte PCM WAV with an uppercase `.WAV` extension came back byte-for-byte through the existing `/workspace/files` ASGI route with the test wo…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "xiaoyesoso",
+    "discussion_author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
