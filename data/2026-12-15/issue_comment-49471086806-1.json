@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yan-debuger",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T05:27:17.757991Z",
+  "title": "[Bug]: When a model calls a skill by name as a tool, the error doesn't say it's a skill",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4701#issuecomment-7724635341",
+  "number": 4701,
+  "body": "Thanks for the interest. As the reporter, I already have this one done on a branch: the hint branch next to the inactive-group case in `Toolkit.call_tool`, the viewer name taken from the registered vi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yan-debuger",
+    "commenter": "yan-debuger"
+  },
+  "at_mobiles": []
+}
