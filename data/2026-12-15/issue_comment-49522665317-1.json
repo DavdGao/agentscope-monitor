@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T10:49:44.616279Z",
+  "title": "[Bug]: test_first_open_can_pause_while_lookup_is_locked times out intermittently on CI",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4795#issuecomment-7732297742",
+  "number": 4795,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Wilson0511",
+    "commenter": "Wilson0511"
+  },
+  "at_mobiles": []
+}
