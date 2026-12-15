@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "no-hup",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T09:55:48.601778Z",
+  "title": "fix(formatter): keep split tool responses contiguous in four formatters",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4662#issuecomment-7730789121",
+  "number": 4662,
+  "body": "Ollama has the same pattern. `pending_media` is reset per message at src/agentscope/formatter/_ollama_formatter.py:136 and flushed at :288, so split tool results come out as assistant, tool, user, too…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yan-debuger",
+    "commenter": "no-hup"
+  },
+  "at_mobiles": []
+}
