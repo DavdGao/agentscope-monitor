@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T02:17:59.575915Z",
+  "title": "Support indexing only visible Excel worksheets",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4787#discussioncomment-20408652",
+  "number": 4787,
+  "body": "I checked the legacy `.xls` and image-only `.xlsx` cases on the same `main` commit (`082d6006`), using synthetic workbooks and the unmodified parser:\n\n- BIFF8 `.xls`: with pandas 3.1.1 and xlrd 2.0.2,…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "xiaoyesoso",
+    "discussion_author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
