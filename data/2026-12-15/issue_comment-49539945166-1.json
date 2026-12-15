@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T12:28:16.258393Z",
+  "title": "[Bug]: LocalWorkspace.initialize() leaves a half-written seed skill behind when cancelled mid-copy",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4806#issuecomment-7734913741",
+  "number": 4806,
+  "body": "Withdrawing this one for now: CONTRIBUTING caps each contributor at five open issues, and this would be my sixth (#3454, #3702, #3942, #4147 and #4795 are still open). I will reopen it as soon as one …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Wilson0511",
+    "commenter": "Wilson0511"
+  },
+  "at_mobiles": []
+}
