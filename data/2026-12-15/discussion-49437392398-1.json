@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "hyeonsang010716",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T01:20:59.819642Z",
+  "title": "feat(rag): optional parsers for .doc, .ppt, HWP/HWPX, ODT, RTF, EPUB and EML, backed by opendockit",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4786",
+  "number": 4786,
+  "body": "### Background\n\nThe built-in parsers in `agentscope.rag` cover PDF, `.docx`, `.pptx`, `.xlsx`/`.xls`, text and images. Knowledge bases in many organizations also hold files those parsers don't read, a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "hyeonsang010716"
+  },
+  "at_mobiles": []
+}
