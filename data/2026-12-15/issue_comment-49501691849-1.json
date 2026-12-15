@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T08:52:31.949513Z",
+  "title": "fix(tool): publish Python parameter names in generated schemas",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4572#issuecomment-7729153761",
+  "number": 4572,
+  "body": "Thanks for the contribution! The original issue has been addressed by #4312, which now maps schema aliases back to Python parameter names during tool invocation.\n\nClosing this PR as superseded by #431…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ydflow",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
