@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-15T06:57:49.720614Z",
+  "title": "[Bug]: WordParser drops blank lines between paragraphs in Word table cells",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4793",
+  "number": 4793,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
