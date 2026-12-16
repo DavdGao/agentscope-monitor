@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T06:51:10.372139Z",
+  "title": "fix(formatter): keep split tool responses contiguous in five formatters",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4662#issuecomment-7761981218",
+  "number": 4662,
+  "body": "Thanks for the thorough investigation and clarification!\n\nGiven that the standard AgentScope execution flow doesn't produce this message structure, I'd prefer to avoid introducing additional complexit…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yan-debuger",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
