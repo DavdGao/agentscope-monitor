@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T17:00:38.835027Z",
+  "title": "fix(app): attach inbox hints to the current reply",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4846#issuecomment-7778887904",
+  "number": 4846,
+  "body": "@DavdGao could you review the `reply_id` ownership check in `InboxMiddleware.on_reasoning`? The change extends the context tail only when its assistant message id equals `agent.state.reply_id`; otherw…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
