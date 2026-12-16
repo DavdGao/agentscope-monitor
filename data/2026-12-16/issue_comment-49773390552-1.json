@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Starchaser1024",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T10:18:49.057516Z",
+  "title": "fix(storage): refuse a second channel for one platform bot id",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3382#issuecomment-7767130233",
+  "number": 3382,
+  "body": "Hi maintainers — gentle ping on this PR. CI checks are green; happy to rebase or make adjustments whenever you have a chance to take a look. Thanks!",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Starchaser1024",
+    "commenter": "Starchaser1024"
+  },
+  "at_mobiles": []
+}
