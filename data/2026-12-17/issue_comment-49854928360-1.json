@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T17:07:37.093530Z",
+  "title": "fix(message): apply edited tool call on confirmation replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4848#issuecomment-7779091182",
+  "number": 4848,
+  "body": "@DavdGao could you review this replay fix as well? `Msg.append_event` now copies the user-edited tool call name and input when `USER_CONFIRM_RESULT` is confirmed, matching `Agent._handle_incoming_even…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
