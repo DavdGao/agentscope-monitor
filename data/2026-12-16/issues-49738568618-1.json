@@ -1,0 +1,28 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T06:52:06.669651Z",
+  "title": "[Bug]: DashScope, DeepSeek, Moonshot and Volcengine formatters put tool-result media between split tool responses",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4661",
+  "number": 4661,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed",
+    "Invalid"
+  ],
+  "assignees": [
+    "yan-debuger"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yan-debuger"
+  },
+  "at_mobiles": []
+}
