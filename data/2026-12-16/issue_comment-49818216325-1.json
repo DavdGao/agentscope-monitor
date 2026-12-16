@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "buguoshixc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T14:20:34.647430Z",
+  "title": "[Bug]: Glob with consecutive ** segments returns duplicate paths",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4833#issuecomment-7773863344",
+  "number": 4833,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "shengzhaowei",
+    "commenter": "buguoshixc"
+  },
+  "at_mobiles": []
+}
