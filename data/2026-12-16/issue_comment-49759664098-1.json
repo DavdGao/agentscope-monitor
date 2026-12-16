@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "buguoshixc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T09:04:03.197253Z",
+  "title": "fix(rag): skip covered cells in merged PowerPoint tables",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4757#issuecomment-7764947797",
+  "number": 4757,
+  "body": "Hi maintainers, could you please approve the pending workflows for this PR? The `PR State Labels` / `GitHub Monitor` startup failures appear to be the upstream fork `pull_request_target` issue (#4704)…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "buguoshixc",
+    "commenter": "buguoshixc"
+  },
+  "at_mobiles": []
+}
