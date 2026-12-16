@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T06:59:28.623439Z",
+  "title": "[Bug]: WordParser drops a blank line after a text-only box with image extraction enabled",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4818",
+  "number": 4818,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues, PRs and discussions for this behavior.\n- [x] This is a DOCX parsing bug.\n\n### Background / Description\n\nA paragraph with a text box, an empty p…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
