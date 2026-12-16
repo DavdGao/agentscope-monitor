@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "alex09x",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T08:30:26.078090Z",
+  "title": "[Bug]: AgenticMemoryMiddleware drops frontmatter metadata and retains BOM when reading UTF-8 BOM memory files",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4825#issuecomment-7764149275",
+  "number": 4825,
+  "body": "One boundary case I'd add to your repro is a frontmatter block whose closing delimiter just fits within `max_frontmatter_bytes` before adding the three BOM bytes. Write the same note with and without …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "buguoshixc",
+    "commenter": "alex09x"
+  },
+  "at_mobiles": []
+}
