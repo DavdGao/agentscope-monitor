@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kstanghere",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T08:39:49.541434Z",
+  "title": "fix(tool): apply defaults declared with pydantic Field in FunctionTool",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4811#issuecomment-7764368131",
+  "number": 4811,
+  "body": "Thanks for the careful review @buguoshixc, all three points are right. Updated in bf0df66:\n\n- `validate_default=True`: the default now goes through the field's adapter, so `Field(default=\"42\", validat…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kstanghere",
+    "commenter": "kstanghere"
+  },
+  "at_mobiles": []
+}
