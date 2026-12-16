@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T18:30:04.275948Z",
+  "title": "fix(message): preserve normalized external tool input on replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4850#issuecomment-7781413928",
+  "number": 4850,
+  "body": "@DavdGao this is another replay parity fix in `Msg.append_event`. External execution repairs and validates input before emitting `RequireExternalExecutionEvent`; replay now copies that input onto the …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
