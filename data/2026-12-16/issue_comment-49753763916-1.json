@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "macniu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T08:29:47.700727Z",
+  "title": "[Bug]: Bash read-only check splits on whitespace, allowing quoted or escaped env assignments to disguise arbitrary commands as read-only",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4826#issuecomment-7764130182",
+  "number": 4826,
+  "body": "Hi! I'd like to work on this issue and will submit a PR shortly.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "buguoshixc",
+    "commenter": "macniu"
+  },
+  "at_mobiles": []
+}
