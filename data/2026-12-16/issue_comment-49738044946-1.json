@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wilson0511",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T06:48:28.041777Z",
+  "title": "fix(workspace): roll back cancelled seed copies during initialize",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3897#issuecomment-7761925440",
+  "number": 3897,
+  "body": "Context for the `pr/no-linked-issue` label: the linked issue #4806 was withdrawn only because of the five-open-issues limit in CONTRIBUTING (I have five older issues open, each with its own PR). It wi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Wilson0511",
+    "commenter": "Wilson0511"
+  },
+  "at_mobiles": []
+}
