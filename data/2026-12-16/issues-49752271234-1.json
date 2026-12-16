@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "buguoshixc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T08:20:50.345798Z",
+  "title": "[Bug]: AgenticMemoryMiddleware drops frontmatter metadata and retains BOM when reading UTF-8 BOM memory files",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4825",
+  "number": 4825,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "buguoshixc"
+  },
+  "at_mobiles": []
+}
