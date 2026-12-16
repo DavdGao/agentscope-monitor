@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Koawa265Richard31",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T07:07:40.673133Z",
+  "title": "[Bug]: AgentScope v2.0.4 has no authentication mechanism — X-User-ID header accepted as identity without verification (CWE-306, CVSS 9.8)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3314#issuecomment-7762320435",
+  "number": 3314,
+  "body": "Status update: the fix is open in PR #4803 (opt-in shared-key gate wired into `create_app`, 14 tests). The branch has been rebased onto current main, and the review feedback (CORS preflight + token-ba…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ybyu-ieu",
+    "commenter": "Koawa265Richard31"
+  },
+  "at_mobiles": []
+}
