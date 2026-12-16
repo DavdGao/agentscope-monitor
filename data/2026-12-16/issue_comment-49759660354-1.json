@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "buguoshixc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-16T09:04:00.549754Z",
+  "title": "fix(memory): strip UTF-8 BOM when reading agentic memory files",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4828#issuecomment-7764946757",
+  "number": 4828,
+  "body": "Hi maintainers, could you please approve the pending workflows for this PR? The `PR State Labels` / `GitHub Monitor` startup failures appear to be the upstream fork `pull_request_target` issue (#4704)…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "buguoshixc",
+    "commenter": "buguoshixc"
+  },
+  "at_mobiles": []
+}
