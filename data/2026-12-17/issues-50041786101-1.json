@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T11:25:33.988443Z",
+  "title": "[Bug]: Closed stateless GatewayMCPClient stays stranded in WorkspaceBase and connect_if_missing=False returns disconnected clients",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4882",
+  "number": 4882,
+  "body": "## AgentScope Version\n\n`2.0.14dev` (`main` @ `539c5cde`)\n\n## Bug Description\n\n`WorkspaceBase` currently uses `client.is_stateful` to decide whether a cached `MCPClient` needs `connect()` and leaves `i…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
