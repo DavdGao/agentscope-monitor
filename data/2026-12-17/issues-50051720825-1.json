@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T12:22:08.329080Z",
+  "title": "[Bug]: WebRTC plays samples from the previous audio item at the start of a silent one",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4800",
+  "number": 4800,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues and discussions for duplicates.\n- [x] This is a bug report.\n\n### Background / Description\n\nQueue two independent 20 ms PCM16 items at 24 kHz, first a …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "LinneaQian"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "LinneaQian"
+  },
+  "at_mobiles": []
+}
