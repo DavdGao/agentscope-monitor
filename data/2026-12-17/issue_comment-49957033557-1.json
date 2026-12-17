@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yym36991",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T02:10:54.370140Z",
+  "title": "fix(model): send auth_token to anthropic-compatible gateways",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4776#issuecomment-7792516466",
+  "number": 4776,
+  "body": "> blocking: anthropic 2.x rejects `api_key` together with `auth_token`, so any model with a `base_url` fails at init. The tests patch the constructor.\n> \n> ```\n> # python 3.12, abfcb65, AnthropicChatM…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yym36991",
+    "commenter": "yym36991"
+  },
+  "at_mobiles": []
+}
