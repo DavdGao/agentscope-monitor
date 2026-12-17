@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kstanghere",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T06:22:34.642384Z",
+  "title": "[Bug]: FunctionTool does not apply defaults declared with pydantic Field when the model omits the argument",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4808#issuecomment-7797229038",
+  "number": 4808,
+  "body": "The triage run on this issue ended without a verdict (it was labeled `triage/failed`), so the issue is still unconfirmed and the `/assign` above didn't go through. @DavdGao @qbc2016 could one of you r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "kstanghere",
+    "commenter": "kstanghere"
+  },
+  "at_mobiles": []
+}
