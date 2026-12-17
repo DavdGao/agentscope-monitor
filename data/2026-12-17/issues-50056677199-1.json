@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T12:49:30.247552Z",
+  "title": "[Bug]: cancelling a concurrent tool worker before toolkit entry re-executes the same call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3604",
+  "number": 3604,
+  "body": "# [Bug]: cancelling a concurrent tool worker before toolkit entry re-executes the same call\n\n### Prerequisites\n\n- [x] I have searched existing issues and discussions and confirmed this is not a duplic…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "ccclucky"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "aravelo7"
+  },
+  "at_mobiles": []
+}
