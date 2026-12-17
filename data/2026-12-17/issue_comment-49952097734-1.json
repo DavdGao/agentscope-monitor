@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T01:36:55.639728Z",
+  "title": "fix(formatter): honor text continuations in Ollama hints",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4769#issuecomment-7791855653",
+  "number": 4769,
+  "body": "Friendly follow-up on this green PR. Ollama tool-call formatting currently ignores text continuations, which can split or lose the model text around a structured hint. The focused regression and all a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
