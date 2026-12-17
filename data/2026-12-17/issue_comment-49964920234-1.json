@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T03:07:36.262475Z",
+  "title": "feat(rag): support indexing xlsm workbooks",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4791#issuecomment-7793582283",
+  "number": 4791,
+  "body": "CI note for head `107d3c99` ([run 49460849115](https://github.com/agentscope-ai/agentscope/actions/runs/49460849115)): the Ubuntu job reports `1 failed, 5062 passed, 103 skipped, 5120 subtests passed`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
