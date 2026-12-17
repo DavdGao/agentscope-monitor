@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "amazon-yu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T15:22:07.991841Z",
+  "title": "[Bug]: Media patterns do not match parameterized media types",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4887",
+  "number": 4887,
+  "body": "- [x] I have searched for existing issues\n\nDescription: Exact media patterns do not match blocks of the same type carrying parameters. Normalization only lowercases, without stripping whitespace or pa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "amazon-yu"
+  },
+  "at_mobiles": []
+}
