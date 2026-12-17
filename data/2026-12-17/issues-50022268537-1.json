@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "gyz-web",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T09:36:47.318556Z",
+  "title": "[Bug]: PermissionMode docstring says DEFAULT asks for Read/Glob/Grep, but they are auto-allowed by the read-only fast path",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4874",
+  "number": 4874,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "gyz-web"
+  },
+  "at_mobiles": []
+}
