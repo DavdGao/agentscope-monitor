@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T07:44:46.188542Z",
+  "title": "[Bug]: GoalPipeline can verify the original report against a rejected new goal",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4760",
+  "number": 4760,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for a matching report.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nHi AgentScope team, thank you for mainta…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "junwen403"
+  },
+  "at_mobiles": []
+}
