@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "iluv7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T09:29:10.952282Z",
+  "title": "Support audio input in the OpenAI Responses API and make ASR optional in Pipeline Voice",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4871",
+  "number": 4871,
+  "body": "While working on #4832, I noticed that `OpenAIResponseFormatter` still logs a warning and skips audio blocks. OpenAI [added direct audio input for GPT-6.3 Astra on December 11, 2026](https://developer…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "iluv7"
+  },
+  "at_mobiles": []
+}
