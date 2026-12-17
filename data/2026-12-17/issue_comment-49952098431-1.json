@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T01:37:02.385069Z",
+  "title": "fix(tts): handle a leading UTF-8 BOM in MiniMax audio streams",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4770#issuecomment-7791856299",
+  "number": 4770,
+  "body": "Friendly follow-up on this green PR. A leading UTF-8 BOM in a MiniMax audio stream is treated as audio data and can prevent playback. The patch strips only the initial BOM and all applicable checks ar…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
