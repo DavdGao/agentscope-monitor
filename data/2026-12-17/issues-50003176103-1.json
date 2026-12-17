@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T07:43:05.599825Z",
+  "title": "[Bug]: RealtimeAgent loses the first playback time when audio starts during a tool call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4749",
+  "number": 4749,
+  "body": "### Prerequisites\n\n- [x] An AI-assisted search of [issues](https://github.com/agentscope-ai/agentscope/issues), PRs and [discussions](https://github.com/agentscope-ai/agentscope/discussions) found no …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "wangentong50-cmyk"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "GoldArowana"
+  },
+  "at_mobiles": []
+}
