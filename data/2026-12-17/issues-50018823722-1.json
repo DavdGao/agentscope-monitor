@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T09:17:26.652383Z",
+  "title": "[Feature]: add GPT-6.3 Astra to the model list",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4831",
+  "number": 4831,
+  "body": "GPT-6.3 Astra is available, but it is missing from the built-in model list. The existing Responses API adapter can accept the model name, so users currently have to configure it manually.\n\nCould we ad…",
+  "labels": [
+    "triage/not-a-bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "iluv7"
+  },
+  "at_mobiles": []
+}
