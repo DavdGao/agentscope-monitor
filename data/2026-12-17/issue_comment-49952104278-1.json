@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T01:36:59.039293Z",
+  "title": "fix(tts): stop waiting indefinitely for stalled CosyVoice audio",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4773#issuecomment-7791856941",
+  "number": 4773,
+  "body": "Friendly follow-up on this green PR. A stalled CosyVoice stream can wait indefinitely, holding an agent/TTS request open instead of returning a timeout. The focused regression and all applicable check…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
