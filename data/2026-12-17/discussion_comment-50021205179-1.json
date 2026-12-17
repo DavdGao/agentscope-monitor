@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "iluv7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T09:30:54.283710Z",
+  "title": "Support audio input in the OpenAI Responses API and make ASR optional in Pipeline Voice",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4871#discussioncomment-20481419",
+  "number": 4871,
+  "body": "Hi @qbc2016, could you ptal at this proposal when you get a chance? Thanks!",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "iluv7",
+    "discussion_author": "iluv7"
+  },
+  "at_mobiles": []
+}
