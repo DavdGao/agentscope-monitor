@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T12:50:03.617436Z",
+  "title": "[Bug]: Filtered MCP tool lists poison last_tool_catalog and _mcp_catalogs on pause, legacy fallback, and write failure",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4779",
+  "number": 4779,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
