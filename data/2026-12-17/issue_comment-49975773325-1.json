@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T04:27:20.157492Z",
+  "title": "fix(realtime): keep first playback time across tool calls between responses",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4750#issuecomment-7795083230",
+  "number": 4750,
+  "body": "The pre-commit failure was from my test additions: `realtime_agent_test.py` crossed pylint's 5000-line module limit (5085 lines), `RealtimeAgentTest` crossed the 20-public-method limit, and the loop-b…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
