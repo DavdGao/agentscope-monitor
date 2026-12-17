@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T11:50:06.372215Z",
+  "title": "[Bug]: test_first_open_can_pause_while_lookup_is_locked times out intermittently on CI",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4795",
+  "number": 4795,
+  "body": "### Background / Description\n\n`tests/workspace_sandbox_tool_toggle_test.py::SandboxToolToggleTest::test_first_open_can_pause_while_lookup_is_locked` (added in #4707) fails intermittently on CI with `T…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "Wilson0511"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Wilson0511"
+  },
+  "at_mobiles": []
+}
