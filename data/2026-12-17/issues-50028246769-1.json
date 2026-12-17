@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "junwen403",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T10:09:47.248978Z",
+  "title": "[Bug]: Context compression retry summarizes an empty context and drops the user's request",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4877",
+  "number": 4877,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for a matching report.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nHi AgentScope team, thank you for mainta…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "junwen403"
+  },
+  "at_mobiles": []
+}
