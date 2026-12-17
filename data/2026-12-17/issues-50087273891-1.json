@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "amazon-yu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T15:21:59.336002Z",
+  "title": "[Bug]: DashScope audio format includes media type parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4886",
+  "number": 4886,
+  "body": "- [x] I have searched for existing issues\n\nDescription: The DashScope formatter puts media type parameters into the audio format field. The format is taken as everything after the slash in the media t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "amazon-yu"
+  },
+  "at_mobiles": []
+}
