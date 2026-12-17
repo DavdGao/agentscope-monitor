@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "egg119",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T12:02:32.430501Z",
+  "title": "[Bug]: Closed stateless GatewayMCPClient stays stranded in WorkspaceBase and connect_if_missing=False returns disconnected clients",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4882#issuecomment-7805275495",
+  "number": 4882,
+  "body": "D:/WorkBuddy/versions/5.13.1/resources/vendor/PortableGit/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyuCR7",
+    "commenter": "egg119"
+  },
+  "at_mobiles": []
+}
