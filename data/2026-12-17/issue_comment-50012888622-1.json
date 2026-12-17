@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "junwen403",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T08:43:21.012902Z",
+  "title": "fix(pipeline): preserve the pending goal when rejecting new messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4761#issuecomment-7800345046",
+  "number": 4761,
+  "body": "Thank you so much for the review and merge, @qbc2016! I really appreciate you taking the time to approve the CI and look at this. It was a pleasure contributing to AgentScope, and I hope to help out m…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "junwen403",
+    "commenter": "junwen403"
+  },
+  "at_mobiles": []
+}
