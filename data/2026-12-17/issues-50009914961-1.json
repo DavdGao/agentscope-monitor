@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T08:25:51.811835Z",
+  "title": "feat(realtime): support JPEG input alongside audio in realtime sessions",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4862",
+  "number": 4862,
+  "body": "## Problem\n\nDashScope Omni model cards advertise `image/jpeg`, but the realtime transport currently exposes only audio and control frames. A caller with a screenshot or camera frame cannot include it …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
