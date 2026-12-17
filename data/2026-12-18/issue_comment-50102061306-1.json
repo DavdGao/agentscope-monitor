@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yzf66665",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T16:32:08.675345Z",
+  "title": "[Bug]: closing a reply stream skips the cleanup of inner on_reply middleware",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4602#issuecomment-7812866283",
+  "number": 4602,
+  "body": "I'd like to take this on — I have reproduced the early-close cleanup skip locally and am opening a PR with an AsyncExitStack-based fix and regression tests.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaoyuCR7",
+    "commenter": "yzf66665"
+  },
+  "at_mobiles": []
+}
