@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Koawa265Richard31",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T01:15:18.897970Z",
+  "title": "feat(app): add opt-in API-key authentication middleware",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4803#issuecomment-7791425098",
+  "number": 4803,
+  "body": "Thanks for catching these. The follow-up addresses all three points:\n\n1. Signed knowledge-base downloads now work without an API key in the browser. The download route still validates the signature, a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Koawa265Richard31",
+    "commenter": "Koawa265Richard31"
+  },
+  "at_mobiles": []
+}
