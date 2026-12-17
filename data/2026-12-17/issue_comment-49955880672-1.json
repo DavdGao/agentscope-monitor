@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangyajundoc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T02:02:59.971490Z",
+  "title": "fix(formatter): keep Anthropic tool results in one user message",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4676#issuecomment-7792357633",
+  "number": 4676,
+  "body": "Good question — I double-checked `Agent._reply_impl`, `AgentState.append_context()`, HITL resumptions (`UserConfirmResultEvent` / `ExternalExecutionResultEvent`), and `_split_context_for_compression`,…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangyajundoc",
+    "commenter": "wangyajundoc"
+  },
+  "at_mobiles": []
+}
