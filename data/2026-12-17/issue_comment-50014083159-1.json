@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T08:50:36.312371Z",
+  "title": "[Bug]: Agent lists MCP tools three times before a single model call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4859#issuecomment-7800510625",
+  "number": 4859,
+  "body": "I reproduced the three-request count on current main and opened #4867. The patch keeps discovery cached only for one reasoning-acting round, reuses the catalog for batched calls, and refreshes when re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "qbc2016",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
