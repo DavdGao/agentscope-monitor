@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T02:52:32.244781Z",
+  "title": "Preserve request IDs and usage in OpenAI batch ASR responses",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4853",
+  "number": 4853,
+  "body": "## Background\n\n#4730 made the provider request ID and usage available to callers of DashScope batch ASR. [OpenAIASRModel.transcribe()](https://github.com/agentscope-ai/agentscope/blob/7be6252fa67aec71…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
