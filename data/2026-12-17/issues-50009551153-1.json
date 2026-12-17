@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T08:23:34.292230Z",
+  "title": "[Bug]: PPTParser indexes text from covered cells in merged PowerPoint tables",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4753",
+  "number": 4753,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for PowerPoint table parsing and merged cells.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\n`PPTPar…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "buguoshixc"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
