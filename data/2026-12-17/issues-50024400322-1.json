@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-17T09:48:39.180880Z",
+  "title": "[Bug]: OpenAIEmbeddingModel retries a single batch even with max_retries=0",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4765",
+  "number": 4765,
+  "body": "### Prerequisites\n\n- [x] Searched issues, pull requests and discussions for this behavior.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nAn application that handles rate limits itse…",
+  "labels": [
+    "triage/failed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
