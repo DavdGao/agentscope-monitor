@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T09:43:08.732354Z",
+  "title": "[Bug]: Glob misses files under a directory symlink in a relative pattern",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4908#issuecomment-7836599223",
+  "number": 4908,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "LostSnowfluff",
+    "commenter": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
