@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T03:22:39.624540Z",
+  "title": "feat(rag): let ExcelParser fill merged cells",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4880#issuecomment-7829048927",
+  "number": 4880,
+  "body": "Rebased onto the latest `main` to resolve the conflict with #4791/#4792. `main` now reuses the pandas read-only openpyxl workbook when `include_image` and `visible_sheets_only` are both set; `ReadOnly…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
