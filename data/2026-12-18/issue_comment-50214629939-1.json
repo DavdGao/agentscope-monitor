@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T03:07:11.462957Z",
+  "title": "[Bug]: DashScope multimodal embeddings cache incomplete batches and accept invalid indices",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4891#issuecomment-7828761787",
+  "number": 4891,
+  "body": "Opened #4897 for this report. It validates the multimodal response count and explicit `index` coverage before returning or caching vectors, keeps positional order when `index` is absent, preserves val…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "iwixxx",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
