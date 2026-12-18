@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T03:07:07.084672Z",
+  "title": "fix(embedding): validate DashScope multimodal embedding indices",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4897#issuecomment-7828759136",
+  "number": 4897,
+  "body": "@qbc2016 @Kiko0301 Could you review this fix for #4891? It touches the DashScope multimodal embedding response path that #4724 does not cover.\n\nSpecific points to check:\n- Explicit `index` coverage: e…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
