@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T05:29:02.514848Z",
+  "title": "权限面开关 fail-open：ResetTools 元工具的 check_permissions 无条件 ALLOW（默认配置下权限门钥匙不经权限门）",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4898#issuecomment-7831280715",
+  "number": 4898,
+  "body": "@buguoshixc Thank you — and thank you for the thorough review on #4902. The per-group rule split (point 2) and the mode-matrix (point 3) made the patch materially better; all six points are addressed …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DSHCorrectover",
+    "commenter": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
