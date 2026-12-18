@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T03:07:29.139265Z",
+  "title": "权限面开关 fail-open：ResetTools 元工具的 check_permissions 无条件 ALLOW（默认配置下权限门钥匙不经权限门）",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4898",
+  "number": 4898,
+  "body": "## 摘要\n\n阅读 `src/agentscope/tool/_builtin/_meta.py`（as of 当前 main）时发现：`ResetTools` 元工具的 `check_permissions` 无条件返回 ALLOW，而权限引擎对工具自身裁决的处理是\"ALLOW/DENY → 原样返回\"。在默认权限模式、未显式配置针对 `reset_tools` 的 deny/ask 规则的部署…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
