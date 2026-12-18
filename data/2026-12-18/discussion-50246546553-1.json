@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "krsnak",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T07:15:18.591936Z",
+  "title": "Proposal: opt-in native AnySearch retrieval tools for AgentScope",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4906",
+  "number": 4906,
+  "body": "## Motivation\n\nAgentScope's SDK currently offers file/shell/task tools and user-provided function/MCP tools, but no first-party opt-in web retrieval integration. I would like to contribute a small, na…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "krsnak"
+  },
+  "at_mobiles": []
+}
