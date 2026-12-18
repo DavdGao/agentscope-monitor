@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T04:53:13.221350Z",
+  "title": "ResetTools: gate non-basic group activation behind the permission engine (fix #4898)",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4902#issuecomment-7830601596",
+  "number": 4902,
+  "body": "This comes from a fork, so the CI workflows (Python Unittest / Pre-commit / PR Title Check) are parked at `action_required` until a maintainer approves the run. If a reviewer gets a moment, approving …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "DSHCorrectover",
+    "commenter": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
