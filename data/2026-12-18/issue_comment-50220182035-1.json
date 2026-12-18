@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-18T03:50:51.475954Z",
+  "title": "权限面开关 fail-open：ResetTools 元工具的 check_permissions 无条件 ALLOW（默认配置下权限门钥匙不经权限门）",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4898#issuecomment-7829532495",
+  "number": 4898,
+  "body": "行业对照补一条（增强上面的建议）：cloudwego/eino（字节跳动，Apache-2.0）的动态工具机制 `adk/middlewares/dynamictool/toolsearch` 采用了相反的设计——DynamicTools 由**开发者在 Config 里预配置**，toolsearch 中间件只按搜索结果过滤工具列表可见性（\"manages tool visibility by …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DSHCorrectover",
+    "commenter": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
