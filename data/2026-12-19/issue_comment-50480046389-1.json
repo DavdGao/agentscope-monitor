@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ydflow",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T11:09:31.345833Z",
+  "title": "feat(tool): improve the overall capability and reliability of tools",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1803#issuecomment-7865912311",
+  "number": 1803,
+  "body": "I'd like to claim the MCP tool registration bug reported in #3756. On `69afb934`, a single tool with `properties: []` prevents the toolkit from listing even healthy tools. I plan to skip only the inva…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "ydflow"
+  },
+  "at_mobiles": []
+}
