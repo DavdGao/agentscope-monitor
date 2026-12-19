@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "pgqihere",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T14:36:00.746382Z",
+  "title": "fix(agent): finish a denied or failed tool call before its result end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4930#issuecomment-7868903188",
+  "number": 4930,
+  "body": "Closing this as a duplicate of #4914, which was opened first for #4913 and makes the same change. Sorry for the noise.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "pgqihere",
+    "commenter": "pgqihere"
+  },
+  "at_mobiles": []
+}
