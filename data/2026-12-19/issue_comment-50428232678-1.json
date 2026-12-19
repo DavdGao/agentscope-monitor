@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T01:55:01.146641Z",
+  "title": "fix(agent): commit denied tool state before result end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4914#issuecomment-7858800912",
+  "number": 4914,
+  "body": "@DavdGao @qbc2016 @Kiko0301 Could you review this fix for #4913?\n\nSpecific points to check:\n- Closing the resumed stream on `ToolResultEndEvent` after a denied confirmation now leaves the tool call `f…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
