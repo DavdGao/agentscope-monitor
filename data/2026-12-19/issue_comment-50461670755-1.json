@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "abdjiejd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T07:48:10.054154Z",
+  "title": "[Bug]: Grep splits a single filename containing a newline across result pages",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4921#issuecomment-7863373009",
+  "number": 4921,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "abdjiejd",
+    "commenter": "abdjiejd"
+  },
+  "at_mobiles": []
+}
