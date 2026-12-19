@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "super164",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T07:38:08.450880Z",
+  "title": "[Bug]: WordParser includes DOCX columns deleted with tracked cell revisions (w:cellDel)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4920",
+  "number": 4920,
+  "body": "### Description\n\nWhen a DOCX column is deleted with change tracking, Word can mark each affected cell with [w:tcPr/w:cellDel](https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.wordpr…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "super164"
+  },
+  "at_mobiles": []
+}
