@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "abdjiejd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T07:46:02.234668Z",
+  "title": "[Bug]: Grep splits a single filename containing a newline across result pages",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4921",
+  "number": 4921,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "abdjiejd"
+  },
+  "at_mobiles": []
+}
