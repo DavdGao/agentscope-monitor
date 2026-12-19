@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RAMZI0TO99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T18:03:44.152788Z",
+  "title": "fix(rag): skip tracked-deleted cells in Word tables",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4923#issuecomment-7872022725",
+  "number": 4923,
+  "body": "Independent exact-head verification on a1cfcc2e passed 75 tests and 83 subtests. Tracked-deleted Word table cells were skipped consistently in text, JSON, Markdown, and nested-picture extraction. I fo…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "RAMZI0TO99"
+  },
+  "at_mobiles": []
+}
