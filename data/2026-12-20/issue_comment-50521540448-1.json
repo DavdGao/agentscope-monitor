@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RAMZI0TO99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T18:08:49.010536Z",
+  "title": "fix(embedding): refresh cached OpenAI batches with mismatched vector counts",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4785#issuecomment-7872119492",
+  "number": 4785,
+  "body": "Independent exact-head verification on f212531f passed 19 tests and 19 subtests for the OpenAI embedding cache. The replay covered zero, one, and three cached vectors for a two-item batch, mismatch re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "TeRiRi-H",
+    "commenter": "RAMZI0TO99"
+  },
+  "at_mobiles": []
+}
