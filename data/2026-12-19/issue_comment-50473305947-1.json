@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T09:56:03.963762Z",
+  "title": "fix(rag): preserve positional tabs in Word paragraphs and table cells",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4768#issuecomment-7864984509",
+  "number": 4768,
+  "body": "@xiaoyesoso Thanks for [checking both patch orders](https://github.com/agentscope-ai/agentscope/pull/4768#issuecomment-7691777792). The tracked-deletion fix landed separately in #4578, so I rechecked …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
