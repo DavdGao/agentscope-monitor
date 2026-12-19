@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qordjr2037-ctrl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T17:33:30.600284Z",
+  "title": "[Bug]: RAG citations omit Excel worksheet names",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4931#issuecomment-7871559676",
+  "number": 4931,
+  "body": "In `ExcelParser(separate_sheet=True, include_sheet_names=False)`, each chunk already retains `sheet` in metadata, so the cleanest fix is a fallback in the citation formatter when `page` and `slide` ar…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaozhoubai",
+    "commenter": "qordjr2037-ctrl"
+  },
+  "at_mobiles": []
+}
