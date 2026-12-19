@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Yzzz88",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T10:56:35.103242Z",
+  "title": "[Feature]: Advertise TIFF and AVIF for knowledge base image uploads",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4926",
+  "number": 4926,
+  "body": "ImageParser.parse recognizes TIFF and AVIF bytes, but ImageParser.supported_extensions() and supported_media_types omit them. For example, a small TIFF produces image/tiff when parsed directly, while …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Yzzz88"
+  },
+  "at_mobiles": []
+}
