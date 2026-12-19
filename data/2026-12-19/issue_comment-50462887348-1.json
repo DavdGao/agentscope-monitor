@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nickhuuu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T08:01:54.670585Z",
+  "title": "fix(embedding): skip directories when clearing file caches",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4636#issuecomment-7863542028",
+  "number": 4636,
+  "body": "方便时能否帮忙复审 embedding 缓存清理的修复？如需补充验证或调整实现，我会及时跟进，谢谢！",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "nickhuuu",
+    "commenter": "nickhuuu"
+  },
+  "at_mobiles": []
+}
