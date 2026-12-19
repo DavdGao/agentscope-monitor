@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T09:29:51.464399Z",
+  "title": "[Bug]: ReMe write-back loses the current user request when Agent.reply compresses context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4925",
+  "number": 4925,
+  "body": "### Prerequisites\n\n- [x] I searched issues, PRs and discussions for this behavior. #3133 involves resuming a paused reply. This case completes in one uninterrupted reply.\n- [x] This is a reproducible …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
