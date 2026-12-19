@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Yzzz88",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T06:16:23.391220Z",
+  "title": "[Bug]: Markdown table cells conflate literal HTML breaks and newlines",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4918",
+  "number": 4918,
+  "body": "In AgentScope 2.0.14dev, parse a workbook containing two cells, one with the literal string `A<br>B` and the other with A and B separated by a newline. ExcelParser in Markdown mode emits `A<br>B` for …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Yzzz88"
+  },
+  "at_mobiles": []
+}
