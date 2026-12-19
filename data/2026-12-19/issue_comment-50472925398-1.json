@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T09:51:42.727762Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7864930926",
+  "number": 4714,
+  "body": "@qbc2016 The silent-close subtask I took here was merged in #4773 (`d36710798c17`). The offline SDK test after a partial PCM chunk timed out after 30.02 seconds, and the boundary tests cover a final c…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
