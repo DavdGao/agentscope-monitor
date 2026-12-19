@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T09:49:00.055520Z",
+  "title": "fix(rag): isolate cached query inputs across shared agents",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4873#issuecomment-7864896785",
+  "number": 4873,
+  "body": "@qbc2016 Could you review the per-agent query cache in `f64fa9ea`? With two concurrent agents sharing the middleware, both searches used the second user’s query. The regression now observes A then B, …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
