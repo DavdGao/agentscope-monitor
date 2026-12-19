@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Wrestle7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T08:49:42.325024Z",
+  "title": "feat(evaluation): add event-based trajectory evaluation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3122#issuecomment-7864146796",
+  "number": 3122,
+  "body": "I rechecked cancellation on the test merge of 169786aa with 69afb934. Cancelling the observer after the first ReplyStartEvent left the reply outcome unknown. Interrupting the Agent recorded `interrupt…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Wrestle7",
+    "commenter": "Wrestle7"
+  },
+  "at_mobiles": []
+}
