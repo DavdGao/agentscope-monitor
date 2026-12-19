@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RAMZI0TO99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T18:08:31.896799Z",
+  "title": "feat(examples): add battle.training streamable HTTP MCP example",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4744#issuecomment-7872119004",
+  "number": 4744,
+  "body": "I verified the local stdio MCP example twice, including discovery, execution, and teardown. The existing streamable-HTTP work in this PR appears to cover a separate transport path. The remaining scope…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "qqthink",
+    "commenter": "RAMZI0TO99"
+  },
+  "at_mobiles": []
+}
