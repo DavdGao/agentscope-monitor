@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xy-gao",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T04:20:15.144740Z",
+  "title": "[Open Source] Evowl 🦉 — A little owl that tests your AI agent in the wild",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4915",
+  "number": 4915,
+  "body": "<img width=\"3840\" height=\"2160\" alt=\"A-Test-your-AI-agent\" src=\"https://github.com/user-attachments/assets/29d03480-d948-42ba-9a41-c08ab0f61af1\" />\n\n# Evowl 🦉 — Test your AI agent in the wild.\n\nHi eve…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "xy-gao"
+  },
+  "at_mobiles": []
+}
