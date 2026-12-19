@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RAMZI0TO99",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-19T18:03:38.413294Z",
+  "title": "fix(tool): skip malformed MCP tool schemas during registration",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4929#issuecomment-7872023173",
+  "number": 4929,
+  "body": "Independent exact-head verification on 4ce330e3 passed 55 toolkit tests and 16 subtests. Malformed MCP tool schemas were isolated while valid sibling and local tools remained registered. I found no se…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ydflow",
+    "commenter": "RAMZI0TO99"
+  },
+  "at_mobiles": []
+}
