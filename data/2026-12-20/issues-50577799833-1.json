@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T03:52:24.712030Z",
+  "title": "[Bug]: Workspace tar skill extraction allows hardlink and multi-hop symlink path traversal",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4937",
+  "number": 4937,
+  "body": "## AgentScope Version\n\n`2.0.14dev` (`main` @ `69afb934`)\n\n## Bug Description\n\n`WorkspaceBase._EXTRACT_ARCHIVE_SHIM` and `WorkspaceBase._EXTRACT_TAR_SHIM` (`src/agentscope/workspace/_base.py`) have mul…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
