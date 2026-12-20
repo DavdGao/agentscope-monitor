@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "NikitaPichuev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T15:06:10.566147Z",
+  "title": "A truncated tool result can contain every correct value and still lose the row that proves it",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4945",
+  "number": 4945,
+  "body": "The distinction between tool success and answer quality in #3127 reminded me of a test case for AgentScope traces. What if the tool fetched the right page, and the answer is correct, but the portion r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "NikitaPichuev"
+  },
+  "at_mobiles": []
+}
