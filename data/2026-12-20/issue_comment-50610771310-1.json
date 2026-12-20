@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T10:01:33.991393Z",
+  "title": "fix(formatter): honor text continuations in Ollama hints",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4769#issuecomment-7884645710",
+  "number": 4769,
+  "body": "@qbc2016 AgentScope 的 RAG、formatter 和 tracing 修复都仍开放，当前快照中没有新的人工处理。请复核这些当前提交，若实现和检查仍满足维护者要求，能否正式批准或说明具体阻塞？\n\n当前提交和检查概览：\n\n- #4769 a27ff4b6fdd9 · fix(formatter): honor text continuations in Ollama hints\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
