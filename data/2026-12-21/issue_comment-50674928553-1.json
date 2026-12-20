@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T20:18:49.447141Z",
+  "title": "fix(agent): commit tool state before result end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4914#issuecomment-7893826494",
+  "number": 4914,
+  "body": "Updated the PR to `1dff55c` with the same terminal-event ordering fix for live `ExternalExecutionResultEvent` handling: it previously yielded `ToolResultEndEvent` before saving the result and marking …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
