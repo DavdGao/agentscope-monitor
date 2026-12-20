@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T13:42:33.841139Z",
+  "title": "fix(agent): commit model reply before call end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4943#issuecomment-7887755457",
+  "number": 4943,
+  "body": "@DavdGao @qbc2016 @Kiko0301 Could you review this fix for #4942?\n\nSpecific points to check:\n- Closing `Agent.reply_stream()` when `ModelCallEndEvent` arrives now leaves the completed assistant reply i…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
