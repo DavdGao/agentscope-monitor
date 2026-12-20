@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "yanyukang2003-ux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-20T07:33:01.427936Z",
+  "title": "[Bug]: Context compression can drop the user's request before it is answered",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4940",
+  "number": 4940,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this is not a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\nWhen the context is…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "yanyukang2003-ux"
+  },
+  "at_mobiles": []
+}
