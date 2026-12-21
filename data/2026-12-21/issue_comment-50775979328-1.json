@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rome-xi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T10:02:43.203467Z",
+  "title": "[Bug]: OpenAI Responses reasoning metadata is dropped when a reply is rebuilt from streaming events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4964#issuecomment-7908464990",
+  "number": 4964,
+  "body": "I can reproduce this on 5e1ba11; working on a fix with a test",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CultraWhy",
+    "commenter": "rome-xi"
+  },
+  "at_mobiles": []
+}
