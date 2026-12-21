@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T11:24:47.149941Z",
+  "title": "[Bug]: Agent.reply() slows down when a tool returns many resource links",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4970",
+  "number": 4970,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
