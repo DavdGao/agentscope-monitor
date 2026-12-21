@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "junwen403",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T03:10:19.181824Z",
+  "title": "fix(agent): keep the user's request when the compression retry overflows",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4878#issuecomment-7900290136",
+  "number": 4878,
+  "body": "Hi @qbc2016, I hope you're doing well, and I'm sorry to bother you! Whenever you have a moment, would you mind taking a look at this PR? It fixes #4877, where the retry after an overflowing summary ca…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "junwen403",
+    "commenter": "junwen403"
+  },
+  "at_mobiles": []
+}
