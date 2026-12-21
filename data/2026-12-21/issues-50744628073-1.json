@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:39:19.509746Z",
+  "title": "[Bug]: DashScopeRealtimeModel mishandles failed, stale, and null-usage response.done frames",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4951",
+  "number": 4951,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
