@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "happym51888",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:22:50.400175Z",
+  "title": "Let PPTParser skip hidden shapes and groups on visible slides",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4950",
+  "number": 4950,
+  "body": "### Use case\n\nA sales deck shows a price of 99. The author has hidden the retired price of 129 and a group containing a draft quote of 179 in PowerPoint's Selection Pane. On a visible slide, PPTParser…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "happym51888"
+  },
+  "at_mobiles": []
+}
