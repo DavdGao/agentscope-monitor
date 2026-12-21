@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "rioyu123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T13:19:10.537224Z",
+  "title": "[Bug]: Closing a model stream before the first read leaves the HTTP response open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4976",
+  "number": 4976,
+  "body": "### Prerequisites\n- [x] I have searched existing issues and discussions to ensure this is not a duplicate.\n- [x] This is a bug report, not a usage question.\n\n### Background / Description\nWith `DeepSee…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "rioyu123"
+  },
+  "at_mobiles": []
+}
