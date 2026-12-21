@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kabishou11",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T03:26:35.378168Z",
+  "title": "fix(app): keep the wakeup dispatcher alive when one trigger fails",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3100#issuecomment-7900562467",
+  "number": 3100,
+  "body": "Still relevant and ready for review — the branch is current and CI is green (only approval gates are pending). The change keeps `WakeupDispatcher`'s loop alive when a single trigger entry fails and st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kabishou11",
+    "commenter": "kabishou11"
+  },
+  "at_mobiles": []
+}
