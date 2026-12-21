@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "CultraWhy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T09:53:28.312835Z",
+  "title": "[Bug]: count_tokens() ignores encrypted reasoning metadata that the Responses formatter sends upstream",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4965",
+  "number": 4965,
+  "body": "### Description\n\nI hit this with an OpenAI Responses assistant that has encrypted reasoning enabled. After a single turn the formatted request was about 6 KB, because the reasoning item replays the fu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "CultraWhy"
+  },
+  "at_mobiles": []
+}
