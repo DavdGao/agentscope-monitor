@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:48:27.413808Z",
+  "title": "[Bug]: MiniMax streaming TTS fails to parse the first SSE event with a UTF-8 BOM",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4766",
+  "number": 4766,
+  "body": "### Prerequisites\n\n- [x] Searched issues, pull requests and discussions for this behavior.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nMiniMaxTTSModel.synthesize() treats the firs…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "gouyu-hou"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
