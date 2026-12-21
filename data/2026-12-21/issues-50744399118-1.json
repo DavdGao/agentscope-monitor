@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:37:39.717479Z",
+  "title": "[Bug]: _compress_context_impl calls the summarizer LLM and overwrites summary when msgs_to_compress is empty",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4451",
+  "number": 4451,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
