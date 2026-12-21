@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "shiftw041",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T02:39:12.416675Z",
+  "title": "[Bug]: FileEmbeddingCache can evict the entry it just stored when file mtimes tie",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4947",
+  "number": 4947,
+  "body": "## Prerequisites\n\n- [x] I searched existing issues and public discussions for duplicate reports, including the related eviction work in #4186.\n- [x] This is a bug report.\n\n## Background / Description\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "shiftw041"
+  },
+  "at_mobiles": []
+}
