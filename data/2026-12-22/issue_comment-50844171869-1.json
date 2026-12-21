@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "mbor-vendor",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T16:18:06.140628Z",
+  "title": "feat(rag): add Valkey vector store for RAG pipeline",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2021#issuecomment-7918729248",
+  "number": 2021,
+  "body": "Hi AgentScope team, a friendly follow-up on the Valkey vector store for the RAG pipeline. I see it's marked as awaiting review. I'm Maryna and I manage the team looking after this PR, and Matthias, wh…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "MatthiasHowellYopp",
+    "commenter": "mbor-vendor"
+  },
+  "at_mobiles": []
+}
