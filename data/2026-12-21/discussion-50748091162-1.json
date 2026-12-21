@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "happym51888",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T07:04:36.244109Z",
+  "title": "Show PDF page labels alongside physical page numbers in RAG citations",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4954",
+  "number": 4954,
+  "body": "A manual can use Roman numerals in its preface, restart page numbering in the body and prefix appendix labels. A reader looking up a policy on page 1 can land on the cover even though the passage is o…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "happym51888"
+  },
+  "at_mobiles": []
+}
