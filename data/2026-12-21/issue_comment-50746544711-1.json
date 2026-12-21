@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:53:23.650520Z",
+  "title": "fix(tracing): export tool results under tool role in gen_ai.input.messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4748#issuecomment-7904229687",
+  "number": 4748,
+  "body": "Thanks for the contribution! This issue has already been addressed by #4716, which also covers empty messages and multi-round tool call tracing. Closing this PR as a duplicate.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "tanbopiao",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
