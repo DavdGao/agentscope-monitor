@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "shiftw041",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T04:02:33.300156Z",
+  "title": "[Bug]: ReplyBudgetControlMiddleware raises KeyError when the ReplyStartEvent is swallowed",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3012#issuecomment-7901137160",
+  "number": 3012,
+  "body": "This looks resolved by [#3534](https://github.com/agentscope-ai/agentscope/pull/3534). The issue's `MockModel` example now passes on [cc00f65](https://github.com/agentscope-ai/agentscope/commit/cc00f6…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "RerankerGuo",
+    "commenter": "shiftw041"
+  },
+  "at_mobiles": []
+}
