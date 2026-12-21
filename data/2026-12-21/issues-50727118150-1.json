@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "happym51888",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T04:18:59.030550Z",
+  "title": "[Bug]: LocalWorkspace.add_skill silently skips reinstalling a skill after its installed directory is moved away",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4948",
+  "number": 4948,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "happym51888"
+  },
+  "at_mobiles": []
+}
