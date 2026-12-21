@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "arthsa",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T13:34:01.896869Z",
+  "title": "[Bug]: Inbox hints attach to the previous reply on an empty-input wake-up",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4845#issuecomment-7913739327",
+  "number": 4845,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "he-yufeng",
+    "commenter": "arthsa"
+  },
+  "at_mobiles": []
+}
