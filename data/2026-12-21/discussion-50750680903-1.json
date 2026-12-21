@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "happym51888",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T07:23:11.193153Z",
+  "title": "Let ExcelParser retain displayed percentages in knowledge-base imports",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4955",
+  "number": 4955,
+  "body": "A monthly service report can store both a renewal rate and a unit cost as 0.375. In Excel, one is displayed as 37.5% and the other as 0.375. I reproduced an import where both cells become 0.375 in the…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "happym51888"
+  },
+  "at_mobiles": []
+}
