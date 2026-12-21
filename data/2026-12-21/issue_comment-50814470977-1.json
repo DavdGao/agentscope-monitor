@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "arthsa",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T13:46:46.749179Z",
+  "title": "[Bug]: Grep can't find the bundled rg when the venv isn't activated",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4741#issuecomment-7914090952",
+  "number": 4741,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "YuranStephan",
+    "commenter": "arthsa"
+  },
+  "at_mobiles": []
+}
