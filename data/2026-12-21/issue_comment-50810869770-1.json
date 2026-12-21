@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rioyu123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T13:26:42.997743Z",
+  "title": "[Bug]: Closing a model stream before the first read leaves the HTTP response open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4976#issuecomment-7913541520",
+  "number": 4976,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "rioyu123",
+    "commenter": "rioyu123"
+  },
+  "at_mobiles": []
+}
