@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "saurbhasinghk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T05:49:41.223946Z",
+  "title": "fix: handle empty env vars in config loading (XDG_*, MODELSCOPE_*)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2447#issuecomment-7902980987",
+  "number": 2447,
+  "body": "Hi, I'd like to claim this issue. Plan: treat empty-string env vars (XDG_*, MODELSCOPE_*) the same as unset in config loading, so Docker setups with empty values don't produce relative paths, plus uni…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "arena-ai-coding-agent[bot]",
+    "commenter": "saurbhasinghk"
+  },
+  "at_mobiles": []
+}
