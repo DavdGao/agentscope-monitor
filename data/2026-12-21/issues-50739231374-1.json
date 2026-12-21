@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T05:58:35.109322Z",
+  "title": "[Bug]: Replayed ExternalExecutionResultEvent leaves tool call in submitted state",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4581",
+  "number": 4581,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues, discussions, and pull requests for `ExternalExecutionResultEvent`, replay state transitions, and pending tool cards.\n- [x] This is a repro…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "laoyyu"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "laoyyu"
+  },
+  "at_mobiles": []
+}
