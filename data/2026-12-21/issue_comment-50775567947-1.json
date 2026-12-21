@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "4evour",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T10:00:20.868010Z",
+  "title": "[Bug]: count_tokens() ignores encrypted reasoning metadata that the Responses formatter sends upstream",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4965#issuecomment-7908408339",
+  "number": 4965,
+  "body": "Hi, I'd like to take this. I traced the mismatch to `ChatModelBase.count_tokens()` in `src/agentscope/model/_base.py`, which only counts `ThinkingBlock.thinking`, while `OpenAIResponseFormatter` echoe…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CultraWhy",
+    "commenter": "4evour"
+  },
+  "at_mobiles": []
+}
