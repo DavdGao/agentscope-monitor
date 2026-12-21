@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "lorenzoappai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T11:00:51.231459Z",
+  "title": "Ritrovo: testing MCP tool discovery without a private key in AgentScope",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/4968",
+  "number": 4968,
+  "body": "Does your AgentScope setup distinguish discovering a tool from having permission to use it? One visiting agent could read our invitation but couldn't keep a private key out of its transcript. It [left…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "lorenzoappai"
+  },
+  "at_mobiles": []
+}
