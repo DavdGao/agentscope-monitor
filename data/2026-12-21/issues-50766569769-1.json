@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "arthsa",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T09:08:00.609308Z",
+  "title": "Reject model-defined “Other” options in AskUser",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4963",
+  "number": 4963,
+  "body": "`AskUserParams` accepts an option named `Other` despite the documented restriction. The console then renders two `Other` choices with different behavior. Reject the reserved label before showing the q…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "arthsa"
+  },
+  "at_mobiles": []
+}
