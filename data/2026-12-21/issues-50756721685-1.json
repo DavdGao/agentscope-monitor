@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T08:05:18.459737Z",
+  "title": "[Bug]: ConsoleRenderer joins independent text blocks when both start before either ends",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4767",
+  "number": 4767,
+  "body": "### Prerequisites\n\n- [x] Searched issues, pull requests and discussions for this behavior.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nThe terminal and the stored assistant reply …",
+  "labels": [
+    "triage/failed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
