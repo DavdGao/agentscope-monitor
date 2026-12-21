@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T11:49:11.466953Z",
+  "title": "[Bug]: Agent accepts a UserConfirmResultEvent from a different reply when tool call IDs match",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4971",
+  "number": 4971,
+  "body": "### Background / Description\n\n`Agent` ignores `UserConfirmResultEvent.reply_id` when resuming a parked reply. `_check_incoming_event` only checks that each confirmed tool-call ID is present in the cur…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "laoyyu"
+  },
+  "at_mobiles": []
+}
