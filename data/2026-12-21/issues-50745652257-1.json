@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T06:47:04.843392Z",
+  "title": "[Bug]: TracingMiddleware attributes tool results to the assistant",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4715",
+  "number": 4715,
+  "body": "### Background / Description\n\nIn the native `TracingMiddleware`, a single AgentScope assistant message can\ncontain assistant text, tool calls, and tool results. When serialized to\n`gen_ai.input.messag…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "sipercai"
+  },
+  "at_mobiles": []
+}
