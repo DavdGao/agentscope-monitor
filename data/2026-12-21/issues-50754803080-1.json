@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "master1018",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-21T07:51:49.356037Z",
+  "title": "[Bug]: A completed realtime delegation overwrites tasks created in the main session while it was running",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4958",
+  "number": 4958,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "master1018"
+  },
+  "at_mobiles": []
+}
