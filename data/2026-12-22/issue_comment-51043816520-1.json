@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:54.350221Z",
+  "title": "[Bug]: Concurrent PATCH sessions causes data loss",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2172#issuecomment-7948642856",
+  "number": 2172,
+  "body": "Thanks for detailing how simultaneous PATCH requests could overwrite each other’s changes. #4118 introduced a per-session configuration lock, and #4281 added regression coverage for preserving both up…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zhanghj-java",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
