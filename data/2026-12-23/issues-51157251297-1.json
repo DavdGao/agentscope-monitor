@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "aT0ngMu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T20:06:40.520064Z",
+  "title": "Write deny rules do not stop Bash from writing the same files",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5013",
+  "number": 5013,
+  "body": "Affected: agentscope-ai/agentscope commit b76f2726 (main, package version 2.0.13dev).\n\n## Summary\n\n`Write` and `Edit` deny rules should stop the agent from writing a path. Deny rules are looked up by …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "aT0ngMu"
+  },
+  "at_mobiles": []
+}
