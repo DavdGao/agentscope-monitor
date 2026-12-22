@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:18:11.561640Z",
+  "title": "[Feature]: How can I require user approval before running certain tools?",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1207#issuecomment-7948649082",
+  "number": 1207,
+  "body": "Thanks for asking how to require approval for selected tools. The Python SDK now supports this through `ToolBase.check_permissions()`. Return an `ASK` decision for the sensitive tool and use an intera…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Modilay",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
