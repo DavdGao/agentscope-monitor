@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:23:09.939404Z",
+  "title": "fix(scheduler): ask before ScheduleCreate picks a broader permission mode",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4599#issuecomment-7948795789",
+  "number": 4599,
+  "body": "Thanks for tackling #4585 and making sure an ordinary grant for `ScheduleCreate` could not silently authorize broader access. #4281 checks the requested approval mode and workspace edit access separat…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "O1sumitkumar",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
