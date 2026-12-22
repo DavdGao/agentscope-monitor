@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:40.498186Z",
+  "title": "[Bug]: Concurrent HITL requests from one team worker overwrite each other in the leader projection",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3206",
+  "number": 3206,
+  "body": "## Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions; related reports and differences are listed below.\n- [x] This is a reproducible bug, not a usage question.\n\n## Backgr…",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "lumman0"
+  },
+  "at_mobiles": []
+}
