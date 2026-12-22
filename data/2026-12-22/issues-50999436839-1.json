@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "g3182479125-hub",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T07:22:36.618967Z",
+  "title": "[Bug]: FileEmbeddingCache.retrieve raises FileNotFoundError during concurrent eviction",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4999",
+  "number": 4999,
+  "body": "### Prerequisites\n- [x] Searched existing issues and discussions for duplicate reports.\n- [x] This is a bug report.\n\n### Background / Description\nTwo workers can share a FileEmbeddingCache directory. …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "g3182479125-hub"
+  },
+  "at_mobiles": []
+}
