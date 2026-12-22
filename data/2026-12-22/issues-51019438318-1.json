@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "CultraWhy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T09:13:50.114310Z",
+  "title": "[Bug] In-flight channel messages lose the sender's name before reaching the model",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5006",
+  "number": 5006,
+  "body": "### Description\n\nWhen the agent is mid-run and a channel user sends a message, the gateway queues it as a `HintBlock` for the next reasoning step instead of appending a `UserMsg`. The block keeps the …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "CultraWhy"
+  },
+  "at_mobiles": []
+}
