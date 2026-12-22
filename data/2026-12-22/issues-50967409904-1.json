@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "cdzdd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T03:55:52.486953Z",
+  "title": "[Bug]: OpenAIChatModel replaces per-call stream_options with include_usage=True",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4990",
+  "number": 4990,
+  "body": "### Background\n\nDuring a check of usage reporting for OpenAI-compatible endpoints I found that `OpenAIChatModel` replaces explicit per-call `stream_options` after assembling the request. The caller ca…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "cdzdd"
+  },
+  "at_mobiles": []
+}
