@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:58.319468Z",
+  "title": "fix(app): prevent session SSE event loss during replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2124#issuecomment-7948647041",
+  "number": 2124,
+  "body": "Thanks for the work on the replay race and for covering both overlap and cancellation. #2570 already established the live subscription before replay and added deduplication by entry ID. This addresses…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yuminshen",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
