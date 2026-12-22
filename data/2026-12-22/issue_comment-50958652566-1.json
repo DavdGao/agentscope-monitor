@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "tanmaythanvi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T02:57:46.061155Z",
+  "title": "[Bug]: chat channels never show tool results with \"Show tool process\" enabled",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4981#issuecomment-7935046357",
+  "number": 4981,
+  "body": "D:/Program Files/Git/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "tanmaythanvi",
+    "commenter": "tanmaythanvi"
+  },
+  "at_mobiles": []
+}
