@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:05.134379Z",
+  "title": "fix(schedule): apply current permissions to stateful scheduled runs",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3169#issuecomment-7948617462",
+  "number": 3169,
+  "body": "Thank you for tracing the stale permission mode across successive runs and testing updates during an active run. #4281 applies the current schedule policy at execution time, subject to any stricter se…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "dafyy321-pixel",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
