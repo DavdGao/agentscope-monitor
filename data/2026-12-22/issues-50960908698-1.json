@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T03:12:24.119930Z",
+  "title": "[Bug]: failed embedding cache writes destroy the previous cached vectors",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2983",
+  "number": 2983,
+  "body": "### Description\n\n`FileEmbeddingCache.store(..., overwrite=True)` writes directly to the existing `.npy` path. If serialization or writing fails, the previous cache entry is already truncated. A later …",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "neu-hsc"
+  },
+  "at_mobiles": []
+}
