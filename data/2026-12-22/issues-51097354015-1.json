@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "north-sight",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T15:34:31.452779Z",
+  "title": "[Bug]: OllamaChatModel swaps tool results when parallel calls to the same tool finish out of order",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5011",
+  "number": 5011,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "north-sight"
+  },
+  "at_mobiles": []
+}
