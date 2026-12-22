@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:23:18.734442Z",
+  "title": "[Bug]: `ScheduleCreate` lets the model pick `permission_mode=\"bypass\"`, so a scheduled run skips user approval",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4585#issuecomment-7948789949",
+  "number": 4585,
+  "body": "Thank you for tracing the issue from `ScheduleCreate` through to the scheduled run. #4281 keeps the mode selectable and requires separate approval when an ordinary session requests `bypass`. In `AUTO`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Vancir",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
