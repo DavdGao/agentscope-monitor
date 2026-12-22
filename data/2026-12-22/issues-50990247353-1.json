@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "aT0ngMu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T06:26:43.030338Z",
+  "title": "Path deny rules for Read, Write and Edit do not apply to paths reached through a symlink",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4995",
+  "number": 4995,
+  "body": "Affected: agentscope-ai/agentscope commit b76f2726.\n\n## Summary\n\nA Write deny rule `<proj>/protected/**` should block every file in `protected/`. The rule is matched against the raw path, so `<proj>/l…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "aT0ngMu"
+  },
+  "at_mobiles": []
+}
