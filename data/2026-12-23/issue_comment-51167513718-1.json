@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "UtkarshMidha",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T20:55:47.577361Z",
+  "title": "[Bug]: Whitespace-only text is sent to Anthropic and breaks every later turn",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5015#issuecomment-7967340229",
+  "number": 5015,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "UtkarshMidha",
+    "commenter": "UtkarshMidha"
+  },
+  "at_mobiles": []
+}
