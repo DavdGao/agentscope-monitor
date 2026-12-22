@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T03:19:43.973958Z",
+  "title": "Permission bypass: benign prefix rules (e.g. `echo:*`) authorize attacker payload hidden in $(), backticks, or <() — substitution bodies are never split for rule evaluation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4983",
+  "number": 4983,
+  "body": "## Summary\n\n`BashTool` permission evaluation can be bypassed with shell substitution syntax. When a user approves a harmless command with \"always allow\" (e.g. `echo hello` -> suggested rule `echo:*`),…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
