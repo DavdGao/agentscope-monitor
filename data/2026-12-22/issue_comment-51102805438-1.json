@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T15:58:31.571389Z",
+  "title": "[Bug]: OllamaChatModel swaps tool results when parallel calls to the same tool finish out of order",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5011#issuecomment-7957761128",
+  "number": 5011,
+  "body": "I'd like to take this one. Root cause as I see it: Ollama tool-result messages only carry `tool_name` (no call id), so the model can only correlate parallel results by their order — but the formatter …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "north-sight",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
