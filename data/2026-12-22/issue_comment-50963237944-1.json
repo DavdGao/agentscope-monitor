@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DSHCorrectover",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T03:27:43.942749Z",
+  "title": "Permission bypass: benign prefix rules (e.g. `echo:*`) authorize attacker payload hidden in $(), backticks, or <() — substitution bodies are never split for rule evaluation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4983#issuecomment-7935714075",
+  "number": 4983,
+  "body": "**Retracting — the bot's preliminary check is correct and my report's premise does not hold.**\n\nI re-verified against main (5333919e, same commit my report pinned): `BashTool.check_permissions` step 0…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DSHCorrectover",
+    "commenter": "DSHCorrectover"
+  },
+  "at_mobiles": []
+}
