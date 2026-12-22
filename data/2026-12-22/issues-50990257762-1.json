@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "aT0ngMu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T06:26:45.533601Z",
+  "title": "Bash deny rules miss X=1 cp, command cp and git  commit",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4996",
+  "number": 4996,
+  "body": "Affected: agentscope-ai/agentscope commit b76f2726 (included in v2.0.13).\n\n## Summary\n\nA Bash deny rule `cp:*` should block every call that runs `cp`. The rule is matched against raw command text, so …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "aT0ngMu"
+  },
+  "at_mobiles": []
+}
