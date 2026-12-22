@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:16:13.032165Z",
+  "title": "fix(scheduler): prevent schedule permission escalation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4586#issuecomment-7948591154",
+  "number": 4586,
+  "body": "Thanks for proposing a concrete way to prevent the escalation in #4585. #4281 keeps the permission setting available to the model and requires additional approval for an increase in scope. This preser…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "NginxL",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
