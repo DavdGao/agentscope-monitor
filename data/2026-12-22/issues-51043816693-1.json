@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:57.843250Z",
+  "title": "[Bug]: Concurrent PATCH sessions causes data loss",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2172",
+  "number": 2172,
+  "body": "## Description\n\nThe `PATCH /sessions/{session_id}` endpoint implements a read-modify-write pattern without any concurrency control:\n\n```python\n# agentscope/app/_router/_session.py\nasync def update_ses…",
+  "labels": [
+    "state/stale-issue"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "zhanghj-java"
+  },
+  "at_mobiles": []
+}
