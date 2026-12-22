@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:25.549139Z",
+  "title": "fix(message): apply edited tool call on confirmation replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4848#issuecomment-7948623622",
+  "number": 4848,
+  "body": "Thank you for the patch and for covering both approved edits and rejected calls. #4281 now applies the edited name and input during confirmation replay and keeps the original call on rejection. That c…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
