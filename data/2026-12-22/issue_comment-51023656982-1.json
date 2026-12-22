@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rome-xi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T09:35:25.813551Z",
+  "title": "[Bug] In-flight channel messages lose the sender's name before reaching the model",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5006#issuecomment-7945572007",
+  "number": 5006,
+  "body": "I can reproduce this on fb7474c34028; working on a fix with a test.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CultraWhy",
+    "commenter": "rome-xi"
+  },
+  "at_mobiles": []
+}
