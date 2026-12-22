@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "aT0ngMu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T20:06:47.942188Z",
+  "title": "Bash read-only check allows LANG=\\ echo cp ... in read-only explore mode",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5014",
+  "number": 5014,
+  "body": "Affected: agentscope-ai/agentscope commit b76f2726 (main, 2.0.13dev).\n\n## Summary\n\n`explore` mode is read-only: the permission engine denies Bash commands such as `cp` and allows read-only commands su…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "aT0ngMu"
+  },
+  "at_mobiles": []
+}
