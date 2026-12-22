@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T09:54:50.152872Z",
+  "title": "[Bug]: ToolOffloadMiddleware cancels inner on_acting middleware post-hooks on normal foreground tool completion",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5009",
+  "number": 5009,
+  "body": "## Description\n\n`ToolOffloadMiddleware` cancels `drain_task` on every normal foreground tool completion, injecting `asyncio.CancelledError` into inner `on_acting` middleware post-hooks and streaming t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
