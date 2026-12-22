@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:10.913520Z",
+  "title": "fix(agent): reject stale user confirmations",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4974#issuecomment-7948621483",
+  "number": 4974,
+  "body": "Thanks for the regression test for #4971. #4281 checks the reply, confirmation request, and pending tool call together. A confirmation from an earlier reply is ignored without changing the active repl…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "laoyyu",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
