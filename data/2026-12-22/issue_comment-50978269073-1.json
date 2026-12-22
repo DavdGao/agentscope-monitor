@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T05:09:11.833007Z",
+  "title": "fix(agent): commit tool state before result end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4914#issuecomment-7937946763",
+  "number": 4914,
+  "body": "Updated the head to merge current `main` (`46145ea`, #4986). The only conflict was the import block of `tests/agent_interrupt_test.py`; the production change is unchanged: all confirmation decisions a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
