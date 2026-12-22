@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T02:59:18.239344Z",
+  "title": "[Bug]: ToolOffloadMiddleware background results are not truncated by tool_result_limit",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4980#issuecomment-7935082628",
+  "number": 4980,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "north-sight",
+    "commenter": "fancyboi999"
+  },
+  "at_mobiles": []
+}
