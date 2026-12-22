@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T11:17:42.283663Z",
+  "title": "fix(agent): preserve parked replies across observations",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3072#issuecomment-7948636616",
+  "number": 3072,
+  "body": "Thank you for the fix, regression tests, and performance analysis. #4281 now locates the active assistant reply by ID and author across observations, which resolves #3065. We’re closing this PR as sup…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "iluv7",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
