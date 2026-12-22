@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "its-amann",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T08:44:37.803867Z",
+  "title": "Bash deny rules miss X=1 cp, command cp and git  commit",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4996#issuecomment-7943878252",
+  "number": 4996,
+  "body": "hey, can I take this one? I'll match deny and ask rules on the normalized command too, keep allow rules on the raw text, and add tests for the X=1 cp and command cp cases",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "aT0ngMu",
+    "commenter": "its-amann"
+  },
+  "at_mobiles": []
+}
