@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-22T13:33:00.307635Z",
+  "title": "fix(agent): commit model reply before call end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4943#issuecomment-7952852859",
+  "number": 4943,
+  "body": "Merged latest `main` (`ce79252b`, includes #4281 and #4603) and adapted the change to the extracted replay helpers: the interrupted-tool loop now calls module-level `interrupted_tool_events` instead o…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
