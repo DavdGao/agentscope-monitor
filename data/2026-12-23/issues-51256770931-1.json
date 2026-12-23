@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chaoshou133",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T05:30:51.368337Z",
+  "title": "[Bug]: Vector stores disagree on non-finite float metadata_filter values (Milvus emits invalid DSL, ES/MongoDB do not fail fast)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5021",
+  "number": 5021,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "chaoshou133"
+  },
+  "at_mobiles": []
+}
