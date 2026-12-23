@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "drunk13",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T09:56:03.041326Z",
+  "title": "fix(tool): reject the reserved Other label in AskUser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4967#issuecomment-7988041048",
+  "number": 4967,
+  "body": "Hi maintainers! When you have a chance, could you please approve the pending CI runs and review this AskUser fix for #4963? The companion documentation update is in agentscope-ai/docs#135.\n\nI'm happy …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "drunk13",
+    "commenter": "drunk13"
+  },
+  "at_mobiles": []
+}
