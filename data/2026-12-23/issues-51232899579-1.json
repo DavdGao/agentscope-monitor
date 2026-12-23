@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T02:57:11.878927Z",
+  "title": "Let RealtimeAgent finish a successful action without a spoken follow-up",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5019",
+  "number": 5019,
+  "body": "## Problem\n\nAfter a blocking tool call, `RealtimeAgent` reports the result and requests another model response. For a voice command such as “next slide”, the visible action can complete the request. G…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
