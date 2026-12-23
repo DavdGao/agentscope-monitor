@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "daierenao",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T10:08:23.947985Z",
+  "title": "AgentCreate worker can write files without approval when its leader must ask",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4994#issuecomment-7988406480",
+  "number": 4994,
+  "body": "Checked current `main` (80ac70d1, which includes #4281). The legacy-mode PoC no longer reproduces: `PermissionMode.ACCEPT_EDITS` now resolves to `ASK` with `allow_workspace_edits=False`, so leader `DE…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "aT0ngMu",
+    "commenter": "daierenao"
+  },
+  "at_mobiles": []
+}
