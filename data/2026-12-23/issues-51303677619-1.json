@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T09:58:22.884999Z",
+  "title": "[Bug]: Agent ignores ModelGenerationError recovery flags before the first stream chunk",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5034",
+  "number": 5034,
+  "body": "### Prerequisites\n\n- [x] I searched existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions) and found no duplic…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
