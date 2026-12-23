@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T10:25:27.612569Z",
+  "title": "[Bug]: OllamaEmbeddingModel returns and caches empty vectors even when dimensions are specified",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5037",
+  "number": 5037,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nFor a single input with `dimensions=2`,…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
