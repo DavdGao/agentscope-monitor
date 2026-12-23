@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ccclucky",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T10:34:36.167367Z",
+  "title": "fix(rag): skip tracked-deleted cells in Word tables",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4923#issuecomment-7989214743",
+  "number": 4923,
+  "body": "Thanks for the independent verification on a1cfcc2e. I re-confirmed against current origin/main (7b7bc29a): the tracked-deleted cell check is still absent upstream, merge-tree exits 0 with no conflict…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "ccclucky"
+  },
+  "at_mobiles": []
+}
