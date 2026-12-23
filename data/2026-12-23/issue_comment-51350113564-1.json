@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T13:59:48.473245Z",
+  "title": "fix(agent): commit model reply before call end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4943#issuecomment-7995346428",
+  "number": 4943,
+  "body": "Updated to `c25ff261cd08105555a60e43dbc2cd67aaacb2f3`. I merged current `main` (`2a90222`, including #5035) and extracted `_should_stop_compression` and `_append_truncation_notice` into `agent/_compre…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
