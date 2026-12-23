@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jinliyl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T06:09:54.081667Z",
+  "title": "fix(agent): anchor context estimates to model usage",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2670#issuecomment-7981770577",
+  "number": 2670,
+  "body": "Closing this PR in favor of the broader approach in #2397. The Anthropic cached token accounting has also been addressed by #3477. It would still be worth considering invalidating the usage baseline w…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "jinliyl",
+    "commenter": "jinliyl"
+  },
+  "at_mobiles": []
+}
