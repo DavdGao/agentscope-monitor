@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "clud32",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T19:57:44.289194Z",
+  "title": "[Bug]: DockerWorkspace.list_skills is slow on bind-mounted workspaces with many skills",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5046#issuecomment-8006778908",
+  "number": 5046,
+  "body": "Hi @lwylab, I’d like to take this on if it’s available. Would a fast path scoped to bind-mounted `DockerWorkspace` instances be welcome? I’d keep partition setup and container-side `Skill.dir` values …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "lwylab",
+    "commenter": "clud32"
+  },
+  "at_mobiles": []
+}
