@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T05:28:35.623318Z",
+  "title": "fix(tool): match Read/Write/Edit path rules through symlinks",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5002#issuecomment-7980767261",
+  "number": 5002,
+  "body": "Good catch — pushed 924853c implementing exactly that: `_match_path_rule` now also tries the parent-resolved candidate (`os.path.join(os.path.realpath(parent), name)`) alongside the fully resolved pat…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wangentong50-cmyk",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
