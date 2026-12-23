@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T04:39:46.151187Z",
+  "title": "fix(formatter): honor text continuations in Ollama hints",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4769#issuecomment-7979604098",
+  "number": 4769,
+  "body": "@qbc2016 Could you review a27ff4b6 for #4763? Splitting an identifier across streamed hint blocks inserted a newline in both Ollama formatters. The 22 tests and 15 subtests cover the join and independ…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
