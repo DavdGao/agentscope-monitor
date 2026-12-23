@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Ember452",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T09:39:20.151059Z",
+  "title": "[Bug]: GeminiEmbeddingModel ignores multimodal batch limits for mixed-case or parameterized media types",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5029",
+  "number": 5029,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Ember452"
+  },
+  "at_mobiles": []
+}
