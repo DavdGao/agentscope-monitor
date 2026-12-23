@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T10:25:49.865312Z",
+  "title": "[Bug]: Fields with default_factory are missing from structured_output after the agent state is saved and reloaded",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5036#issuecomment-7988954606",
+  "number": 5036,
+  "body": "I'd like to work on this. My plan: in `ReplyContext._serialize_structured_schema`, after building the JSON schema, fill in `default` for fields whose Pydantic `default_factory` takes no validated data…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "MaiAditya",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
