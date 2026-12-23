@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "TeRiRi-H",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T09:50:59.677588Z",
+  "title": "[Bug]: FileEmbeddingCache.store can overwrite a concurrent write despite overwrite=False",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5032",
+  "number": 5032,
+  "body": "`FileEmbeddingCache.store()` checks whether the destination exists before serialization, but publishes the temporary file using `os.replace()` unconditionally.\n\nWhen two writers share the same cache d…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "TeRiRi-H"
+  },
+  "at_mobiles": []
+}
