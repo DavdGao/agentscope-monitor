@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wangentong50-cmyk",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T13:34:37.439173Z",
+  "title": "[Bug]: Bash tool says the working directory persists between commands, but `cd` is lost, so agents act in the wrong folder",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5040#issuecomment-7994547849",
+  "number": 5040,
+  "body": "I'd like to work on this. Plan: make the Bash tool actually persist the working directory between calls on POSIX backends (capture the shell's final $PWD after each command and use it as the cwd for t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "SparshKesari",
+    "commenter": "wangentong50-cmyk"
+  },
+  "at_mobiles": []
+}
