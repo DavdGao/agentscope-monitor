@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T14:15:14.244206Z",
+  "title": "fix(agent): commit tool state before result end event",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4914#issuecomment-7995836997",
+  "number": 4914,
+  "body": "Remote checks on `eeb4b1ff2b5d336a3372f125a9cb5423cb08032f`: pre-commit, Ubuntu tests and macOS tests passed. The Windows job failed in the untouched `workspace_sandbox_tool_toggle_test.py::SandboxToo…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
