@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-23T12:06:47.775798Z",
+  "title": "DashScope ASR/TTS: incomplete synthesis detection and speech adapter integration improvements",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4714#issuecomment-7991903486",
+  "number": 4714,
+  "body": "@ccclucky Thanks for spelling out the distinction. My merged #4773 covers an idle iterator. I am not working on the on_close versus on_complete change you described, so there is no overlapping patch f…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jinliyl",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
