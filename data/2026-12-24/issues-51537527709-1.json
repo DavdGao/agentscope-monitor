@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "youyuan116",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T07:37:40.464274Z",
+  "title": "[Bug]: DashScope formatter can insert tool-result images between parallel tool replies",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5067",
+  "number": 5067,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions for the same bug.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\nWhen two parallel tools return resul…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "youyuan116"
+  },
+  "at_mobiles": []
+}
