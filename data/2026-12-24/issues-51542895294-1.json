@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T08:11:36.030329Z",
+  "title": "[Bug]: model call events cannot attribute token usage after fallback or routing",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5060",
+  "number": 5060,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and discussions and found no duplicate.\n- [x] This report describes a reproducible bug.\n\n### Background / Description\n\nWhen the primary stream fails…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [
+    "qbc2016"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
