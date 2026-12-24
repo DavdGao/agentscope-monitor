@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "linkangjun",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T01:32:41.444888Z",
+  "title": "[Bug]: FileEmbeddingCache.store raises FileNotFoundError when another writer evicts the new file during maintenance",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5056",
+  "number": 5056,
+  "body": "## Prerequisites\n\nThe issue and discussion searches found related cache reports but no matching store-maintenance failure. This is a reproducible bug with a standalone example.\n\n## Background / Descri…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "linkangjun"
+  },
+  "at_mobiles": []
+}
