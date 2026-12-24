@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T06:37:09.547423Z",
+  "title": "Support Qwen Audio Live on DashScope with client-side task delegation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5028",
+  "number": 5028,
+  "body": "## Use case\n\nA user asks the voice assistant to check stock at a particular store. The user can keep talking while the session's chat agent runs the lookup. The assistant reports the result when it ar…",
+  "labels": [],
+  "assignees": [
+    "qbc2016"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
