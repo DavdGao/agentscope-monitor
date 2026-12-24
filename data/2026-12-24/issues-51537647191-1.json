@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T07:38:07.835574Z",
+  "title": "Support opt-in append-only session history in the Agent SDK",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5069",
+  "number": 5069,
+  "body": "## Problem\n\nAn SDK session can change substantially between a user's request and the final reply. For example, a model can propose a tool call, a reviewer can change the arguments, and a later context…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
