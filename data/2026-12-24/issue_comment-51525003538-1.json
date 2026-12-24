@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T06:16:25.955877Z",
+  "title": "fix(memory): keep current turn inputs in ReMe write-back after compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4928#issuecomment-8023211777",
+  "number": 4928,
+  "body": "@qbc2016 Could you review the lifetime of these two pieces of state? On #4928 the write-back test checks that a preference from the current turn survives compression. On #4873 concurrent agents using …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
