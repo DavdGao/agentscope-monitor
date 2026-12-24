@@ -1,0 +1,28 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T03:16:27.666014Z",
+  "title": "feat(model): support ChatGPT plan access via OAuth for local Responses agents",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5026",
+  "number": 5026,
+  "body": "## Problem\n\nA local Python agent using `OpenAIResponseModel` currently requires an API key. Users who authorize ChatGPT plan usage need a way to discover the models available to their account, run an …",
+  "labels": [
+    "Feature",
+    "module/model"
+  ],
+  "assignees": [
+    "qbc2016"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
