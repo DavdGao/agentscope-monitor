@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "lwylab",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T00:56:36.350166Z",
+  "title": "[Bug]: DockerWorkspace.list_skills is slow on bind-mounted workspaces with many skills",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5046#issuecomment-8015255095",
+  "number": 5046,
+  "body": "Thanks for checking, @clud32! I am working on a PR for this and will claim the issue.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "lwylab",
+    "commenter": "lwylab"
+  },
+  "at_mobiles": []
+}
