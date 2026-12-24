@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yym36991",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T07:15:42.858819Z",
+  "title": "fix(model): send auth_token to anthropic-compatible gateways",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4776#issuecomment-8024658181",
+  "number": 4776,
+  "body": "> [@yym36991](https://github.com/yym36991) Init works on 1.15.0 and 2.22.0. blocking: `setdefault` misses lowercase `authorization`, breaking \"caller-provided header still wins\".\n> \n> ```\n> # git arch…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "yym36991",
+    "commenter": "yym36991"
+  },
+  "at_mobiles": []
+}
