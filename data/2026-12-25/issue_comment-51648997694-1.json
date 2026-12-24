@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T19:02:13.489150Z",
+  "title": "fix(app): validate realtime and ASR parameters at session write time",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5084#issuecomment-8043399334",
+  "number": 5084,
+  "body": "@qbc2016 @Kiko0301 @DavdGao Could you review this follow-up to #4500 and #4511 for session write-time validation? It adds the same write-time parameter checks for `realtime_model_config` and `asr_mode…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
