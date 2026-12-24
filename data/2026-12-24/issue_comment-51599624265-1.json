@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Frank-zhu2000",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T13:58:18.551379Z",
+  "title": "fix(tool): stop reusing deleted task ids",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3539#issuecomment-8035281721",
+  "number": 3539,
+  "body": "Hi maintainers, I have synced this PR with the latest main in 0222391. The task-ID regression tests pass 24/24, the related tests pass 120 (6 skipped), and pre-commit passes in the cloud Linux environ…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Frank-zhu2000",
+    "commenter": "Frank-zhu2000"
+  },
+  "at_mobiles": []
+}
