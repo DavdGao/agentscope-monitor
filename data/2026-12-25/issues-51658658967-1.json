@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T20:08:24.534802Z",
+  "title": "[Bug]: Schedule, channel and SOP writes accept unusable chat model configs",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5085",
+  "number": 5085,
+  "body": "### What happened\n\nSession writes validate `chat_model_config` (shape, credential visibility, adapter class and parameters) as of #4500 and #4511, but three other write paths still persist a chat mode…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "he-yufeng"
+  },
+  "at_mobiles": []
+}
