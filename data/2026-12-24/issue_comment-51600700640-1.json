@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zyiyi-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T14:05:00.600365Z",
+  "title": "[Bug]: WakeupDispatcher can leave an untracked retry running after shutdown",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5078#issuecomment-8035481731",
+  "number": 5078,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zyiyi-dev",
+    "commenter": "zyiyi-dev"
+  },
+  "at_mobiles": []
+}
