@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "youyuan116",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T07:47:24.878922Z",
+  "title": "Withdrawn",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5067",
+  "number": 5067,
+  "body": "",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "youyuan116"
+  },
+  "at_mobiles": []
+}
