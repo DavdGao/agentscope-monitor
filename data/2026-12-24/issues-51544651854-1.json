@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T08:22:34.040250Z",
+  "title": "[Bug]: E2B and Daytona exec timeouts skip the backend \"timed out\" sentinel, so Bash/Grep misreport them",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4592",
+  "number": 4592,
+  "body": "### Background / Description\n\nThe builtin tools recognise a timed-out backend command by the sentinel `ExecResult(exit_code=-1, stdout=b\"\", stderr=b\"timed out\")`:\n\n- `src/agentscope/tool/_builtin/_bas…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "lihongyuan99"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "lihongyuan99"
+  },
+  "at_mobiles": []
+}
