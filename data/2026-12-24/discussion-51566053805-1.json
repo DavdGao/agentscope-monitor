@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Marouane2005",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T10:30:52.074771Z",
+  "title": "AgentTaint: a Cedar-policy gate in front of AgentScope's stdio MCP clients",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5073",
+  "number": 5073,
+  "body": "AgentScope can connect to MCP servers over stdio, which is exactly the transport I've been working with. I built AgentTaint to look at one specific risk: a tool result steering the next tool call.\n\nIt…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "Marouane2005"
+  },
+  "at_mobiles": []
+}
