@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rezian33",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T11:38:00.153239Z",
+  "title": "fix(inbox): claim payloads with an atomic queue move for at-least-once delivery",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4756#issuecomment-8031589158",
+  "number": 4756,
+  "body": "Update 2026-12-24: synced with `main` (`13752c99`), resolving conflicts in `_bus_ops.py`, `_service/_chat.py`, and `_inbox_middleware.py`. The resolution keeps the existing `inbox_consumer_lease` rene…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "rezian33",
+    "commenter": "rezian33"
+  },
+  "at_mobiles": []
+}
