@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "athreya2007",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T16:16:00.953074Z",
+  "title": "[Bug]: ModelRouterMiddleware loses the image when the agent's own model is text-only and a vision candidate is selected",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5074#issuecomment-8039139455",
+  "number": 5074,
+  "body": "@iamzcs Thanks for letting me know! I wasn't aware that a PR was already open. I'll review #5075 and look into potential edge cases, particularly around text-to-vision, vision-to-text routing, and HIT…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "iamzcs",
+    "commenter": "athreya2007"
+  },
+  "at_mobiles": []
+}
