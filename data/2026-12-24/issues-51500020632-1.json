@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "zyiyi-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T03:24:34.000033Z",
+  "title": "[Bug]: InMemoryMessageBus keeps empty subscriber buckets after the last listener disconnects",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5059",
+  "number": 5059,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "zyiyi-dev"
+  },
+  "at_mobiles": []
+}
