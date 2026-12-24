@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kay-pcplace",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T17:03:49.032124Z",
+  "title": "Docs: run E2BWorkspace on a host that speaks E2B's API (the domain argument)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5081",
+  "number": 5081,
+  "body": "E2BWorkspaceManager takes a `domain`, so a workspace can already run on any host that speaks E2B's API. The docs at docs.agentscope.io don't mention it, only the docstring does.\n\nWe ran `E2BWorkspace`…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "kay-pcplace"
+  },
+  "at_mobiles": []
+}
