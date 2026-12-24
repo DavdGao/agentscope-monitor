@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "laoyyu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T00:02:14.893203Z",
+  "title": "[Bug]: Agent.reply() changes aliased structured-output field names after a state round trip",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5047#issuecomment-8013841431",
+  "number": 5047,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zyiyi-dev",
+    "commenter": "laoyyu"
+  },
+  "at_mobiles": []
+}
