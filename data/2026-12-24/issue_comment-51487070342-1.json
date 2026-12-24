@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "buguoshixc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T01:58:07.174855Z",
+  "title": "fix(tool): deduplicate glob results for consecutive globstar segments",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4840#issuecomment-8016823300",
+  "number": 4840,
+  "body": "Closing this PR to focus on higher-priority fixes, especially since upstream changes have introduced merge conflicts here. Releasing it back to the community.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "buguoshixc",
+    "commenter": "buguoshixc"
+  },
+  "at_mobiles": []
+}
