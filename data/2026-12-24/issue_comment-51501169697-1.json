@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zyiyi-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T03:32:27.742740Z",
+  "title": "[Bug]: InMemoryMessageBus keeps empty subscriber buckets after the last listener disconnects",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5059#issuecomment-8019166434",
+  "number": 5059,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "zyiyi-dev",
+    "commenter": "zyiyi-dev"
+  },
+  "at_mobiles": []
+}
