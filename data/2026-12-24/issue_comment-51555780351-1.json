@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jack12178",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T09:29:18.192433Z",
+  "title": "fix(tool): normalize Bash subcommands before permission rule matching",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5068#issuecomment-8028188195",
+  "number": 5068,
+  "body": "Hi @its-amann — thanks for flagging this, and sorry about the overlap. I missed your Dec 22 claim and assignment on #4996 during triage. You claimed it first and have a clear approach (normalize for d…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "jack12178",
+    "commenter": "jack12178"
+  },
+  "at_mobiles": []
+}
