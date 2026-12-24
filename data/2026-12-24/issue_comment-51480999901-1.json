@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "KAJISANO",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-24T01:17:45.862843Z",
+  "title": "[Bug]: MCPTool and GatewayMCPTool treat tools with contradictory readOnlyHint=True and destructiveHint=True as read-only",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5044#issuecomment-8015796040",
+  "number": 5044,
+  "body": "Thanks for sharing the `mcpsmelt` snapshot — that empirical context is really helpful!\n\nFully agreed on the framing: this isn't claiming the contradictory pair is widespread in public servers today, r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "KAJISANO",
+    "commenter": "KAJISANO"
+  },
+  "at_mobiles": []
+}
