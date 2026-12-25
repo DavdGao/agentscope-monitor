@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zhangkom",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T02:47:57.127800Z",
+  "title": "[Bug]: Streamed reply reconstructed via Msg.append_event retains unexecuted LENGTH-truncated tool calls and drops truncated_tool_calls metadata",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5064#issuecomment-8053831556",
+  "number": 5064,
+  "body": "I am stepping back because #5065 already addresses this issue; I will not open a duplicate PR.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "HYYAlex",
+    "commenter": "zhangkom"
+  },
+  "at_mobiles": []
+}
