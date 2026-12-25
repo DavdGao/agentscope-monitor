@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T08:18:58.933533Z",
+  "title": "[Bug]: an MCP tool name longer than 64 characters fails every model request",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3371",
+  "number": 3371,
+  "body": "### Reproduction\n\nOffline, no MCP server or credentials needed:\n\n```python\nfrom mcp.types import Tool\nfrom agentscope.tool import MCPTool\n\ntool = MCPTool(\n    mcp_name=\"knowledge\",\n    tool=Tool(\n    …",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "ydflow"
+  },
+  "at_mobiles": []
+}
