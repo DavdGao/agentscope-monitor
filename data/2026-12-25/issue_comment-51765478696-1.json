@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T09:47:53.335850Z",
+  "title": "fix(middleware): isolate concurrent retrieval tasks per session",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2459#issuecomment-8062680070",
+  "number": 2459,
+  "body": "Thanks for the contribution! We've decided to go with #4872, which addresses the same issue while also isolating retrieval tasks for distinct agents sharing the same session ID. Closing this PR as sup…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "hata33",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
