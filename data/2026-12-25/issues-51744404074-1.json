@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "arjunbattula17",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T07:05:00.275853Z",
+  "title": "[Bug]: Glob returns lone surrogates for a non-UTF-8 file name, so the message can't be saved",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5094",
+  "number": 5094,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "arjunbattula17"
+  },
+  "at_mobiles": []
+}
