@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "JLChen-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T06:25:34.118039Z",
+  "title": "[Bug]: DashScope, DeepSeek, Moonshot, and Volcengine chat models ignore per-call stream overrides and overwrite stream_options",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5091#issuecomment-8058353154",
+  "number": 5091,
+  "body": "My fix extracts a shared `_resolve_stream_options` helper in `src/agentscope/model/_utils.py` (resolving effective `stream`, merging `Mapping` defaults without mutating caller input, and preserving `N…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "JLChen-dev",
+    "commenter": "JLChen-dev"
+  },
+  "at_mobiles": []
+}
