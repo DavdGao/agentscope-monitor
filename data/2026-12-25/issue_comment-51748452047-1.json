@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T07:35:48.833780Z",
+  "title": "fix(rag): drop BOM from pre-decoded str input in TextParser",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4841#issuecomment-8059868744",
+  "number": 4841,
+  "body": "Thanks for the fix! This PR addresses the same issue as #4839, with an equivalent implementation. We've decided to proceed with #4839 as it includes more comprehensive regression tests covering BOM-on…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "shengzhaowei",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
