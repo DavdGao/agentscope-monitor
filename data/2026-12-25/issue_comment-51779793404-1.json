@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T11:44:30.381270Z",
+  "title": "fix(memory): isolate async retrieval across shared agents",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4872#issuecomment-8065013247",
+  "number": 4872,
+  "body": "@qbc2016 Thanks for the approval and merge. The fix landed as merge commit `6aba52df839f5fb015f2c7dbb069418d6c06f51a`, and the shared-agent overlap regression is now in the repository history.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
