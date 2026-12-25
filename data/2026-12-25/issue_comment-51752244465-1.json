@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T08:05:10.306919Z",
+  "title": "fix(mcp): keep composed tool names within the provider limit",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/3372#issuecomment-8060504724",
+  "number": 3372,
+  "body": "Thanks for identifying this issue and contributing a fix, especially for the thorough regression tests!\n\nWe've addressed the 64-character tool name limit in #4844, which also handles naming collisions…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ydflow",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
