@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "JLChen-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T06:22:57.732556Z",
+  "title": "[Bug]: DashScope, DeepSeek, Moonshot, and Volcengine chat models ignore per-call stream overrides and overwrite stream_options",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5091",
+  "number": 5091,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "JLChen-dev"
+  },
+  "at_mobiles": []
+}
