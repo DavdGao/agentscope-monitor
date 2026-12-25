@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T19:37:12.657128Z",
+  "title": "fix(app): validate embedding model configs when creating knowledge bases",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5107#issuecomment-8074750961",
+  "number": 5107,
+  "body": "@qbc2016 @Kiko0301 @DavdGao Could you review this follow-up to the write-time validation pattern in #4500, #4511, #5083 and #5085? It covers the knowledge-base creation path, which previously returned…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
