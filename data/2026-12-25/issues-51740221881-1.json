@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T06:32:43.584088Z",
+  "title": "feat(app): support ChatGPT plan access in the Web UI",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5092",
+  "number": 5092,
+  "body": "## Problem\n\nThe Python SDK supports ChatGPT plan access through OAuth after #5027. A user running the AgentScope App and Web UI still needs Python code to sign in, discover the models available to the…",
+  "labels": [
+    "Feature"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
