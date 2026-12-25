@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "jaymedcx",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T09:24:47.041952Z",
+  "title": "[Bug]: WordParser keeps a tracked-deleted paragraph break inside a DOCX table cell",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5101",
+  "number": 5101,
+  "body": "## Prerequisites\n\n- [x] I searched existing issues, pull requests, and discussions for duplicates. The fix in #4562 covers body paragraphs. #4920 concerns deletion of entire cells.\n- [x] I reproduced …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "jaymedcx"
+  },
+  "at_mobiles": []
+}
