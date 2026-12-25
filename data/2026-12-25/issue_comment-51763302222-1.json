@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jaymedcx",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T09:30:54.350206Z",
+  "title": "[Bug]: WordParser keeps a tracked-deleted paragraph break inside a DOCX table cell",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5101#issuecomment-8062324888",
+  "number": 5101,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jaymedcx",
+    "commenter": "jaymedcx"
+  },
+  "at_mobiles": []
+}
