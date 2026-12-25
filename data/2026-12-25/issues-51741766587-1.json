@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T06:44:32.738402Z",
+  "title": "[Bug]: IndexWorker rejects WebP uploads when the system MIME table lacks .webp",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4817",
+  "number": 4817,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues, PRs and discussions for this behavior.\n- [x] This is a bug in upload routing.\n\n### Background / Description\n\n`ImageParser` advertises both `.we…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "2SinceJuly"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
