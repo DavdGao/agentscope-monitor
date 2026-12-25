@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RiemannChow",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T17:33:08.579156Z",
+  "title": "[Bug]: A malformed cron weekday can schedule daily runs instead of failing validation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5104#issuecomment-8072374576",
+  "number": 5104,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "RiemannChow",
+    "commenter": "RiemannChow"
+  },
+  "at_mobiles": []
+}
