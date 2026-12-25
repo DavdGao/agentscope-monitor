@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "gouyu-hou",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T06:23:48.724875Z",
+  "title": "fix(rag): preserve positional tabs in Word paragraphs and table cells",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4768#issuecomment-8058314851",
+  "number": 4768,
+  "body": "@qbc2016 Thanks for the approval and merge. The merged commit `7e70331fe08905b6262d5b8a9df8c69066a00bf4` contains the complete parsed-section regression assertions and the positional-tab fix. I will k…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "gouyu-hou",
+    "commenter": "gouyu-hou"
+  },
+  "at_mobiles": []
+}
