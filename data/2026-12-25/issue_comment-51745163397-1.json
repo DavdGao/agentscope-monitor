@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T07:10:40.869555Z",
+  "title": "fix(tool): parse bash read-only command names without naive whitespace splitting",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4829#issuecomment-8059321360",
+  "number": 4829,
+  "body": "Thanks for reporting this issue and for the detailed fix with comprehensive regression tests!\n\nWe've decided to address this issue through #2471, which takes a more conservative approach by routing al…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "buguoshixc",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
