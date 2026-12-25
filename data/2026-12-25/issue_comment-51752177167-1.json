@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ccclucky",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T08:04:49.928252Z",
+  "title": "fix(tui): render AskUser question and context as literal text",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5087#issuecomment-8060494066",
+  "number": 5087,
+  "body": "Fixed the CI failure on `run (ubuntu-latest)` (job 159890622776): pylint R0904 `tests/tui_test.py:447:0: Too many public methods (21/20)` was triggered by the new regression test added in ee3ed94b. Co…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "ccclucky"
+  },
+  "at_mobiles": []
+}
