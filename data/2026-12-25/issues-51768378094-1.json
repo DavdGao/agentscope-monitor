@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-25T10:11:16.601283Z",
+  "title": "[Bug]: chat models accept a negative retry budget and skip the initial API call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4863",
+  "number": 4863,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and pull requests for negative `max_retries` on `ChatModelBase`.\n- [x] This is a constructor-validation bug, not a request to change the retry polic…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yaxiaodang"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yaxiaodang"
+  },
+  "at_mobiles": []
+}
