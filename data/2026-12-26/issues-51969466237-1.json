@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ljblob",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T15:39:13.272549Z",
+  "title": "[Bug]: Creating a session while its agent is being deleted leaves a session of the deleted agent in storage",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5137",
+  "number": 5137,
+  "body": "> Re-filed from #5133, which was closed automatically by the open-issue limit; the text is unchanged.\n\n### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ljblob"
+  },
+  "at_mobiles": []
+}
