@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zayeralam",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T09:02:38.582506Z",
+  "title": "[Feature]:",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1281#issuecomment-8089251934",
+  "number": 1281,
+  "body": "One aspect that could make Studio's debugging workflow especially useful is separating **execution inspection** from **execution replay**.\n\nFor a failed run, developers should be able to inspect the r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yamateh",
+    "commenter": "zayeralam"
+  },
+  "at_mobiles": []
+}
