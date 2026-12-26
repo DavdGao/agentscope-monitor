@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaozhoubai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T09:16:28.142136Z",
+  "title": "[Bug]: Edit silently replaces the first of two overlapping matches when replace_all=False",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5120#issuecomment-8089505021",
+  "number": 5120,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "xiaozhoubai",
+    "commenter": "xiaozhoubai"
+  },
+  "at_mobiles": []
+}
