@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaozhoubai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T09:13:41.099607Z",
+  "title": "[Bug]: QdrantStore.search accepts a 1D query as an exact match in a 2D collection",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5121",
+  "number": 5121,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaozhoubai"
+  },
+  "at_mobiles": []
+}
