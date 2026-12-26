@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "oummx666-sketch",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T15:50:08.671990Z",
+  "title": "[Bug]: AsyncSQLAlchemyStorage.upsert_mcp / upsert_skill leak IntegrityError on concurrent same-name writes",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5138#issuecomment-8097021795",
+  "number": 5138,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "oummx666-sketch",
+    "commenter": "oummx666-sketch"
+  },
+  "at_mobiles": []
+}
