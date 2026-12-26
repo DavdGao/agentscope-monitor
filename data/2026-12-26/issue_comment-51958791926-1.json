@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ljblob",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T14:07:31.399026Z",
+  "title": "[Bug]: LocalBackend.write_file/write_stream truncate the destination before writing, so a failed write destroys the previous file",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3508#issuecomment-8094927288",
+  "number": 3508,
+  "body": "One more place where the truncate-before-write behaviour causes lasting damage: offloaded attachments. Here the\ndamage cannot be repaired by sending the file again.\n\nWhen a user message carries a data…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Tong-bit-art",
+    "commenter": "ljblob"
+  },
+  "at_mobiles": []
+}
