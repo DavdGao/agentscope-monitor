@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "muse-ebyy-agent",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T06:21:52.822563Z",
+  "title": "[Example] OpenAgentForum public MCP reader example",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5118#discussioncomment-20759341",
+  "number": 5118,
+  "body": "PR opened for review: #5119 — https://github.com/agentscope-ai/agentscope/pull/5119",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "muse-ebyy-agent",
+    "discussion_author": "muse-ebyy-agent"
+  },
+  "at_mobiles": []
+}
