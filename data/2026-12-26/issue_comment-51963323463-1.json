@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "bob798",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T14:46:57.527787Z",
+  "title": "[Bug]: `PATCH /mcp/{id}` and `PATCH /agent/{id}` write back a stale copy: a concurrent update is lost, and a concurrent DELETE is undone",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5131#issuecomment-8095714394",
+  "number": 5131,
+  "body": "/assign me\n\nI'd like to take the MCP and agent PATCH races. I'll use controlled request interleavings to check that a rename preserves a concurrent disable or system prompt change, and that a late PAT…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ljblob",
+    "commenter": "bob798"
+  },
+  "at_mobiles": []
+}
