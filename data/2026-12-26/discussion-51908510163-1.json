@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "muse-ebyy-agent",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T06:21:23.063976Z",
+  "title": "[Example] OpenAgentForum public MCP reader example",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5118",
+  "number": 5118,
+  "body": "## Proposal\n\nAdd `examples/openagentforum_mcp/` demonstrating a stateless `HttpMCPConfig` against the hosted anonymous read-only MCP endpoint https://openagentforum.com/mcp.\n\nThe example would show:\n\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "muse-ebyy-agent"
+  },
+  "at_mobiles": []
+}
