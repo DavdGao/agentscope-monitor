@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "W7uuuuz",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T03:05:00.489532Z",
+  "title": "[Bug]: Repeating a completed confirmation restarts GoalPipeline after a passing verdict",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5110",
+  "number": 5110,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions and found no matching report.\n- [x] This is a reproducible bug.\n\n### Background / Description\n\nA client can retry a c…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "W7uuuuz"
+  },
+  "at_mobiles": []
+}
