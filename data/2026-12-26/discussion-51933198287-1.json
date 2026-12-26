@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ali-master",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T10:14:36.873754Z",
+  "title": "用 AgentScope 直接检查 RouterOS 规则：同一个 WireGuard 端口，为什么只有一条规则永远匹配不到？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5123",
+  "number": 5123,
+  "body": "我维护 [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp)。这次我想验证两件事。AgentScope 能不能通过 stdio 直接调用防火墙分析工具？三条规则都写了同一个 WireGuard 端口，分析结果会不会把另一个链里的规则也误判掉？\n\n我用 Python 3.12、AgentScope 2.0.13 和 MikroTik…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "ali-master"
+  },
+  "at_mobiles": []
+}
