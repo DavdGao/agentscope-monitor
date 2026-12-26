@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T18:26:20.092147Z",
+  "title": "fix(model): keep indexless Zhipu streamed tool calls separate",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5153#issuecomment-8100166075",
+  "number": 5153,
+  "body": "@qbc2016 @farfriend @2SinceJuly could you take a look at this Zhipu provider follow-up to #4010 / #4011?\n\nAcceptance points:\n\n1. Index-less deltas in `ZhipuChatModel._parse_stream_response` now use `(…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
