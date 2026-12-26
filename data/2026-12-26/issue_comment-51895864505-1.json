@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "macniu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T04:20:07.182083Z",
+  "title": "fix(tool): extract executable from AST in bash read-only check",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4830#issuecomment-8084382275",
+  "number": 4830,
+  "body": "> Thanks for taking the time to investigate and fix this issue!\n> \n> We've decided to address #4826 through #2471, which takes a more conservative approach by routing all commands with leading environ…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "macniu",
+    "commenter": "macniu"
+  },
+  "at_mobiles": []
+}
