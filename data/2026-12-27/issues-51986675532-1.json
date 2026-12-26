@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "wallwithbce77",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T18:02:24.003048Z",
+  "title": "[Bug]: FunctionTool advertises already-bound arguments after update_wrapper on a partial",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5151",
+  "number": 5151,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions and found no matching report.\n- [x] This is a bug report.\n\n## Background / Description\n\nI tried to register a search …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "wallwithbce77"
+  },
+  "at_mobiles": []
+}
