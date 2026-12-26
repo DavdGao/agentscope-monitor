@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "666jjjc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T11:25:32.207510Z",
+  "title": "[Bug]: OpenAIChatFormatter inserts a newline inside a continued tool result",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5124#issuecomment-8091791662",
+  "number": 5124,
+  "body": "/assign\n\nI'd like to work on this. The shared converter in `_formatter_base.py` joins every collected text string with newlines, so a following block with `continues_text=True` still gets a newline in…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Hanabi9248",
+    "commenter": "666jjjc"
+  },
+  "at_mobiles": []
+}
