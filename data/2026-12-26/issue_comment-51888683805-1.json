@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "W7uuuuz",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T03:12:18.252972Z",
+  "title": "[Bug]: Repeating a completed confirmation restarts GoalPipeline after a passing verdict",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5110#issuecomment-8083219461",
+  "number": 5110,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "W7uuuuz",
+    "commenter": "W7uuuuz"
+  },
+  "at_mobiles": []
+}
