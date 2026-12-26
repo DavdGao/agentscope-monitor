@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xuchaoguo1983",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T12:54:21.084141Z",
+  "title": "Support pausing a tool mid-execution for user input (MCP 2026-07-28 `input_required` / elicitation)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5128",
+  "number": 5128,
+  "body": "**Background**\n\nMCP 2026-07-28 makes server-to-client requests stateless (multi-round-trip requests). Instead of the server sending `elicitation/create`, `tools/call` can return `resultType: \"input_re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "xuchaoguo1983"
+  },
+  "at_mobiles": []
+}
