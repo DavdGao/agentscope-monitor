@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "haotianqi666",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T17:11:08.357944Z",
+  "title": "[Bug]: Feishu drops incoming attachments when the cached tenant token expires",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5142#issuecomment-8098642418",
+  "number": 5142,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "haotianqi666",
+    "commenter": "haotianqi666"
+  },
+  "at_mobiles": []
+}
