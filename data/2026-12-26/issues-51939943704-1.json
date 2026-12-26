@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Hanabi9248",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T11:17:06.439526Z",
+  "title": "[Bug]: OpenAIChatFormatter inserts a newline inside a continued tool result",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5124",
+  "number": 5124,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues and discussions and found no duplicate.\n- [x] This is a bug.\n\n### Background / Description\n\nA tool result can carry a list of text blocks. If an…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Hanabi9248"
+  },
+  "at_mobiles": []
+}
