@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Mizuki026",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T11:40:25.528921Z",
+  "title": "[Feature] Give agents a hint when the same query keeps returning the same text",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5126",
+  "number": 5126,
+  "body": "I ran into a pattern while working on a shopping assistant. A product search returns “No products found.” The call succeeded, so there's no error to recover from. But sometimes the agent keeps sending…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Mizuki026"
+  },
+  "at_mobiles": []
+}
