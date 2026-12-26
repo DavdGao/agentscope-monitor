@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T18:24:59.183836Z",
+  "title": "[Bug]: Zhipu streamed parallel tool calls merge or truncate arguments when index is omitted",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5152",
+  "number": 5152,
+  "body": "### Background / Description\n\n`ZhipuChatModel._parse_stream_response` keys streamed tool calls only by `tool_call.index`. OpenAI-compatible servers can omit `index` on tool call deltas (the same class…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "he-yufeng"
+  },
+  "at_mobiles": []
+}
