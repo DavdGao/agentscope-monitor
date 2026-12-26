@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "its-amann",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-26T05:47:35.814029Z",
+  "title": "Bash deny rules miss X=1 cp, command cp and git  commit",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4996#issuecomment-8085865582",
+  "number": 4996,
+  "body": "Opened PR #5117 with the fix.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "aT0ngMu",
+    "commenter": "its-amann"
+  },
+  "at_mobiles": []
+}
