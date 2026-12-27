@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "oOtiti",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T06:57:26.685259Z",
+  "title": "fix(app): include UTC offsets in session HTTP responses",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4309#issuecomment-8114328013",
+  "number": 4309,
+  "body": "Resolved the conflicts with `bb5f62f` in `98c8596`. Both GET and PATCH now use the new `ListedSession` projection, so the schedule and permission handling stays intact. Only the response gets a UTC of…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "oOtiti",
+    "commenter": "oOtiti"
+  },
+  "at_mobiles": []
+}
