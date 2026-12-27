@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T06:29:53.013173Z",
+  "title": "fix(model): keep SDK retries from multiplying the chat retry budget",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4905#issuecomment-8113873834",
+  "number": 4905,
+  "body": "Rebased onto current `main` (`bb5f62f5`) — the conflict was with the newer retry work that landed after this branch was opened. Resolution:\n\n- `_base.py`: kept the new `_skip_model_retry` generation-e…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
