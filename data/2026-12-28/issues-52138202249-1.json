@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Eternally72",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T16:32:38.925402Z",
+  "title": "[Bug]: ReMeMiddleware skips write-back for completed structured replies without assistant text",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5170",
+  "number": 5170,
+  "body": "### Prerequisites\n\n- [x] I checked existing issues, pull requests and public discussions for this case.\n- [x] This is a bug in the write-back path.\n\n### Background / Description\n\nIf an agent answers w…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Eternally72"
+  },
+  "at_mobiles": []
+}
