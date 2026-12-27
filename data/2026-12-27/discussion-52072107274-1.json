@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ghoulllzZ",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T06:59:50.376708Z",
+  "title": "[Feature] Allow graceful shutdown of Mem0Middleware background writes",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5158",
+  "number": 5158,
+  "body": "### Problem\n\nWhen `Mem0Middleware` runs with `await_write=False`, post-turn writes are anchored in private `self._background_writes` (PR #4257 in [`_mem0/_middleware.py`](https://github.com/agentscope…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "ghoulllzZ"
+  },
+  "at_mobiles": []
+}
