@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "DeLunnLi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T06:53:10.398824Z",
+  "title": "[Bug]: OpenAIEmbeddingModel overwrites and caches a vector when an extra row repeats an index",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5157",
+  "number": 5157,
+  "body": "### Prerequisites\n\n- [x] I searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues), pull requests and [discussions](https://github.com/agentscope-ai/agentscope/discussions) …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "DeLunnLi"
+  },
+  "at_mobiles": []
+}
