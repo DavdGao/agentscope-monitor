@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "masondelan",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T01:03:22.362267Z",
+  "title": "Does the AgentScope MCP adapter preserve read-only tool annotations and permission behavior?",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5155",
+  "number": 5155,
+  "body": "Sharing a small reproducible decision-history fixture for anyone working with AgentScope 2.0's MCP adapter. The [2.0.4 tool documentation](https://github.com/agentscope-ai/docs/blob/main/en/versions/2…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "masondelan"
+  },
+  "at_mobiles": []
+}
