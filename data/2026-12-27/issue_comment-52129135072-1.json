@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ying-zi-code",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T15:19:53.124177Z",
+  "title": "[Bug]: OpenAI Realtime and Live build incorrect WebSocket URLs from custom base_url values",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5164#issuecomment-8123633486",
+  "number": 5164,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ying-zi-code",
+    "commenter": "ying-zi-code"
+  },
+  "at_mobiles": []
+}
