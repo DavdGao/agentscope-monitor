@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "bob798",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T07:38:25.446703Z",
+  "title": "[Bug]: `PATCH /mcp/{id}` and `PATCH /agent/{id}` write back a stale copy: a concurrent update is lost, and a concurrent DELETE is undone",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5131#issuecomment-8115018261",
+  "number": 5131,
+  "body": "Thanks @Yuki638 for working on #5134. As the assignee, I checked the four races from this issue against `3b23c104` on Redis, SQLite, PostgreSQL and MySQL. All four passed on the built-in backends.\n\nI …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ljblob",
+    "commenter": "bob798"
+  },
+  "at_mobiles": []
+}
