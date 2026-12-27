@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Yuki638",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T15:25:27.378480Z",
+  "title": "fix(app): make PATCH /mcp and PATCH /agent updates atomic",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5134#issuecomment-8123746791",
+  "number": 5134,
+  "body": "Thanks @bob798, these are all real. I reproduced the three cases (fakeredis, plus SQLite for the second) and fixed them:\n\n1. **Unrelated renames:** a PATCH without a rename and DELETE now watch only t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Yuki638",
+    "commenter": "Yuki638"
+  },
+  "at_mobiles": []
+}
