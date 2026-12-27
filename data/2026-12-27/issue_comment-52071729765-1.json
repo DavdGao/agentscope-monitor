@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DeLunnLi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T06:55:48.368408Z",
+  "title": "[Bug]: AgenticMemoryMiddleware leaves a failed background lookup unobserved when the reply ends",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5156#issuecomment-8114301007",
+  "number": 5156,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DeLunnLi",
+    "commenter": "DeLunnLi"
+  },
+  "at_mobiles": []
+}
