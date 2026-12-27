@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "tony-aikit",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T20:32:35.695826Z",
+  "title": "[Bug]: LocalWorkspace accepts non-string or blank SKILL.md frontmatter that LocalSkillLoader rejects",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5174",
+  "number": 5174,
+  "body": "### Background / Description\n\n`LocalWorkspace._validate_skill` accepts a `SKILL.md` front matter whose `name` or `description` is not a non-blank string. It checks only truthiness and then coerces bot…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "tony-aikit"
+  },
+  "at_mobiles": []
+}
