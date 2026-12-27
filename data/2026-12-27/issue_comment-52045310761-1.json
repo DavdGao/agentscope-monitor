@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "drakeo338",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-27T02:36:36.859886Z",
+  "title": "fix(utils): stamp timestamps as timezone-aware UTC",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2858#issuecomment-8109951685",
+  "number": 2858,
+  "body": "Merged main; the timestamp test no longer needs `tzset`, so it is not skipped on Windows, and the DingTalk approval card keeps showing local time (ed20353b).",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "drakeo338",
+    "commenter": "drakeo338"
+  },
+  "at_mobiles": []
+}
