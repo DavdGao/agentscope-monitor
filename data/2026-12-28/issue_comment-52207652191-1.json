@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T02:12:02.380505Z",
+  "title": "[Bug]: MCPClient.get_tool() reuses previous-connection tool schemas after reconnect",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2898#issuecomment-8136401234",
+  "number": 2898,
+  "body": "Thanks for reporting this issue! It has been fixed by #4126. We've verified that tool schemas, additions, and removals are correctly rediscovered after reconnecting on the current main branch. Closing…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yeliheng-010",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
