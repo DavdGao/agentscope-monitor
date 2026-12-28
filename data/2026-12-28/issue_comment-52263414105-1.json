@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:11:25.028402Z",
+  "title": "[Bug]: WordParser includes DOCX columns deleted with tracked cell revisions (w:cellDel)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4920#issuecomment-8145311709",
+  "number": 4920,
+  "body": "Fixed in #4924, which also handles table alignment across tracked cell deletions and merged cells. Thanks for reporting!",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "super164",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
