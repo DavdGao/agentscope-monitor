@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "zei944711-cloud",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T06:47:04.473727Z",
+  "title": "[Bug]: Both RAG examples emit an ApproxTokenChunker deprecation warning",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5202",
+  "number": 5202,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "zei944711-cloud"
+  },
+  "at_mobiles": []
+}
