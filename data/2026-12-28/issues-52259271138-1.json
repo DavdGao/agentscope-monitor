@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "luoxj01",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T08:44:33.757806Z",
+  "title": "[Bug]: Adding a library MCP while its session is being deleted leaves the MCP process running and its config in `.mcp`",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5213",
+  "number": 5213,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "luoxj01"
+  },
+  "at_mobiles": []
+}
