@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "luoxj01",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T01:31:42.862203Z",
+  "title": "[Bug]: A schedule created while its agent is being deleted is left behind and keeps firing",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5178",
+  "number": 5178,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "luoxj01"
+  },
+  "at_mobiles": []
+}
