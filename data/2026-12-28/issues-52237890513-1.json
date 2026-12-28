@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "mmmmiss",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T06:15:36.118756Z",
+  "title": "[Bug]: Hub HTTP clients interpolate card IDs into upstream URL paths without encoding or dot-segment checks",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5198",
+  "number": 5198,
+  "body": "## AgentScope Version\n\n`2.0.14dev` (upstream `main` at `0a0792b7`)\n\n## Describe the Bug\n\nAfter `#3944` enabled FastAPI `{card_id:path}` routes in `src/agentscope/app/_router/_hub.py`, URL-encoded char…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "mmmmiss"
+  },
+  "at_mobiles": []
+}
