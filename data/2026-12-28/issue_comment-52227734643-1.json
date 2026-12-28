@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T04:56:26.385587Z",
+  "title": "fix(realtime): preserve live task and tool state across delegation",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4962#issuecomment-8139628471",
+  "number": 4962,
+  "body": "@qbc2016 Following up after more than 48 hours on the unchanged head `2b0e2d8bfc8e`. The durable-permission, realtime-delegation, and realtime-agent checks remain green on Ubuntu, Windows, and macOS. …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
