@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T14:05:57.530955Z",
+  "title": "fix(app): validate realtime and ASR parameters at session write time",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5084#issuecomment-8152870242",
+  "number": 5084,
+  "body": "@qbc2016 @Kiko0301 @DavdGao I merged current `main` (`a6a0774a`) into this branch and fixed the pre-commit black failure. New head is `61eb9e42e6db5bd4ca86ad42a251aba74cc758af`, and all 5 CI checks pa…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
