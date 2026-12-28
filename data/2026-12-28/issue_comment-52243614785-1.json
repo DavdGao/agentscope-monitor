@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "sagarithm",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T06:57:18.891052Z",
+  "title": "[Bug]: Hub HTTP clients interpolate card IDs into upstream URL paths without encoding or dot-segment checks",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5198#issuecomment-8142165732",
+  "number": 5198,
+  "body": "Verified in both hub clients:\n\n- `src/agentscope/app/hub/_mcp/_github_hub.py:484` — `await self._request(f\"/v0/servers/{card_id}\")` inside `get_mcp()` (line 462).\n- `src/agentscope/app/hub/_skill/_cla…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "mmmmiss",
+    "commenter": "sagarithm"
+  },
+  "at_mobiles": []
+}
