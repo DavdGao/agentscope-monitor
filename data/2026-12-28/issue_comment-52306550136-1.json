@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rome-xi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T13:38:13.234882Z",
+  "title": "fix(agent): preserve Responses reasoning extras in stream replay",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4966#issuecomment-8152073337",
+  "number": 4966,
+  "body": "Friendly ping — CI is green and this is ready for review whenever a maintainer has a moment.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "rome-xi",
+    "commenter": "rome-xi"
+  },
+  "at_mobiles": []
+}
