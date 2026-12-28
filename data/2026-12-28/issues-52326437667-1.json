@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "syyy44",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T15:30:25.008569Z",
+  "title": "[Bug]: A2AAgent drops messages observed at REPLY_START before sending the next reply",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5232",
+  "number": 5232,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, PRs and discussions for duplicates.\n- [x] This is a reproducible bug report.\n\n### Background / Description\n\nIf a caller uses `await agent.observe(.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "syyy44"
+  },
+  "at_mobiles": []
+}
