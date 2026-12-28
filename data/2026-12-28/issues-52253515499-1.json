@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "luoxj01",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T08:06:59.311530Z",
+  "title": "[Bug]: A chat on an `AgentInvite` session started before its team id is written lets that session create and lead a second team",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5209",
+  "number": 5209,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "luoxj01"
+  },
+  "at_mobiles": []
+}
