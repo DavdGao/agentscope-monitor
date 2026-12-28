@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:35:23.490973Z",
+  "title": "fix(tool): handle MCP connection failure gracefully in Toolkit",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2058#issuecomment-8145929517",
+  "number": 2058,
+  "body": "Thanks for the contribution! The original issue was valid, but it has already been addressed in #2197, and #4790 further improved MCP tool discovery while preserving failure isolation.\n\nThe current PR…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "CGeekhl",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
