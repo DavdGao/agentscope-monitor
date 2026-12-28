@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T03:56:59.541903Z",
+  "title": "feat(rag): let PPTParser skip hidden slides",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4855#issuecomment-8138468708",
+  "number": 4855,
+  "body": "Rebased onto the latest \\main\\ to resolve the conflict in \\\tests/rag_parser_ppt_test.py\\ with the chart tests added there. Only the conflict resolution is new (both the chart tests and the visible-sli…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
