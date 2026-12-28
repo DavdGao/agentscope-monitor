@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ApacheWang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:19:39.498750Z",
+  "title": "fix(formatter): group parallel Gemini tool results across messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4907#issuecomment-8142672038",
+  "number": 4907,
+  "body": "Checked `AgentState.append_context()` (`src/agentscope/state/_state.py`) and `_tool_replay.py`: standard built-in agent runs accumulate parallel tool calls and results into the same reply `Msg` keyed …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ApacheWang",
+    "commenter": "ApacheWang"
+  },
+  "at_mobiles": []
+}
