@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ymx-coder",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T05:58:16.116371Z",
+  "title": "[Bug]: Mem0 _AsyncBridge leaks daemon threads and event loops with no close or finalizer",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5191#issuecomment-8140878783",
+  "number": 5191,
+  "body": "Hi @hardik-thapar, thanks for jumping on this. I already have a local fix and regression tests ready for this issue (draining and stopping the bridge loop safely with weakref.finalize to avoid deadloc…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ymx-coder",
+    "commenter": "ymx-coder"
+  },
+  "at_mobiles": []
+}
