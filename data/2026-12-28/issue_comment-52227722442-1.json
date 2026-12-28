@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T04:56:14.749773Z",
+  "title": "fix(formatter): honor text continuations in Ollama hints",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4769#issuecomment-8139626730",
+  "number": 4769,
+  "body": "@qbc2016 Following up after more than 48 hours on the unchanged head `a27ff4b6fdd`. The formatter regression still has green title, Ubuntu, Windows, and macOS checks, with 22 tests and 15 subtests cov…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
