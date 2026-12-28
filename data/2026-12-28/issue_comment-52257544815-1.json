@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zyiyi-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T08:33:05.123367Z",
+  "title": "[Bug]: Inviting an agent into a team while another member agent is deleted drops the new member from the roster, but its session stays in the team",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5210#issuecomment-8144380386",
+  "number": 5210,
+  "body": "Thanks for the deterministic reproducer. I'd like to work on this if you aren't already preparing a fix. Since the invite and both deletion paths write an entire team record, would maintainers prefer …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "luoxj01",
+    "commenter": "zyiyi-dev"
+  },
+  "at_mobiles": []
+}
