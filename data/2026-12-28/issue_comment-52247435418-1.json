@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:24:18.583529Z",
+  "title": "fix(formatter): group parallel Gemini tool results across messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4907#issuecomment-8142774112",
+  "number": 4907,
+  "body": "Thanks for checking and clarifying!\n\nGiven that the standard AgentScope execution flow already keeps parallel tool results in the same message, I'd prefer to avoid adding extra complexity to the Gemin…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ApacheWang",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
