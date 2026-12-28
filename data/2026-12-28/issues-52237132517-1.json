@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T06:09:59.043983Z",
+  "title": "[Bug]: DashScope multimodal embeddings cache incomplete batches and accept invalid indices",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4891",
+  "number": 4891,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, PRs and discussions and found no duplicate for the multimodal path.\n- [x] This is a reproducible adapter bug.\n\n### Background / Description\n\nFor in…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "iwixxx"
+  },
+  "at_mobiles": []
+}
