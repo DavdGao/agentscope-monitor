@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T04:56:27.136793Z",
+  "title": "fix(memory): keep current turn inputs in ReMe write-back after compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4928#issuecomment-8139627923",
+  "number": 4928,
+  "body": "@qbc2016 Following up on the unchanged head `6d8010db67ea`. The ReMe write-back regression remains mergeable with green title, Ubuntu, Windows, and macOS checks, and the focused payload coverage verif…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
