@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "fancyboi999",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:08:43.904629Z",
+  "title": "[Bug]: Adding a library MCP while its session is being deleted leaves the MCP process running and its config in `.mcp`",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5213#issuecomment-8145244016",
+  "number": 5213,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "luoxj01",
+    "commenter": "fancyboi999"
+  },
+  "at_mobiles": []
+}
