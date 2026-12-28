@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:15:41.217637Z",
+  "title": "fix(formatter): group parallel Gemini tool results across messages",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4907#issuecomment-8142576942",
+  "number": 4907,
+  "body": "Thanks for the PR! Could you share a real-world use case where parallel tool results from the same model turn end up in separate `Msg` objects?\n\nFrom what I can see, `AgentState.append_context()` accu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ApacheWang",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
