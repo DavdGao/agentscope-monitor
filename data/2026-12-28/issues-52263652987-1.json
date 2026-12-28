@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "hebz11",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:12:53.539627Z",
+  "title": "[Bug]: LocalWorkspace uses stale SKILL.md hashes for deduplication after in-place edits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5214",
+  "number": 5214,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "hebz11"
+  },
+  "at_mobiles": []
+}
