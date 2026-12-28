@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T10:11:58.891326Z",
+  "title": "[Bug]: Closing Agent.reply_stream at ModelCallEndEvent drops the reply from context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4942",
+  "number": 4942,
+  "body": "### Background / Description\n\n`Agent._reasoning_impl` saves the completed model response to `agent.state.context` only after yielding `ModelCallEndEvent`. If a consumer closes the public reply stream …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "he-yufeng"
+  },
+  "at_mobiles": []
+}
