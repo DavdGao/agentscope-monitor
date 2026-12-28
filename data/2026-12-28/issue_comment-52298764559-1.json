@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "8079-debug",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T12:51:49.631418Z",
+  "title": "[Bug]: PermissionDecision.updated_input is ignored by the agent tool execution chain",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5223#issuecomment-8150821614",
+  "number": 5223,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "8079-debug",
+    "commenter": "8079-debug"
+  },
+  "at_mobiles": []
+}
