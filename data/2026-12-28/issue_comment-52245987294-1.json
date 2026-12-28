@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:14:03.652056Z",
+  "title": "[Bug]: xAI formatter puts tool-result media between tool results that span messages",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4809#issuecomment-8142547122",
+  "number": 4809,
+  "body": "Thanks for reporting this!\n\nAfter investigating the standard AgentScope execution flow, we confirmed that parallel tool results from the same turn are accumulated into a single `AssistantMsg` through …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "pgqihere",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
