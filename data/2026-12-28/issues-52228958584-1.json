@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "SwastikTripathi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T05:06:34.629497Z",
+  "title": "[Bug]: TUI shows 10.0s, 60s and 1024KB just below a unit boundary",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5188",
+  "number": 5188,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing issues and discussions, and this is not a duplicate.\n- [x] This is a bug, not a usage question.\n\n### Background / Description\n\nThe TUI and console…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "SwastikTripathi"
+  },
+  "at_mobiles": []
+}
