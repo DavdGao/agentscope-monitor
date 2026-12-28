@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T05:15:37.636883Z",
+  "title": "[Bug]: TUI shows 10.0s, 60s and 1024KB just below a unit boundary",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5188#issuecomment-8140007556",
+  "number": 5188,
+  "body": "Opened #5190 (`fix(tui): round elapsed times and sizes before picking a unit`) with regression tests for the boundary values. CI is running; I will mark it ready for review once all checks pass.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "SwastikTripathi",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
