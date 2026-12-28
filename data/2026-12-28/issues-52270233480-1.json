@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:53:24.677693Z",
+  "title": "[Bug]: deeply nested tool arguments escape JSON error handling as RecursionError",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4870",
+  "number": 4870,
+  "body": "### Background / Description\n\nTool arguments with JSON nesting beyond the decoder's recursion capacity escape `_json_loads_with_repair()` as a raw `RecursionError`. The helper documents `ToolJSONDecod…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yaxiaodang"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yaxiaodang"
+  },
+  "at_mobiles": []
+}
