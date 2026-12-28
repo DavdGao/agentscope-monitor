@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yaxiaodang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T13:31:07.527908Z",
+  "title": "[Bug]: react agent中的usage没有获取",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1181#issuecomment-8151887933",
+  "number": 1181,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "wingerboy",
+    "commenter": "yaxiaodang"
+  },
+  "at_mobiles": []
+}
