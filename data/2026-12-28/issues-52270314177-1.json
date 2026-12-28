@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:53:56.166756Z",
+  "title": "[Bug]: RealtimeModelCard drops nested schema definitions and required parameters",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4935",
+  "number": 4935,
+  "body": "### Background / Description\n\n`RealtimeModelCard.from_yaml()` builds the frontend parameter schema from only the Pydantic `properties` mapping. This discards the top-level `$defs` and `required` keywo…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yaxiaodang"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yaxiaodang"
+  },
+  "at_mobiles": []
+}
