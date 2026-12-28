@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:09:28.348880Z",
+  "title": "fix(rag): skip tracked-deleted cells in Word tables",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4923#issuecomment-8145262035",
+  "number": 4923,
+  "body": "Thanks for the contribution! This PR addresses the reported issue, but we've decided to proceed with #4924, which also handles table alignment when tracked cell deletions interact with merged cells an…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "ccclucky",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
