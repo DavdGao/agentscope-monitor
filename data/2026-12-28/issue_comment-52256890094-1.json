@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "kapilrc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T08:28:51.218235Z",
+  "title": "[Bug]: A chat on an `AgentInvite` session started before its team id is written lets that session create and lead a second team",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5209#issuecomment-8144279407",
+  "number": 5209,
+  "body": "I'd like to take this on — I'll investigate the atomic `team_id` initialization on `AgentInvite` session creation and the `TeamOrigin` guard in `TeamCreate`/`_toolkit.py` and open a PR shortly.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "luoxj01",
+    "commenter": "kapilrc"
+  },
+  "at_mobiles": []
+}
