@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T03:50:55.701431Z",
+  "title": "[Bug]: PDFParser drops embedded images",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5180",
+  "number": 5180,
+  "body": "### Prerequisites\n\n- [X] I searched existing issues, pull requests and discussions and found no duplicate.\n- [X] This is a reproducible bug.\n\n### Background / Description\n\n`PDFParser` only returns the…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
