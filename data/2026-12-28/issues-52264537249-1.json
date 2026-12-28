@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T09:18:13.729118Z",
+  "title": "[Bug]: EmbeddingModelBase accepts negative max_retries and skips the first API call",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4933",
+  "number": 4933,
+  "body": "### Background / Description\n\n`EmbeddingModelBase` accepts a negative `max_retries` even though the retry budget counts additional attempts. `_call_with_retry()` then uses `range(self.max_retries + 1)…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yaxiaodang"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yaxiaodang"
+  },
+  "at_mobiles": []
+}
