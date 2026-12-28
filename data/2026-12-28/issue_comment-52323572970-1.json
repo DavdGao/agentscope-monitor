@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "bob798",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T15:14:37.896927Z",
+  "title": "fix(app): make PATCH /mcp and PATCH /agent updates atomic",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5134#issuecomment-8154788214",
+  "number": 5134,
+  "body": "Thanks @Yuki638. I opened [the test-only PR on your fork](https://github.com/Yuki638/agentscope/pull/1) against `fix/atomic-mcp-agent-patch`.\n\nI reran the same ten additional tests on `3b23c104` and `…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Yuki638",
+    "commenter": "bob798"
+  },
+  "at_mobiles": []
+}
