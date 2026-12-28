@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "8079-debug",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T13:48:46.616827Z",
+  "title": "fix(workspace): raise IsADirectoryError in Docker and K8s read_file",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5228#issuecomment-8152352471",
+  "number": 5228,
+  "body": "Update: the unit-test matrix for commit `70a1af12` (identical code and tests to current HEAD, differing only in 4 lines of pre-commit whitespace/trailing-comma formatting) completed with **success** o…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "8079-debug",
+    "commenter": "8079-debug"
+  },
+  "at_mobiles": []
+}
