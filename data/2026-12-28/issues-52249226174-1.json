@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:36:34.000304Z",
+  "title": "[Bug]: model stream failures leave model calls and AG-UI steps open",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5205",
+  "number": 5205,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues and discussions and found no duplicate.\n- [x] This is a bug report.\n\n### Background / Description\n\nWhen a model stream fails after sending text, the…",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "qbc2016"
+  },
+  "at_mobiles": []
+}
