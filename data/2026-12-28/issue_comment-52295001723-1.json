@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wallwithbce77",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T12:28:43.211415Z",
+  "title": "fix(tool): preserve bound arguments on wrapped partials",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5154#issuecomment-8150229444",
+  "number": 5154,
+  "body": "Could a maintainer approve the pending CI runs and review this fix for #5151 when convenient? The regression tests cover both the schema exposed to the model and positional dispatch, including a parti…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "wallwithbce77",
+    "commenter": "wallwithbce77"
+  },
+  "at_mobiles": []
+}
