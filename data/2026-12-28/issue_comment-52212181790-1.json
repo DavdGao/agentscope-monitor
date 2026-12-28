@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T02:48:45.085040Z",
+  "title": "fix(rag): isolate cached query inputs across shared agents",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4873#issuecomment-8137133568",
+  "number": 4873,
+  "body": "Thanks for the contribution! This issue is already addressed by #4136, which uses the same per-agent isolation approach and includes a regression test covering both query isolation and cache cleanup.\n…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
