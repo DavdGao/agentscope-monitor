@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "8079-debug",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T12:12:30.701804Z",
+  "title": "[Bug]: PermissionDecision.updated_input is ignored by the agent tool execution chain",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5223#issuecomment-8149805466",
+  "number": 5223,
+  "body": "I would like to take this and submit a focused fix with unit tests covering both Agent and RealtimeAgent execution paths.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "8079-debug",
+    "commenter": "8079-debug"
+  },
+  "at_mobiles": []
+}
