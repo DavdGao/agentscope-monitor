@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T04:56:17.362842Z",
+  "title": "fix(agent): reuse MCP discovery within a reasoning step",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4867#issuecomment-8139627254",
+  "number": 4867,
+  "body": "@qbc2016 Following up after more than 48 hours on the unchanged published head `01a9aa57703`. GitHub reports `CONFLICTING` with current `main`, while the published checks on that head are green. I hav…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
