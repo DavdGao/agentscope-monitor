@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "xiaoyuCR7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T11:32:36.096511Z",
+  "title": "[Bug]: TracingMiddleware leaks downstream async generators on early close and detaches the chat span during streaming",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5221",
+  "number": 5221,
+  "body": "### Prerequisites\n\n- [x] I searched the existing open and closed issues and pull requests to ensure this is not a duplicate.\n- [x] This is a reproducible bug report, rather than a usage question.\n\n###…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "xiaoyuCR7"
+  },
+  "at_mobiles": []
+}
