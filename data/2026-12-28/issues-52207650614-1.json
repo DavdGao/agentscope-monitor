@@ -1,0 +1,28 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T02:12:04.585056Z",
+  "title": "[Bug]: MCPClient.get_tool() reuses previous-connection tool schemas after reconnect",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2898",
+  "number": 2898,
+  "body": "### Prerequisites\n\n- [x] Existing issues, pull requests and recent discussions were searched for this problem.\n- [x] This is a reproducible bug report, not a usage question.\n\n### Background / Descript…",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "RICARDO51167"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yeliheng-010"
+  },
+  "at_mobiles": []
+}
