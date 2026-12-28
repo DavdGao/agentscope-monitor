@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T11:00:03.671973Z",
+  "title": "fix(memory): keep current turn inputs in ReMe write-back after compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4928#issuecomment-8148011714",
+  "number": 4928,
+  "body": "@qbc2016 Thank you for merging #4928 as `b31a4e667d07`. The ReMe write-back regression now lands on main. I will keep the remaining open AgentScope changes aligned with the current main before any fur…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
