@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T07:14:04.946194Z",
+  "title": "fix(formatter): keep xAI tool responses contiguous",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4810#issuecomment-8142548206",
+  "number": 4810,
+  "body": "Thanks for the PR! I verified that the change fixes the ordering of manually constructed split-message tool results.\n\nHowever, both `Agent.reply()` and `Agent.reply_stream()` accumulate parallel tool …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "pgqihere",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
