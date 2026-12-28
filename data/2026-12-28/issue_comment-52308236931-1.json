@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "8079-debug",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T13:48:27.663166Z",
+  "title": "fix(workspace): raise IsADirectoryError in Docker and K8s read_file",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5228#issuecomment-8152336666",
+  "number": 5228,
+  "body": "CI status note: PR Title Check, Pre-commit, K8s Workspace Integration Tests, and unit tests on ubuntu-latest and macos-26 all passed. On windows-latest the only failure was `tests/workspace_sandbox_to…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "8079-debug",
+    "commenter": "8079-debug"
+  },
+  "at_mobiles": []
+}
