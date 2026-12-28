@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "hardik-thapar",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T05:53:49.993374Z",
+  "title": "[Bug]: Mem0 _AsyncBridge leaks daemon threads and event loops with no close or finalizer",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5191#issuecomment-8140789975",
+  "number": 5191,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ymx-coder",
+    "commenter": "hardik-thapar"
+  },
+  "at_mobiles": []
+}
