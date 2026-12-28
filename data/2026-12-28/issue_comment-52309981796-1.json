@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T13:58:56.974426Z",
+  "title": "fix(app): validate chat model configs on schedule, channel and SOP writes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5086#issuecomment-8152647880",
+  "number": 5086,
+  "body": "@qbc2016 @Kiko0301 @DavdGao I merged current `main` (`a6a0774a`) to resolve the conflicts on this branch. New head is `aee7a870063ac7e24f891002e3f0159430013f30`, and all 5 CI checks now pass.\n\nThe exi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
