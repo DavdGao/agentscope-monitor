@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "iluv7",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-28T06:28:53.384507Z",
+  "title": "Support Claude’s Resumable Messages in AnthropicChatModel",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5201",
+  "number": 5201,
+  "body": "What happens if Claude hits `max_tokens` halfway through the arguments to a tool call? Say it’s writing a file and only got as far as `{\"path\":\"report.md\",\"content\":\"...`.\n\nToday AgentScope [keeps the…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "iluv7"
+  },
+  "at_mobiles": []
+}
