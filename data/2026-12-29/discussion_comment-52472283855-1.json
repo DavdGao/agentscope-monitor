@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "srpadmanabhuni",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:23:19.153818Z",
+  "title": "人工撤销授权后，如何在 AgentScope 中区分操作被阻止和业务风险已解除？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5237#discussioncomment-20863199",
+  "number": 5237,
+  "body": "@ulookme 谢谢补充，这个区分很关键：`denied` 只说明这次调用被拦下了，再加一个字段记录是谁拦下的（人还是权限检查），只有存在对应的 `confirmed=False` 时才记为“人拒绝了操作”，这样后续的复查证据也不会归错原因。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "srpadmanabhuni",
+    "discussion_author": "ulookme"
+  },
+  "at_mobiles": []
+}
