@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "everettnicolson011-cmd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:58:47.441523Z",
+  "title": "【教程】硅基流动 API 接入（OpenAI 兼容）：自定义端点配置 + 新用户 ¥32 代金券活动至 2026-12-31",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5244",
+  "number": 5244,
+  "body": "分享一个硅基流动（SiliconFlow）大模型 API 的接入方法。硅基流动提供 OpenAI 兼容接口，支持自定义 Base URL 的客户端 / 应用都可以按下面方式接入。\n\n## 1. 注册并完成实名认证\n在 PC 端网站注册并完成实名认证。注意：手机端亲测无法完成实名认证，请在 PC 端操作。注册链接见文末披露。\n\n## 2. 获取 API Key\n登录后在控制台的「API 密钥」中新建…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "everettnicolson011-cmd"
+  },
+  "at_mobiles": []
+}
