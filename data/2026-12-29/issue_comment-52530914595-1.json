@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "CultraWhy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T13:29:30.506280Z",
+  "title": "RealtimeAgent: interrupted reply keeps its full transcript in context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5283#issuecomment-8187099111",
+  "number": 5283,
+  "body": "Closing as a duplicate of #5239 — the same zero-playback interruption leaves the full text in `state.context`. PR #5246 covers the fix, so I'll follow that one.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CultraWhy",
+    "commenter": "CultraWhy"
+  },
+  "at_mobiles": []
+}
