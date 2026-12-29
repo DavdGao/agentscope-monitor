@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T08:17:28.108611Z",
+  "title": "[Bug]: closing Agent.reply_stream leaves concurrent tool workers running",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3218",
+  "number": 3218,
+  "body": "### Prerequisites\n\n- [x] I searched the existing issues, pull requests, and discussions. The related lifecycle fixes and the difference covered here are listed below.\n- [x] This is a reproducible bug …",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "dafyy321-pixel"
+  },
+  "at_mobiles": []
+}
