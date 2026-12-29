@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "hwl668",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T11:09:54.014820Z",
+  "title": "[Bug]: A numeric tail cuts a tool report down to 24 of 100 tokens, hiding a summary that fits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5281",
+  "number": 5281,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions for tool result truncation and token budgeting.\n- [x] This is a bug report.\n\n### Background / Description\n\nConsider a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "hwl668"
+  },
+  "at_mobiles": []
+}
