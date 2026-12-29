@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "hwl668",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T11:13:23.369711Z",
+  "title": "[Bug]: A numeric tail cuts a tool report down to 24 of 100 tokens, hiding a summary that fits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5281#issuecomment-8183576717",
+  "number": 5281,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "hwl668",
+    "commenter": "hwl668"
+  },
+  "at_mobiles": []
+}
