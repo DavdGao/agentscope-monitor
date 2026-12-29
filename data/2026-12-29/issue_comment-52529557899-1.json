@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "neelamsanthoshkumar",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T13:21:36.099429Z",
+  "title": "RealtimeAgent: interrupted reply keeps its full transcript in context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5283#issuecomment-8186888052",
+  "number": 5283,
+  "body": "Hi, this appears to be a duplicate of #5239, which reports the same issue: `RealtimeAgent` keeps the full assistant reply in `agent.state.context` when it is interrupted before any audio is played (`p…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CultraWhy",
+    "commenter": "neelamsanthoshkumar"
+  },
+  "at_mobiles": []
+}
