@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chiyuuu0123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:03:51.098759Z",
+  "title": "[Bug]: Mixed-case audio MIME types cause ChatResponse to drop earlier stream fragments",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5259",
+  "number": 5259,
+  "body": "### Prerequisites\n\n- [x] Checked existing issues, discussions and open PRs for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nThree Base64 audio deltas with the same block I…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "chiyuuu0123"
+  },
+  "at_mobiles": []
+}
