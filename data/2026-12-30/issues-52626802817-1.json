@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "mehmetalpayy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T22:24:13.949009Z",
+  "title": "[Bug]: DockerWorkspaceManager holds its manager-wide lock while a container starts, blocking every other workspace",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5307",
+  "number": 5307,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "mehmetalpayy"
+  },
+  "at_mobiles": []
+}
