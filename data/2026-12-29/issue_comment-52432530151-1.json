@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:22:39.524368Z",
+  "title": "fix(agent): drop stale Read cache entries after context compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4852#issuecomment-8171613857",
+  "number": 4852,
+  "body": "Thanks for the fix! I verified that the original issue is reproducible with the built-in `Read` and `Edit` tools, and this PR resolves the primary scenario.\n\nI found two additional issues during testi…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Nimueio",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
