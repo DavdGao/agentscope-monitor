@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ying-zi-code",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:50:32.307752Z",
+  "title": "[Bug]: OpenAI, Anthropic, MiniMax, and Zhipu chat models ignore per-call stream overrides",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5265#issuecomment-8178569479",
+  "number": 5265,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ying-zi-code",
+    "commenter": "ying-zi-code"
+  },
+  "at_mobiles": []
+}
