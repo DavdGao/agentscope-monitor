@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "weweeeeee",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T03:11:07.117561Z",
+  "title": "Proposal: Introduce a structured SystemNotice model and unified model-facing renderer",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5245#discussioncomment-20857112",
+  "number": 5245,
+  "body": "One additional note on backward compatibility: the proposal above keeps `HintBlock` as a compatibility path, but if backward compatibility with `HintBlock` is not required, the cleanest and most compl…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "weweeeeee",
+    "discussion_author": "weweeeeee"
+  },
+  "at_mobiles": []
+}
