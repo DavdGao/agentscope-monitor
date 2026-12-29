@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Zhangpingui",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T17:00:49.296990Z",
+  "title": "[Bug]: TeamPipeline aborts parked team when UserConfirmResultEvent omits request_id",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5290#issuecomment-8193160543",
+  "number": 5290,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Zhangpingui",
+    "commenter": "Zhangpingui"
+  },
+  "at_mobiles": []
+}
