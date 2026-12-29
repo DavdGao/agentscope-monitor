@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:45:17.027459Z",
+  "title": "[Bug]: OpenAI Responses reasoning metadata is dropped when a reply is rebuilt from streaming events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4964",
+  "number": 4964,
+  "body": "### Description\n\nI use a small supply-order assistant built on AgentScope 2.0.13 with the OpenAI Responses API. The provider returns a reasoning summary with every reply, and our web UI rebuilds the a…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "rome-xi"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "CultraWhy"
+  },
+  "at_mobiles": []
+}
