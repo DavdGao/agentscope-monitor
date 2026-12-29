@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zyiyi-dev",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:04:13.673940Z",
+  "title": "fix(message): reuse ToolResponse base64 merge when replaying data delta events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5252#issuecomment-8176209785",
+  "number": 5252,
+  "body": "#3629 already touches this merge path. I checked its current head (c442494) using the extracted merge helpers: replay still raises for `not-base64` followed by `more!`, whereas the live tool-response …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "995114879",
+    "commenter": "zyiyi-dev"
+  },
+  "at_mobiles": []
+}
