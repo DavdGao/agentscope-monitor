@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T09:21:24.438020Z",
+  "title": "[Bug]: AgenticMemoryMiddleware: the first MEMORY.md update in every session is rejected with \"has not been read yet\"",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4987",
+  "number": 4987,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yanyukang2003-ux"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yanyukang2003-ux"
+  },
+  "at_mobiles": []
+}
