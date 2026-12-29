@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T16:27:38.439113Z",
+  "title": "perf(realtime): improve the current realtime agent implementation",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2563#issuecomment-8192207093",
+  "number": 2563,
+  "body": "I would like to work on one latency measurement bug under this tracker. When the next utterance ends, RealtimeAgent writes its timestamps into the previous turn’s metrics. I will check both local and …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "Kiko0301"
+  },
+  "at_mobiles": []
+}
