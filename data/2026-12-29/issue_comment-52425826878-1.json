@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T01:32:09.934302Z",
+  "title": "docs(examples): correct the agent_id default in the mem0 README",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5238#issuecomment-8170536956",
+  "number": 5238,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"92be52b6a86d2b3826e8d2d0ef29bd191e4de4ce\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kevinWangSheng",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
