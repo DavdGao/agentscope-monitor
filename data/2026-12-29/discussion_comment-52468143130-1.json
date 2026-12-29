@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ulookme",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:54:11.068561Z",
+  "title": "人工撤销授权后，如何在 AgentScope 中区分操作被阻止和业务风险已解除？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5237#discussioncomment-20862433",
+  "number": 5237,
+  "body": "谢谢，把复查单独记录、再用 `tool_call_id` 关联回去，这正是我需要的拆法。\n\n我对照 [main 分支的代码](https://github.com/agentscope-ai/agentscope/blob/1aa19fa3bf64a90db7a13e449c68a4003ccca5a8/src/agentscope/agent/_agent.py#L2417-L2428) 看了一…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "ulookme",
+    "discussion_author": "ulookme"
+  },
+  "at_mobiles": []
+}
