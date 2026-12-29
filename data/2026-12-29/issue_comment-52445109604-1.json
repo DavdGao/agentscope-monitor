@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T03:58:58.982664Z",
+  "title": "fix(model): count provider-bound thinking metadata in token estimates",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4969#issuecomment-8173624078",
+  "number": 4969,
+  "body": "Could you verify this with a real model and compare the estimated token count against the actual `usage.input_tokens`?\n\nI'm not sure whether the size of `encrypted_content` is proportional to its actu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "4evour",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
