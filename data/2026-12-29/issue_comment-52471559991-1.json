@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "nepoffo",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:18:39.335756Z",
+  "title": "[Bug]: Tool argument validation errors bypass tool_result_limit in agent context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5255#issuecomment-8177839875",
+  "number": 5255,
+  "body": "Thanks for stepping aside, @jayant733! I’ve implemented the fix and am running the tests now. Could a maintainer please reassign this issue to me (@nepoffo)? I’ll open the PR shortly.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "nepoffo",
+    "commenter": "nepoffo"
+  },
+  "at_mobiles": []
+}
