@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jiangwang887",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T15:55:09.173144Z",
+  "title": "[Bug]: OllamaChatModel drops partial token usage in non-streaming replies",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5286#issuecomment-8191269085",
+  "number": 5286,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jiangwang887",
+    "commenter": "jiangwang887"
+  },
+  "at_mobiles": []
+}
