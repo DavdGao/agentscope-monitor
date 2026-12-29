@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "neelamsanthoshkumar",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T03:20:32.097950Z",
+  "title": "[Bug]: RealtimeAgent keeps an entire spoken reply after an interruption at 0 ms",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5239#issuecomment-8172831041",
+  "number": 5239,
+  "body": "Hi, I'd like to work on this issue. Could you please assign it to me? I'll investigate the RealtimeAgent interruption handling and submit a fix.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "master1018",
+    "commenter": "neelamsanthoshkumar"
+  },
+  "at_mobiles": []
+}
