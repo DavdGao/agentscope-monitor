@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "recued",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T04:29:16.092172Z",
+  "title": "Support pausing a tool mid-execution for user input (MCP 2026-07-28 `input_required` / elicitation)",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5128#discussioncomment-20858761",
+  "number": 5128,
+  "body": "I’m not sure what’s planned for Python. One case I’d test is what happens if an old answer arrives twice.\n\nSay the tool asks who should approve a request. I pick someone. The tool then asks for a cost…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "recued",
+    "discussion_author": "xuchaoguo1983"
+  },
+  "at_mobiles": []
+}
