@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Nimueio",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:29:35.283092Z",
+  "title": "fix(agent): drop stale Read cache entries after context compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4852#issuecomment-8176759590",
+  "number": 4852,
+  "body": "Thanks for the approval!\n\nI investigated the CI failure and reproduced the same\n`unknown reference init_changes_step` error on the\nunmodified upstream base commit `311c87d`.\n\nI tested both the upstrea…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Nimueio",
+    "commenter": "Nimueio"
+  },
+  "at_mobiles": []
+}
