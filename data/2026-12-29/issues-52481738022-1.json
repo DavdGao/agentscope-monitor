@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "CodeTerminator666",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T08:28:16.356676Z",
+  "title": "[Bug]: Increasing RAG top_k from 5 to 6 drops the highest-ranked screenshot from the next model request",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5269",
+  "number": 5269,
+  "body": "### Prerequisites\n\n- [x] I searched existing issues, pull requests and discussions for this case.\n- [x] This is a bug report with a reproducible example.\n\n### Background / Description\n\nI indexed six s…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "CodeTerminator666"
+  },
+  "at_mobiles": []
+}
