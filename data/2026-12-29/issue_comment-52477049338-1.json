@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Vinoh3022",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:56:52.708367Z",
+  "title": "[Bug]: OpenAI, Anthropic, MiniMax, and Zhipu chat models ignore per-call stream overrides",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5265#issuecomment-8178711865",
+  "number": 5265,
+  "body": "Confirmed on main `ea173db3` — the per-call `stream` is merged into the request, but the branch afterwards still keys off `self.stream`, and all five classes are still unfixed.\n\nWhat I see in each fil…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ying-zi-code",
+    "commenter": "Vinoh3022"
+  },
+  "at_mobiles": []
+}
