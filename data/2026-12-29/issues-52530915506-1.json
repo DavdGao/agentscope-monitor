@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "CultraWhy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T13:29:42.048340Z",
+  "title": "RealtimeAgent: interrupted reply keeps its full transcript in context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5283",
+  "number": 5283,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "CultraWhy"
+  },
+  "at_mobiles": []
+}
