@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ymx-coder",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T08:53:14.416425Z",
+  "title": "[Bug]: SQL storage keeps its engine and session factory after failed startup",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5267#issuecomment-8180056549",
+  "number": 5267,
+  "body": "Thanks for your interest, @Mynkoh. I reported this issue and have already prepared a focused local fix with regression coverage (64 tests and 4 subtests passed), including failed startup, cancellation…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ymx-coder",
+    "commenter": "ymx-coder"
+  },
+  "at_mobiles": []
+}
