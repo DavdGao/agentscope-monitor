@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ulookme",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T14:11:58.473845Z",
+  "title": "人工撤销授权后，如何在 AgentScope 中区分操作被阻止和业务风险已解除？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5237#discussioncomment-20873348",
+  "number": 5237,
+  "body": "谢谢！我还想在回放里保留一个细节。比如 10:00 人工同意，10:01 撤回权限，10:02 本地检查拦下调用。如果只留最后的 denied，最早那次同意就看不见了。把这三个时间点放在一起，再单列复查结果，值班的人就能看出当时为什么停了。",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "ulookme",
+    "discussion_author": "ulookme"
+  },
+  "at_mobiles": []
+}
