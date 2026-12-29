@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ulookme",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T00:05:38.416947Z",
+  "title": "人工撤销授权后，如何在 AgentScope 中区分操作被阻止和业务风险已解除？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5237",
+  "number": 5237,
+  "body": "想请教一下用 AgentScope 做人工确认和审计的同学。你们在回放一次工具调用时，怎样记录“人拒绝了操作”和“业务风险是否已经解除”这两件事？\n\n我在 SAWM 做过一次独立的 Basira 模拟测试。值班员在评估期间撤销了暂停账号的权限，控制器拦下了暂停操作。但用同一个测试账号复查，仍然能读到 6 字节的虚构数据。这个结果来自我们自己的实验环境。\n\n如果用 AgentScope 复现人工拒绝…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "General",
+    "author": "ulookme"
+  },
+  "at_mobiles": []
+}
