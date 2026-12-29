@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jayant733",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:56:13.669704Z",
+  "title": "[Bug]: Tool argument validation errors bypass tool_result_limit in agent context",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5255#issuecomment-8177337924",
+  "number": 5255,
+  "body": "Hi, I'd like to work on this issue. I'll look into applying `tool_result_limit` to argument-validation errors while preserving the field path and existing truncation notice, and add regression tests f…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "nepoffo",
+    "commenter": "jayant733"
+  },
+  "at_mobiles": []
+}
