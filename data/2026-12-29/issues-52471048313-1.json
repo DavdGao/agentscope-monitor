@@ -1,0 +1,26 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:14:47.923861Z",
+  "title": "Permission allow-rules match an un-normalized path, so '..' escapes the approved directory",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/3179",
+  "number": 3179,
+  "body": "## Problem\n\nPermission `allow` rules are matched against the **raw** `file_path` string, so a path that is textually inside an approved directory but resolves outside it is admitted.\n\n`Write`, `Edit` …",
+  "labels": [
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "MincongZhou"
+  },
+  "at_mobiles": []
+}
