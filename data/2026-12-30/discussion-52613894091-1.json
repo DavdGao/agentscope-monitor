@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Moresyl",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T21:07:07.659935Z",
+  "title": "Two stateful stdio clients, one Windows app: which MCP name goes in enable_tools?",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5301",
+  "number": 5301,
+  "body": "I made a [small runnable example](https://github.com/Moresyl/AstraDesk/blob/5bf8246088d2db8cef552aad90aad83bb1d531ee/docs/agentscope_status.py) for AgentScope 2.0.13. It checks the same desktop proces…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Show and tell",
+    "author": "Moresyl"
+  },
+  "at_mobiles": []
+}
