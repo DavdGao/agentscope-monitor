@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "995114879",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T05:55:52.239517Z",
+  "title": "fix(message): reuse ToolResponse base64 merge when replaying data delta events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5252",
+  "number": 5252,
+  "body": "## 背景\nMsg.append_event() rebuilds tool result messages from stored and streamed events, while ToolResponse.append_chunk() builds the live agent state from streamed Base64Source fragments. Both paths m…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "995114879"
+  },
+  "at_mobiles": []
+}
