@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Zhangpingui",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T16:59:14.825197Z",
+  "title": "[Bug]: OpenAIEmbeddingModel ignores configured parameters and collides in FileEmbeddingCache",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5292#issuecomment-8193110414",
+  "number": 5292,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Zhangpingui",
+    "commenter": "Zhangpingui"
+  },
+  "at_mobiles": []
+}
