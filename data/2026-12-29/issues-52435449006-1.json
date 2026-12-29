@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:45:19.516965Z",
+  "title": "Preserve standalone headings in mixed Markdown documents",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4959",
+  "number": 4959,
+  "body": "On `main` (`9128d27`), `MarkdownHeaderChunker` drops standalone headings when another section has body text. For `# Intro\\nBody\\n\\n# Amazon\\n\\n# Google`, only Intro is returned. Preserve standalone he…",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "arthsa"
+  },
+  "at_mobiles": []
+}
