@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:30:01.411337Z",
+  "title": "fix(memory): create the index without clobbering concurrent writes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4722#issuecomment-8178104427",
+  "number": 4722,
+  "body": "Thanks for the contribution! The concurrent memory initialization issue has already been addressed in #2698, which introduced `create_file_if_absent` with exclusive file creation for both local and re…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "qbc2016"
+  },
+  "at_mobiles": []
+}
