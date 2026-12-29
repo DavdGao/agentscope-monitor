@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T03:51:15.362133Z",
+  "title": "[Bug]: Agent._split_context_for_compression splits ThinkingBlock from its response blocks and crashes on orphan ToolResultBlock",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4911",
+  "number": 4911,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "buguoshixc"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "buguoshixc"
+  },
+  "at_mobiles": []
+}
