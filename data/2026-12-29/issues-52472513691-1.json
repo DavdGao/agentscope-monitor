@@ -1,0 +1,29 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:24:49.633877Z",
+  "title": "[Bug]: 沙箱异常终止后，对话无法继续，需要手动启动沙箱",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2697",
+  "number": 2697,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug",
+    "state/stale-issue",
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "AmirF194"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "gdisk"
+  },
+  "at_mobiles": []
+}
