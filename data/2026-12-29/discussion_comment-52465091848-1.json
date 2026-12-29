@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion_comment",
+  "event_cn": "Discussion 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "srpadmanabhuni",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:32:04.764802Z",
+  "title": "人工撤销授权后，如何在 AgentScope 中区分操作被阻止和业务风险已解除？",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5237#discussioncomment-20861847",
+  "number": 5237,
+  "body": "可以把这两件事分开记：“人拒绝了操作”是这次工具调用的终态，“业务风险是否解除”是调用结束之后的另一条独立证据。\n\n**1. 用哪个事件标记这次调用已结束**\n\n按当前 main 分支的代码：`UserConfirmResultEvent` 是你传回 `reply_stream()` / `reply()` 的输入，`confirm_results` 里每个 `ConfirmResult` 带 `…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "commenter": "srpadmanabhuni",
+    "discussion_author": "ulookme"
+  },
+  "at_mobiles": []
+}
