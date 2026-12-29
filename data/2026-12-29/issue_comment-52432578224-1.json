@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "666jjjc",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:23:00.127942Z",
+  "title": "[Bug]: A structured output instruction carries over to the next plain text reply",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5241#issuecomment-8171621464",
+  "number": 5241,
+  "body": "/assign\n\nI'd like to work on this. After a structured reply, the next plain `Agent.reply()` removes `GenerateStructuredOutput` from the toolkit, but the `<system-reminder>` that tells the model to cal…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "UnZHGPPT",
+    "commenter": "666jjjc"
+  },
+  "at_mobiles": []
+}
