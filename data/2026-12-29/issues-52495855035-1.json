@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "2SinceJuly",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T09:56:43.901496Z",
+  "title": "[Bug]: test_full_interrupt_flow can finish the reply before the interrupt is published",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5277",
+  "number": 5277,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues, PRs and discussions for this test.\n- [x] This is a test bug.\n\n### Background / Description\n\nIn `tests/service_agent_interrupt_test.py::ServiceAgentIn…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "2SinceJuly"
+  },
+  "at_mobiles": []
+}
