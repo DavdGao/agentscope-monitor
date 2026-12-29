@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Kiko0301",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T16:28:53.725615Z",
+  "title": "feat(rag): improve the current RAG implementation in AgentScope",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1956#issuecomment-8192235701",
+  "number": 1956,
+  "body": "I would like to work on a focused static RAG cleanup bug under this tracker. When a reasoning stream closes after the agent has moved to a new reply, cleanup looks up the new reply ID and can leave th…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DavdGao",
+    "commenter": "Kiko0301"
+  },
+  "at_mobiles": []
+}
