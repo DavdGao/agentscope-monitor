@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rdxrahul12",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T02:25:22.191331Z",
+  "title": "[Bug]: TurnAggregator joins separate locker numbers into a single number",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5240#issuecomment-8171671533",
+  "number": 5240,
+  "body": "/claim",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "master1018",
+    "commenter": "rdxrahul12"
+  },
+  "at_mobiles": []
+}
