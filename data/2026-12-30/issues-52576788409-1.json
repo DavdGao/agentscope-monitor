@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "ykakade",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T17:38:17.722169Z",
+  "title": "[Bug]: PPTParser turns distinct PowerPoint chart values into the same number",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5298",
+  "number": 5298,
+  "body": "### Prerequisites\n\n- [x] I searched the issues, PRs and discussions for an existing report.\n- [x] This is a bug report.\n\n### Background / Description\n\nI found that PPTParser can erase a change between…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "ykakade"
+  },
+  "at_mobiles": []
+}
