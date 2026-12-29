@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Frank-zhu2000",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:15:33.153352Z",
+  "title": "fix(message): reuse ToolResponse base64 merge when replaying data delta events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5252#issuecomment-8176457393",
+  "number": 5252,
+  "body": "I would like to claim this issue for a focused correctness-only fix on main, with regression coverage for both valid and malformed Base64 chunks. I saw zyiyi-dev's earlier offer and the overlap with #…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "995114879",
+    "commenter": "Frank-zhu2000"
+  },
+  "at_mobiles": []
+}
