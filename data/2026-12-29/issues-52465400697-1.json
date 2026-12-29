@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chiyuuu0123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T06:34:19.510890Z",
+  "title": "[Bug]: ChatResponse.append_chat_response mutates an input delta after a media type switch",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5254",
+  "number": 5254,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues, pull requests and discussions for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nReplaying the same three deltas through `…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "chiyuuu0123"
+  },
+  "at_mobiles": []
+}
