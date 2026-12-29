@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "qbc2016",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T07:15:23.054082Z",
+  "title": "[Bug]: a failed Read keeps an earlier file cache entry after context compression",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4851",
+  "number": 4851,
+  "body": "## Background / Description\n\nAfter a successful `Read`, a second call for the same file can fail before it reaches the cache. For example, the built-in tool rejects `offset=0`. If context compression …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "Nimueio"
+  },
+  "at_mobiles": []
+}
