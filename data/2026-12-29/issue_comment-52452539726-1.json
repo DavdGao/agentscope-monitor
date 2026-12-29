@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Nimueio",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T04:56:48.861454Z",
+  "title": "fix(agent): drop stale Read cache entries after context compression",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4852#issuecomment-8174803179",
+  "number": 4852,
+  "body": "@qbc2016 Thanks for the detailed feedback!\n\nI've addressed both issues and added regression coverage\nfor cross-message Read result matching. The Write cache\ntest now uses fixed paths.\n\nAll 6,400 colle…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Nimueio",
+    "commenter": "Nimueio"
+  },
+  "at_mobiles": []
+}
