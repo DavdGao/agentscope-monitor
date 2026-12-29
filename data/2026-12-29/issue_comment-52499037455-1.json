@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "wzdsnd",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T10:16:01.371748Z",
+  "title": "[Bug]:React agent陷入反复工具调用",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1362#issuecomment-8182126114",
+  "number": 1362,
+  "body": "/assign\n\n您好，我仍在跟进该 Issue 中的 `return_direct` 功能，已于12月10日完成实现并提交 PR #4702，同时补充了相关测试和文档。\n\n目前 PR 仍在等待审核，可能由于关联未被自动识别，导致认领状态被释放。\n\n希望能够继续跟进该功能，也欢迎维护者提出修改建议，谢谢！",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "AmberSecurity",
+    "commenter": "wzdsnd"
+  },
+  "at_mobiles": []
+}
