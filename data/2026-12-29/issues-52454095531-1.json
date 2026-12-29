@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "mmmmiss",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-29T05:08:50.164168Z",
+  "title": "[Bug]: OAuthService.start() omits authorization_url on idempotent retry in manual_callback mode",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5249",
+  "number": 5249,
+  "body": "### Describe the bug\n\nIn `src/agentscope/app/_service/_oauth.py`, `OAuthService.start()` supports idempotent retries when the same user and initiating session re-submit `POST /credential/openai-oauth/…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "mmmmiss"
+  },
+  "at_mobiles": []
+}
