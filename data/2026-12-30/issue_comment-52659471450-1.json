@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "RiemannChow",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T02:02:46.291450Z",
+  "title": "[Bug]: OpenAIEmbeddingModel returns and caches non-finite values from base64 vectors",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5316#issuecomment-8206830329",
+  "number": 5316,
+  "body": "/assign me",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "RiemannChow",
+    "commenter": "RiemannChow"
+  },
+  "at_mobiles": []
+}
