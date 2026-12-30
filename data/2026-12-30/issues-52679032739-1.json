@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chiyuuu0123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T04:27:43.645522Z",
+  "title": "[Bug]: Web UI Once schedules can fire twice during the repeated DST hour and recur in later years",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5323",
+  "number": 5323,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues, discussions and open PRs for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nChoosing **Once** in the Web UI can schedule t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "chiyuuu0123"
+  },
+  "at_mobiles": []
+}
