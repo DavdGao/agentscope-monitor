@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T05:22:02.110927Z",
+  "title": "fix(workspace): reseed skills when the seed index is stale",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5187#issuecomment-8210955451",
+  "number": 5187,
+  "body": "Thanks for the review! I kept the per-entry is_dir check so \u0007ctual_dirs only compares real seed directories (and excludes metadata/files such as .index) against the index. It only runs during initiali…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
