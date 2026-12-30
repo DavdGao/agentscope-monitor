@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T05:08:56.275501Z",
+  "title": "fix(rag): make Elasticsearch PIT cleanup best-effort and bounded",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5325#issuecomment-8210682033",
+  "number": 5325,
+  "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"5ce833b00f884872f6a628013559bc6d56b38506\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"st…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kabishou11",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
