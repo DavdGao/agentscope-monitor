@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T04:18:50.818463Z",
+  "title": "fix(tui): round elapsed times and sizes before picking a unit",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5190#issuecomment-8209673594",
+  "number": 5190,
+  "body": "Closing in favor of the earlier #5189, as requested during review, so only one rounding PR remains open.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
