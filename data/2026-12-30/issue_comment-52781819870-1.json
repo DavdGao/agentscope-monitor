@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yang0228",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T15:33:34.450601Z",
+  "title": "[Feature]: 需要做一些懒加载",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1530#issuecomment-8225848563",
+  "number": 1530,
+  "body": "已提交 #5339，修复 #4424 之后重新出现的 OpenAI SDK 提前加载问题。\n\n在 Python 3.11.15 和 openai 3.76.1 下，分别用三个独立进程执行 `from agentscope.model import ChatModelBase`。修复前每次加载 626 个 OpenAI 模块，修复后均为 0。新增的回归测试还验证了创建 `OpenAIChatMode…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "buggiant-coder",
+    "commenter": "yang0228"
+  },
+  "at_mobiles": []
+}
