@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "srpadmanabhuni",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T05:11:35.391520Z",
+  "title": "Example idea: test recorded AgentScope runs offline in pytest from the OTLP trace export",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5326",
+  "number": 5326,
+  "body": "AgentScope's `TracingMiddleware` already exports agent, model and tool spans over OTLP, and `examples/` shows how to send them to a tracking server. I'd like to propose a small companion example for t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "srpadmanabhuni"
+  },
+  "at_mobiles": []
+}
