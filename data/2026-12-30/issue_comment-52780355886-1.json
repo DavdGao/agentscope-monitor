@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yang0228",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T15:25:38.634748Z",
+  "title": "[Feature]: 需要做一些懒加载",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/1530#issuecomment-8225628698",
+  "number": 1530,
+  "body": "/assign\n\n我想跟进 #4424 之后重新出现的 OpenAI SDK 提前加载问题。在 `818e574b` 上，仅执行 `from agentscope.model import ChatModelBase` 就会加载 OpenAI SDK。用同一环境对比 #4424 合入时的版本，三个独立进程均未加载它。\n\n这次只处理 OpenAI 适配器和 OAuth 模块的导入，并补充独立进程回归…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "buggiant-coder",
+    "commenter": "yang0228"
+  },
+  "at_mobiles": []
+}
