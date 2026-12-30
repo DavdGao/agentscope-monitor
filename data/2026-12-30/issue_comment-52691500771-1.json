@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T06:03:37.875082Z",
+  "title": "[Bug]: MCP tool results containing resource_link blocks are silently dropped",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2798#issuecomment-8211791227",
+  "number": 2798,
+  "body": "I checked the current code on `main` at `818e574b`:\n\n- Resource-link delivery is present: `_convert_mcp_content_to_blocks` now handles `ResourceLink` and the missing-MIME fallback is covered by `test_…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "Lesereingrape",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
