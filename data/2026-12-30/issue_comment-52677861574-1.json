@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "xiaoyesoso",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T04:18:49.356926Z",
+  "title": "fix(tui): round elapsed times and sizes before picking a unit",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5190#issuecomment-8209672998",
+  "number": 5190,
+  "body": "Thanks for the review, @sagarithm. Agreed — #5189 was opened a few minutes earlier and covers the same rounding boundaries, so I'm closing this PR in favor of #5189 to avoid duplicate maintenance. One…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "xiaoyesoso",
+    "commenter": "xiaoyesoso"
+  },
+  "at_mobiles": []
+}
