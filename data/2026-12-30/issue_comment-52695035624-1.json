@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T06:29:45.394043Z",
+  "title": "fix(agent): reuse MCP discovery within a reasoning step",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4867#issuecomment-8212340545",
+  "number": 4867,
+  "body": "@qbc2016 I tested the MCP discovery change on `818e574b` locally with the current reply-end handling and stateless binding. The six focused suites passed 123 tests and 78 subtests. Published `01a9aa57…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
