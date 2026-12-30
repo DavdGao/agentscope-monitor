@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rome-xi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T01:42:52.438895Z",
+  "title": "fix(model): match audio MIME types case-insensitively in ChatResponse",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5280#issuecomment-8206409767",
+  "number": 5280,
+  "body": "@its-amann Thanks — `_AccBase64Source.build` now strips MIME parameters the same way `message/_base.py` does, so `audio/wav;rate=16000` and `AUDIO/WAV;rate=16000` get the streaming WAV header rewrite.…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "rome-xi",
+    "commenter": "rome-xi"
+  },
+  "at_mobiles": []
+}
