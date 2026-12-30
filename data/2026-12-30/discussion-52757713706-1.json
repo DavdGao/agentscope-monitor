@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "KGKallasmaa",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T13:15:49.145047Z",
+  "title": "Proposal: optional example for web search and page reading with Keenable",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5337",
+  "number": 5337,
+  "body": "I'd like to ask whether AgentScope would accept an optional example showing an agent that searches the web and then reads selected pages with Keenable.\n\nI saw the earlier web-search proposals ([#3049]…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "KGKallasmaa"
+  },
+  "at_mobiles": []
+}
