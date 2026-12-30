@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "chatgpt-codex-connector[bot]",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-30T05:08:54.282970Z",
+  "title": "fix(rag): make Elasticsearch PIT cleanup best-effort and bounded",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5325#issuecomment-8210682766",
+  "number": 5325,
+  "body": "You have reached your Codex usage limits for code reviews. You can see your limits in the [Codex usage dashboard](https://chatgpt.com/codex/cloud/settings/usage).",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "kabishou11",
+    "commenter": "chatgpt-codex-connector[bot]"
+  },
+  "at_mobiles": []
+}
