@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "mbogdanov",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T03:04:12.761075Z",
+  "title": "[Bug]: Glob.match_rule() does not resolve relative paths against cwd",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5347#issuecomment-8242534027",
+  "number": 5347,
+  "body": "I would like to work on this. I will make `Glob.match_rule()` resolve relative `path` inputs against `self._backend`, matching `_FileTool.match_rule()`, and add a regression test for a relative path a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "czTangt",
+    "commenter": "mbogdanov"
+  },
+  "at_mobiles": []
+}
