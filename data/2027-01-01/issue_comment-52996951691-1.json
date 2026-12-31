@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T16:10:41.873567Z",
+  "title": "fix(agent): handle case-insensitive media types in context limits",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5370#issuecomment-8259173162",
+  "number": 5370,
+  "body": "@qbc2016 I addressed the review on #5370 in `0316ff62`. The uppercase image regression now verifies the complete serialized context and the exact replacement hint, instead of only checking that IMAGE/…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
