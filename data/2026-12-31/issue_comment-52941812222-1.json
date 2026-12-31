@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T09:43:26.878601Z",
+  "title": "fix(message): replace streamed data block on media type change",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5361#issuecomment-8250417591",
+  "number": 5361,
+  "body": "Requesting review from @qbc2016, @DavdGao, @rome-xi, and @Kiko0301, who have all worked on `message/_base.py`, event replay, or `app/_service/_chat.py`.\n\nNote: tracking issue #5360 was auto-closed by …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
