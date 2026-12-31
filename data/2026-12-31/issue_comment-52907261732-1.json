@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "simplast",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T05:16:23.252368Z",
+  "title": "fix(permission): enforce Write and Edit deny rules on bash paths",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5017#issuecomment-8245072853",
+  "number": 5017,
+  "body": "Rebased onto current `main` (818e574). The one conflict was in `_engine.py`: `main` moved the deny-rule loop into `_first_matching_rule`, so the Write/Edit path-rule check now runs after that call wit…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "simplast",
+    "commenter": "simplast"
+  },
+  "at_mobiles": []
+}
