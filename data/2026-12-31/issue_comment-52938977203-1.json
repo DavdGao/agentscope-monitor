@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Lunriv",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T09:23:24.295090Z",
+  "title": "fix(tracing): extract model.parameters for LLM request span attributes",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4649#issuecomment-8249987868",
+  "number": 4649,
+  "body": "Could a maintainer please rerun the [failed macOS job and the cancelled matrix jobs](https://github.com/agentscope-ai/agentscope/actions/runs/52891227075)? The only failure was the wake-up count in `t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Lunriv",
+    "commenter": "Lunriv"
+  },
+  "at_mobiles": []
+}
