@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "chiyuuu0123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T03:46:08.667502Z",
+  "title": "[Bug]: Agent can call the model again after cancellation when reasoning middleware hides model events",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5349",
+  "number": 5349,
+  "body": "### Prerequisites\n\n- [x] Searched existing issues, discussions and open PRs for this behavior.\n- [x] This is a bug report.\n\n### Background / Description\n\nCancelling a running model request can start a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "chiyuuu0123"
+  },
+  "at_mobiles": []
+}
