@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "mzabaletasar",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T20:00:29.341248Z",
+  "title": "Support open-turn continuation in OpenAIChatModel for open-weight models",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5372",
+  "number": 5372,
+  "body": "Hello!\n\nWe recently put a [paper up on arXiv](https://arxiv.org/abs/2612.47611) where we found that closing the assistant turn to continue after a length limit hurts performance across the board on th…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "mzabaletasar"
+  },
+  "at_mobiles": []
+}
