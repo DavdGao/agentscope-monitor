@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "mislavivanda",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T17:18:14.684437Z",
+  "title": "[Bug]: DaytonaWorkspace does not work with new Daytona accounts (Daytona v0 API only)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5371#issuecomment-8260712280",
+  "number": 5371,
+  "body": "/assign\n\nI will start the PR when you have answered the two questions above. A short \"a\" or \"b\" is enough.",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "mislavivanda",
+    "commenter": "mislavivanda"
+  },
+  "at_mobiles": []
+}
