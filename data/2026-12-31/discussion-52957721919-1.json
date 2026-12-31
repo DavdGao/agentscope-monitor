@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "lilong555",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T11:38:04.092494Z",
+  "title": "Reuse the Go OpenSandbox workspace fixtures in Python tests",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5362",
+  "number": 5362,
+  "body": "Would you welcome a test-only PR for [the shared workspace cases](https://github.com/agentscope-ai/agentscope-go/issues/104#issuecomment-8242925563)? I’d keep both JSON files and their source commit a…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "lilong555"
+  },
+  "at_mobiles": []
+}
