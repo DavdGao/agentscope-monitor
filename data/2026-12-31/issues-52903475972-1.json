@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T04:45:01.564131Z",
+  "title": "[Bug]: OpenAI Responses loses completed calls when the arguments are only in the final snapshot",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5351",
+  "number": 5351,
+  "body": "### Prerequisites\n\n- [x] I checked issues, discussions and PRs. #3228 / #3229 handle an arguments-done event for a no-argument call. This case has a non-empty final argument string and no arguments ev…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "Mynkoh"
+  },
+  "at_mobiles": []
+}
