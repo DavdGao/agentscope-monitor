@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "rioyu123",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T07:18:42.819452Z",
+  "title": "fix(rag): stop truncating MilvusLiteStore.list_chunks at 16384 rows",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5342#issuecomment-8247423009",
+  "number": 5342,
+  "body": "Thanks for working on #5341. Local checks on `6b0d1fa9` confirm the main fix works, returning all 16,385 chunks with default settings and at `batch_size=16_384`.\n\nOne edge case shows up in the #5341 r…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "tsumon",
+    "commenter": "rioyu123"
+  },
+  "at_mobiles": []
+}
