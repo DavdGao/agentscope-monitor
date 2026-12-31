@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T05:58:24.867935Z",
+  "title": "fix(model): keep SDK retries from multiplying the chat retry budget",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4905#issuecomment-8245847585",
+  "number": 4905,
+  "body": "Rebased onto current `main` (`818e574b`) — head is now `8c76a76`.\n\nTwo conflicts, both from newer work on `main`:\n\n1. `_base.py`: kept main's `_TokenEstimate` helper and placed `_MAX_RETRY_AFTER_DELAY…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
