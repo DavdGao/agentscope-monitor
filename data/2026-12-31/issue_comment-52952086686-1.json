@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "jadelike-wine",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T10:57:32.090292Z",
+  "title": "[Bug]: uppercase image/audio media types bypass agent context limits",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5356#issuecomment-8252021948",
+  "number": 5356,
+  "body": "Hi @Mynkoh — thanks for picking this up. Just a heads-up to avoid duplicated work: I opened this issue earlier today and already have a fix up for review in #5358 (case-insensitive image/audio checks …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "jadelike-wine",
+    "commenter": "jadelike-wine"
+  },
+  "at_mobiles": []
+}
