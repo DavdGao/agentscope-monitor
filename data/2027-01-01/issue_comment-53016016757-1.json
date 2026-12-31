@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "alexandre-sarfati",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T18:21:21.773228Z",
+  "title": "fix(tool): match Bash deny and ask rules on normalized commands",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5117#issuecomment-8262098219",
+  "number": 5117,
+  "body": "I think we found a bug here. Could you check it, please?\n\n`src/agentscope/tool/_builtin/_bash_parser.py:1468` (high)\nWhen a command uses `env -S 'cp a b'`, the normalizer skips `-S` and treats the who…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "its-amann",
+    "commenter": "alexandre-sarfati"
+  },
+  "at_mobiles": []
+}
