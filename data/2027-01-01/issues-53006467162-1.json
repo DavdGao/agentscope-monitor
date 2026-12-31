@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "mislavivanda",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T17:15:09.178608Z",
+  "title": "[Bug]: DaytonaWorkspace does not work with new Daytona accounts (Daytona v0 API only)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5371",
+  "number": 5371,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "mislavivanda"
+  },
+  "at_mobiles": []
+}
