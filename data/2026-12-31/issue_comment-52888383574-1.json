@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T02:43:25.367274Z",
+  "title": "[Bug]: Context compression repeatedly counts the same messages and tool schemas",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5344#issuecomment-8242122177",
+  "number": 5344,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "LostSnowfluff",
+    "commenter": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
