@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "tsumon",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T07:27:25.466733Z",
+  "title": "fix(rag): stop truncating MilvusLiteStore.list_chunks at 16384 rows",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5342#issuecomment-8247593922",
+  "number": 5342,
+  "body": "Thanks for catching that — pushed a fix: `_query_all_rows` now passes `batch_size=min(self._batch_size, 16_384)` to `client.query_iterator`, so a configured `batch_size` above Milvus's iterator cap no…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "tsumon",
+    "commenter": "tsumon"
+  },
+  "at_mobiles": []
+}
