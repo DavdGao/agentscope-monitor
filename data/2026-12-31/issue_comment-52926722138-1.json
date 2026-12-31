@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "zuizhuai",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T07:52:50.008544Z",
+  "title": "fix(model): keep SDK retries from multiplying the chat retry budget",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/4905#issuecomment-8248096441",
+  "number": 4905,
+  "body": "Pre-commit failed on `8c76a76` with one mypy error from the rebase:\n\n```\nsrc/agentscope/model/_openai_chat/_model.py:236: error: Attribute \"client\" already defined on line 227  [no-redef]\n```\n\nThe OAu…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "zuizhuai",
+    "commenter": "zuizhuai"
+  },
+  "at_mobiles": []
+}
