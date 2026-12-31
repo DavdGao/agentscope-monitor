@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "jadelike-wine",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2026-12-31T08:21:30.808115Z",
+  "title": "[Bug]: media types with whitespace around the type are dropped by formatters",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5357",
+  "number": 5357,
+  "body": "`_normalize_media_type` lowercases the MIME type but does not strip whitespace. A media type copied from an HTTP header such as `\" image/png\"` or `\"application/pdf ; name=x.pdf\"` therefore keeps its s…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "jadelike-wine"
+  },
+  "at_mobiles": []
+}
