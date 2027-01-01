@@ -1,0 +1,25 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "LostSnowfluff",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T04:30:50.564525Z",
+  "title": "[Bug]: A new console message overwrites the original input of a completed SOP run",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5374",
+  "number": 5374,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "Bug"
+  ],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "LostSnowfluff"
+  },
+  "at_mobiles": []
+}
