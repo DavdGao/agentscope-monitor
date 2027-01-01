@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "tony-aikit",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T13:01:08.065994Z",
+  "title": "fix(workspace): reject non-string or blank SKILL.md frontmatter",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5175#issuecomment-8281553982",
+  "number": 5175,
+  "body": "Applied in 17f58cd: `_read_skill_frontmatter` and the `WorkspaceBase.list_skills` loop now use the same `isinstance(x, str) and x.strip()` check and return `name`/`description` without `str()` coercio…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "tony-aikit",
+    "commenter": "tony-aikit"
+  },
+  "at_mobiles": []
+}
