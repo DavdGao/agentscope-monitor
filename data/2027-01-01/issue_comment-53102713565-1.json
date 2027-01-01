@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "yanyukang2003-ux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T06:48:13.415281Z",
+  "title": "[Bug]: AgenticMemoryMiddleware: retrieved memories never reach replies that finish in one reasoning step",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4956#issuecomment-8275191075",
+  "number": 4956,
+  "body": "Closing this. I missed that the long-term memory docs already describe this behaviour: a reply that never enters a later reasoning round may not receive the retrieved memory. So this is a documented t…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "yanyukang2003-ux",
+    "commenter": "yanyukang2003-ux"
+  },
+  "at_mobiles": []
+}
