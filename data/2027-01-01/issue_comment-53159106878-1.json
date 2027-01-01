@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "ljblob",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T15:31:00.221080Z",
+  "title": "[Bug]: deleted documents can be reinserted while indexing",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/2523#issuecomment-8284388292",
+  "number": 2523,
+  "body": "We ran into the same thing independently and checked it against the latest release and current `main`, through the HTTP API only (`create_app()` with `RedisStorage`, `InMemoryMessageBus`, in-memory Qd…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "CoralGarden52",
+    "commenter": "ljblob"
+  },
+  "at_mobiles": []
+}
