@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "apenugon",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T04:37:59.195749Z",
+  "title": "feat(workspace): add optional ChronoVMBackend & ChronoVMWorkspace (bare-metal KVM microVMs)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5375#issuecomment-8273182400",
+  "number": 5375,
+  "body": "Update: I built and end-to-end verified a standalone `BackendBase` + async workspace adapter matching `_e2b_backend.py`'s three primitives (`exec_shell`, `read_file`, `write_file`) plus `$0.00/hr` Mer…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "apenugon",
+    "commenter": "apenugon"
+  },
+  "at_mobiles": []
+}
