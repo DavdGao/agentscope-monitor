@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "eye-gu",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T09:34:57.124677Z",
+  "title": "[Bug]: Formatters re-download remote media on each history replay and abort replies when a URL expires",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5377#issuecomment-8278057724",
+  "number": 5377,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "eye-gu",
+    "commenter": "eye-gu"
+  },
+  "at_mobiles": []
+}
