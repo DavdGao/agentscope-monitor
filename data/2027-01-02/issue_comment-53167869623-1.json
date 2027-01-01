@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "passionworkeer",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T16:43:56.880362Z",
+  "title": "fix(realtime): drop unheard reply text after zero-playback interruption",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5246#issuecomment-8285864966",
+  "number": 5246,
+  "body": "Verified `bb2df0ebc2` — gating the zero-playback override on `self._metrics.first_audio_played_at is None` prevents a later cut item from dropping text already heard, and `test_barge_in_later_item_at_…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "neelamsanthoshkumar",
+    "commenter": "passionworkeer"
+  },
+  "at_mobiles": []
+}
