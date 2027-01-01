@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "apenugon",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T04:32:22.769954Z",
+  "title": "feat(workspace): add optional ChronoVMBackend & ChronoVMWorkspace (bare-metal KVM microVMs)",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5375",
+  "number": 5375,
+  "body": "### Summary\nFeature proposal to add **`ChronoVMBackend` & `ChronoVMWorkspace`** under `src/agentscope/workspace/_chronovm/` alongside the existing `E2BWorkspace`, `DaytonaWorkspace`, `OpenSandboxWorks…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "apenugon"
+  },
+  "at_mobiles": []
+}
