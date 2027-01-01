@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "DeLunnLi",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T15:33:10.914526Z",
+  "title": "[Bug]: GoalPipeline verifies an edited message after resuming the original task",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5381#issuecomment-8284429335",
+  "number": 5381,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "DeLunnLi",
+    "commenter": "DeLunnLi"
+  },
+  "at_mobiles": []
+}
