@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Mynkoh",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T03:48:34.846787Z",
+  "title": "fix(agent): handle case-insensitive media types in context limits",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5370#issuecomment-8272411636",
+  "number": 5370,
+  "body": "@qbc2016 The revised head `0316ff62f0da2c12fdccf7618749c0f1d6205d22` now has all AgentScope CI green on Ubuntu, macOS and Windows, including the full matrix that previously stopped on the unrelated sc…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Mynkoh",
+    "commenter": "Mynkoh"
+  },
+  "at_mobiles": []
+}
