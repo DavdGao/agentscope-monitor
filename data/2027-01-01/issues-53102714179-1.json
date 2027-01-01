@@ -1,0 +1,27 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "closed",
+  "action_cn": "关闭",
+  "sender": "yanyukang2003-ux",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T06:47:54.589528Z",
+  "title": "[Bug]: AgenticMemoryMiddleware: retrieved memories never reach replies that finish in one reasoning step",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/4956",
+  "number": 4956,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [
+    "triage/confirmed"
+  ],
+  "assignees": [
+    "yanyukang2003-ux"
+  ],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "closed",
+    "author": "yanyukang2003-ux"
+  },
+  "at_mobiles": []
+}
