@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "arthsa",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-01T15:34:07.322723Z",
+  "title": "[Bug]: A stateful schedule that fires while its session is being deleted leaves the prompt in the deleted session's inbox, and the next firing replays it into the new session",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5380#issuecomment-8284439980",
+  "number": 5380,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "ljblob",
+    "commenter": "arthsa"
+  },
+  "at_mobiles": []
+}
