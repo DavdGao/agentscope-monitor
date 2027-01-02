@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "he-yufeng",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T14:52:48.464748Z",
+  "title": "fix(workspace): reconcile stale skill index before removal",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5394#issuecomment-8309494763",
+  "number": 5394,
+  "body": "@Kiko0301 @xiaoyesoso @hebz11 @golitter Could you review this LocalWorkspace skill removal fix at head `55c060309b67bc6d039215767e3c3f760c10c912`? It touches the same partition index and removal paths…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "he-yufeng",
+    "commenter": "he-yufeng"
+  },
+  "at_mobiles": []
+}
