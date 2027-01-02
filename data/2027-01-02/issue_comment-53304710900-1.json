@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "geraldpeng6",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T13:35:52.512390Z",
+  "title": "[Bug]: MoonshotChatFormatter sends thinking-only replies without content, so a session fails after an interrupted reply",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5391#issuecomment-8308046161",
+  "number": 5391,
+  "body": "/assign",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": false,
+    "author": "geraldpeng6",
+    "commenter": "geraldpeng6"
+  },
+  "at_mobiles": []
+}
