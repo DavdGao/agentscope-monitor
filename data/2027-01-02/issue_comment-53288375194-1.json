@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "passionworkeer",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T11:04:10.689596Z",
+  "title": "fix(model): match audio MIME types case-insensitively in ChatResponse",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5280#issuecomment-8305348783",
+  "number": 5280,
+  "body": "Verified `5a031f1b6c` — normalizing MIME types across both consumer sites and stripping parameters before the `audio/wav` check in `_AccBase64Source.build` (plus the new mixed-case and parameterized W…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "rome-xi",
+    "commenter": "passionworkeer"
+  },
+  "at_mobiles": []
+}
