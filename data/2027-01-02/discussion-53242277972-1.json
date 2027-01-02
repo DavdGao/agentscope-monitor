@@ -1,0 +1,23 @@
+{
+  "event_name": "discussion",
+  "event_cn": "Discussion",
+  "emoji": "🗣️",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Alwin4Zhang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T03:30:13.429682Z",
+  "title": "[Proposal] Configurable ReAct Scaffolding via ScaffoldController and ScaffoldMiddleware",
+  "url": "https://github.com/agentscope-ai/agentscope/discussions/5386",
+  "number": 5386,
+  "body": "### Background & Motivation\n\nAgentScope currently runs a fixed ReAct execution pattern in `Agent`. For many tasks, users want to apply task-specific execution scaffolding—such as structured prompt gui…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "category": "Ideas",
+    "author": "Alwin4Zhang"
+  },
+  "at_mobiles": []
+}
