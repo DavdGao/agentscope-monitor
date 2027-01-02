@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "passionworkeer",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T15:04:34.853666Z",
+  "title": "fix(workspace): install the host's agentscope version in the Docker gateway",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5311#issuecomment-8309719846",
+  "number": 5311,
+  "body": "Verified `95b344bb` — matching both unpinned and pinned `agentscope==...` lines in `wheel_build_context` with `test_wheel_replaces_a_pinned_install` covers release builds cleanly. Looks good!",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "mehmetalpayy",
+    "commenter": "passionworkeer"
+  },
+  "at_mobiles": []
+}
