@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "qinruizhang001-hash",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T04:08:33.771101Z",
+  "title": "fix(app): reconcile edited schedules with matching timestamps",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5186#issuecomment-8298478397",
+  "number": 5186,
+  "body": "@sagarithm Thanks for catching this. I reproduced the unnecessary replacement by changing only `source_session_id`. In 484d97b2 reconciliation compares the job name, owner, agent, trigger ID and polic…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "qinruizhang001-hash",
+    "commenter": "qinruizhang001-hash"
+  },
+  "at_mobiles": []
+}
