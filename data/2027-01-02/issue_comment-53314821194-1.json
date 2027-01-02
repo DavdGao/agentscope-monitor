@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "passionworkeer",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T15:05:06.742553Z",
+  "title": "perf(workspace): start a Docker workspace without holding the manager-wide lock",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5303#issuecomment-8309731421",
+  "number": 5303,
+  "body": "Verified `38fbd09a` — snapshotting both `_cache` and `_workspace_locks` and routing through `close()` cleanly waits for in-flight starts and closes them, and `test_close_all_includes_uncached_build` e…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "mehmetalpayy",
+    "commenter": "passionworkeer"
+  },
+  "at_mobiles": []
+}
