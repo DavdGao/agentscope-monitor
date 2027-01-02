@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "passionworkeer",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T15:05:10.523495Z",
+  "title": "fix(app): pass the session model's input types to Read",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5302#issuecomment-8309731891",
+  "number": 5302,
+  "body": "Verified `e9beb31a` — propagating `item.card.input_types` onto `model.formatter.input_types` with `test_catalog_card_input_types` aligns OAuth models with `get_model`. Keeping the `_realtime.py` toolk…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "mehmetalpayy",
+    "commenter": "passionworkeer"
+  },
+  "at_mobiles": []
+}
