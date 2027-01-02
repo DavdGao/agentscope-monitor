@@ -1,0 +1,23 @@
+{
+  "event_name": "issues",
+  "event_cn": "Issue",
+  "emoji": "📋",
+  "action": "opened",
+  "action_cn": "新建",
+  "sender": "miladshabanii",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T13:00:44.133431Z",
+  "title": "[Bug]: files written by Docker and K8s backends are dated 1970, so another agent's edit can be lost and make ignores changes",
+  "url": "https://github.com/agentscope-ai/agentscope/issues/5389",
+  "number": 5389,
+  "body": "### Prerequisites\n\n- [x] I have searched the existing [issues](https://github.com/agentscope-ai/agentscope/issues) and [discussions](https://github.com/agentscope-ai/agentscope/discussions), and this …",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "state": "open",
+    "author": "miladshabanii"
+  },
+  "at_mobiles": []
+}
