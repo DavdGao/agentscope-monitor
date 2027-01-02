@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "Alwin4Zhang",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T03:30:46.626651Z",
+  "title": "feat(middleware): add ScaffoldController middleware for configurable ReAct scaffolding",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/2022#issuecomment-8297857851",
+  "number": 2022,
+  "body": "Rebased onto latest `main` (`818e574b`) and resolved merge conflicts:\n\n- Synced `src/agentscope/middleware/__init__.py` with upstream exports and moved scaffold unit tests into a dedicated `tests/midd…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "Alwin4Zhang",
+    "commenter": "Alwin4Zhang"
+  },
+  "at_mobiles": []
+}
