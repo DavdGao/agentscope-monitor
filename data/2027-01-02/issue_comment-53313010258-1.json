@@ -1,0 +1,24 @@
+{
+  "event_name": "issue_comment",
+  "event_cn": "Issue 评论",
+  "emoji": "💬",
+  "action": "created",
+  "action_cn": "新建",
+  "sender": "mehmetalpayy",
+  "repo": "agentscope-ai/agentscope",
+  "time": "2027-01-02T14:49:23.333227Z",
+  "title": "perf(workspace): start a Docker workspace without holding the manager-wide lock",
+  "url": "https://github.com/agentscope-ai/agentscope/pull/5303#issuecomment-8309436526",
+  "number": 5303,
+  "body": "Once the start moved out of `_lock`, `close_all` couldn't see it anymore. It now works like the E2B/OpenSandbox version: it snapshots `_cache` plus `_workspace_locks` and goes through `close()`, so it…",
+  "labels": [],
+  "assignees": [],
+  "reviewers": [],
+  "changed_paths": [],
+  "extra": {
+    "is_pr": true,
+    "author": "mehmetalpayy",
+    "commenter": "mehmetalpayy"
+  },
+  "at_mobiles": []
+}
